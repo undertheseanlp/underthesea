@@ -269,13 +269,11 @@ def tokenize(text, format=None, tag=False, use_character_normalize=True, use_tok
         active_patterns = re.compile(regex_patterns_combine, re.VERBOSE | re.UNICODE)
     if use_character_normalize:
         text = normalize_characters_in_text(text)
-    matches = list(re.finditer(active_patterns, text))
-    tokens = [extract_match(m) for m in matches]
-
+    matches = active_patterns.finditer(text)
     if tag:
-        return tokens
+        return [extract_match(m) for m in matches]
 
-    tokens = [token[0] for token in tokens]
+    tokens = [m.group() for m in matches]
     if use_token_normalize:
         tokens = [token_normalize(_, use_character_normalize=use_character_normalize) for _ in tokens]
 
