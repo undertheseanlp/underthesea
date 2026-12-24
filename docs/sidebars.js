@@ -72,6 +72,7 @@ const sidebars = {
         'api/tts',
         'api/agent',
         'api/convert-address',
+        'api/parallel',
       ],
     },
     {

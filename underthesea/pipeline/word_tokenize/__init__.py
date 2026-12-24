@@ -1,8 +1,23 @@
 from os.path import dirname, join
 
+from underthesea.util.model_lock import model_lock
+
 from .regex_tokenize import tokenize
 
 word_tokenize_model = None
+
+
+def _load_model():
+    global word_tokenize_model
+    with model_lock():
+        if word_tokenize_model is None:
+            # Lazy import to avoid loading underthesea_core at module load time
+            from underthesea.models.fast_crf_sequence_tagger import FastCRFSequenceTagger
+            model = FastCRFSequenceTagger()
+            model.load(join(dirname(__file__), "models", "ws_crf_vlsp2013_20230727"))
+            # Publish the model only once loaded: other threads read it without the lock
+            word_tokenize_model = model
+    return word_tokenize_model
 
 
 def word_tokenize(sentence, format=None, use_token_normalize=True, fixed_words=None):
@@ -35,16 +50,10 @@ def word_tokenize(sentence, format=None, use_token_normalize=True, fixed_words=N
     """
     if fixed_words is None:
         fixed_words = []
-    global word_tokenize_model
     tokens = tokenize(sentence, use_token_normalize=use_token_normalize, fixed_words=fixed_words)
     features = [[token] for token in tokens]
-    if word_tokenize_model is None:
-        # Lazy import to avoid loading underthesea_core at module load time
-        from underthesea.models.fast_crf_sequence_tagger import FastCRFSequenceTagger
-        word_tokenize_model = FastCRFSequenceTagger()
-        wd = dirname(__file__)
-        word_tokenize_model.load(join(wd, "models", "ws_crf_vlsp2013_20230727"))
-    tags = word_tokenize_model.predict(features)
+    model = word_tokenize_model or _load_model()
+    tags = model.predict(features)
 
     output = []
     num_words = 0

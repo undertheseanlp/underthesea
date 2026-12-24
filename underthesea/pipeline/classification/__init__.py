@@ -2,6 +2,7 @@ import logging
 from pathlib import Path
 
 from underthesea.file_utils import UNDERTHESEA_FOLDER, cached_path
+from underthesea.util.model_lock import model_lock
 
 logger = logging.getLogger("underthesea")
 
@@ -38,9 +39,11 @@ def _get_model_path(domain):
 def _load_classifier(domain="general"):
     """Load classifier for specified domain."""
     if domain not in _classifiers:
-        from underthesea_core import TextClassifier
-        model_path = _get_model_path(domain)
-        _classifiers[domain] = TextClassifier.load(str(model_path))
+        with model_lock():
+            if domain not in _classifiers:
+                from underthesea_core import TextClassifier
+                model_path = _get_model_path(domain)
+                _classifiers[domain] = TextClassifier.load(str(model_path))
     return _classifiers[domain]
 
 

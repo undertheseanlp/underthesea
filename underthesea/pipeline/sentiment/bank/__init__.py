@@ -2,6 +2,7 @@ import logging
 from pathlib import Path
 
 from underthesea.file_utils import UNDERTHESEA_FOLDER, cached_path
+from underthesea.util.model_lock import model_lock
 
 logger = logging.getLogger("underthesea")
 
@@ -24,9 +25,11 @@ def _get_model_path():
 def _load_classifier():
     global _classifier
     if _classifier is None:
-        from underthesea_core import TextClassifier
-        model_path = _get_model_path()
-        _classifier = TextClassifier.load(str(model_path))
+        with model_lock():
+            if _classifier is None:
+                from underthesea_core import TextClassifier
+                model_path = _get_model_path()
+                _classifier = TextClassifier.load(str(model_path))
     return _classifier
 
 

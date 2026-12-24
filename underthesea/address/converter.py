@@ -3,6 +3,8 @@
 import json
 from pathlib import Path
 
+from underthesea.util.model_lock import model_lock
+
 from .models import ConversionResult, ConversionStatus, MappingType
 from .normalizer import normalize_for_matching, normalize_key
 from .parser import parse_address
@@ -15,13 +17,15 @@ _index = None
 
 def _load_data():
     global _mapping_data, _index
-    if _mapping_data is not None:
+    if _index is not None:
         return
 
-    with open(_DATA_PATH, encoding="utf-8") as f:
-        _mapping_data = json.load(f)
-
-    _index = _build_index(_mapping_data)
+    with model_lock():
+        if _index is None:
+            with open(_DATA_PATH, encoding="utf-8") as f:
+                _mapping_data = json.load(f)
+            # Assigned last: other threads check it without the lock
+            _index = _build_index(_mapping_data)
 
 
 def _build_index(data: dict) -> dict:

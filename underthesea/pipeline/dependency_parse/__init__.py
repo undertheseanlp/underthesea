@@ -1,11 +1,15 @@
+from underthesea.util.model_lock import model_lock
+
 uts_parser = None
 
 
 def init_parser():
-    from underthesea.models.dependency_parser import DependencyParser
     global uts_parser
     if not uts_parser:
-        uts_parser = DependencyParser.load('vi-dp-v1a1')
+        with model_lock():
+            if not uts_parser:
+                from underthesea.models.dependency_parser import DependencyParser
+                uts_parser = DependencyParser.load('vi-dp-v1a1')
     return uts_parser
 
 

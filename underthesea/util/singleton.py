@@ -1,6 +1,9 @@
+from underthesea.util.model_lock import model_lock
+
+
 class Singleton:
     """
-    A non-thread-safe helper class to ease implementing singletons.
+    A thread-safe helper class to ease implementing singletons.
     This should be used as a decorator -- not a metaclass -- to the
     class that should be a singleton.
 
@@ -27,7 +30,10 @@ class Singleton:
         try:
             return self._instance
         except AttributeError:
-            self._instance = self._decorated()
+            with model_lock():
+                # Another thread may have created it while we waited for the lock
+                if not hasattr(self, "_instance"):
+                    self._instance = self._decorated()
             return self._instance
 
     def __call__(self):
