@@ -31,7 +31,7 @@ class CRFTrainer:
         features = self.model.features
         print(features)
 
-        featurizer = CRFFeaturizer(features, set())
+        featurizer = CRFFeaturizer(features, self.model.dictionary)
         logger.info("Start feature extraction")
         # featurizer = TaggedTransformer(features)
         # X_train, y_train = featurizer.transform(self.train_dataset, contain_labels=True)
