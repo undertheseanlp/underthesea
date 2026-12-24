@@ -316,6 +316,28 @@ underthesea tts "Cựu binh Mỹ trả nhật ký nhẹ lòng khi thấy cuộc 
 </details>
 
 <details>
+<summary>Speech Recognition - Converting spoken audio into text (requires [voice-asr])</summary>
+
+```bash
+pip install "underthesea[voice-asr]"
+```
+
+```python
+>>> from underthesea.pipeline.asr import asr
+
+>>> asr("sound.wav")
+'Hà Nội là thủ đô của Việt Nam.'
+```
+
+Command line usage:
+
+```bash
+underthesea asr sound.wav
+```
+
+</details>
+
+<details>
 <summary>Conversational AI Agent - Chat with AI for Vietnamese NLP (requires [agent])</summary>
 
 ```bash

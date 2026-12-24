@@ -56,12 +56,19 @@ voice = [
     "optax",
     "soundfile",
     "matplotlib",
+    "scipy",
     "playsound3"
 ]
 voice-vieneu = [
     "vieneu",
     "soundfile",
     "playsound3"
+]
+voice-asr = [
+    "torch>=2.0.0",
+    "transformers>=4.46.0",
+    "soundfile",
+    "scipy"
 ]
 prompt = [
     "openai"
