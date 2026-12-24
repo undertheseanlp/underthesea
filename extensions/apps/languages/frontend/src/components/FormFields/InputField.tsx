@@ -1,19 +1,19 @@
 import { TextField } from '@mui/material'
 import React, { InputHTMLAttributes } from 'react'
-import { Control, useController } from 'react-hook-form'
+import { Control, FieldValues, Path, useController } from 'react-hook-form'
 
-export interface InputFieldProps extends InputHTMLAttributes<HTMLInputElement> {
-  name: string
-  control: Control<any>
+export interface InputFieldProps<T extends FieldValues> extends InputHTMLAttributes<HTMLInputElement> {
+  name: Path<T>
+  control: Control<T>
   label?: string
 }
 
-export function InputField({
+export function InputField<T extends FieldValues>({
   name,
   control,
   label,
   ...inputProps
-}: InputFieldProps) {
+}: InputFieldProps<T>) {
   const {
     field: { value, onChange, onBlur, ref },
     fieldState: { invalid, error },
