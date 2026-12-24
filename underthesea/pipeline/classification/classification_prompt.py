@@ -1,9 +1,8 @@
 import os
 
-import openai
+from openai import OpenAI
 
-openai.api_key = os.environ.get('OPENAI_API_KEY')
-if not openai.api_key:
+if not os.environ.get('OPENAI_API_KEY'):
     raise ValueError("Please set the OPENAI_API_KEY environment variable.")
 
 
@@ -15,13 +14,12 @@ def classify(X, domain=None):
 
     Provide a single label as the output.
     """
-    response = openai.ChatCompletion.create(
-        model="gpt-3.5-turbo",  # this may need to be changed based on available models
+    response = OpenAI().chat.completions.create(
+        model="gpt-5.6-terra",  # this may need to be changed based on available models
         messages=[
             {"role": "system", "content": "You are a helpful assistant."},
             {"role": "user", "content": user_prompt}
         ],
-        temperature=0
     )
-    output = response.choices[0].message['content'].strip()
+    output = response.choices[0].message.content.strip()
     return output

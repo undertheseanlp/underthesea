@@ -71,7 +71,7 @@ voice-asr = [
     "scipy"
 ]
 prompt = [
-    "openai"
+    "openai>=1.0.0"
 ]
 agent = []
 agent-server = [
