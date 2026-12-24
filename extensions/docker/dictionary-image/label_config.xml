@@ -1,0 +1,34 @@
+<View>
+  <Header value="$word"/>
+  <Text name="entry" value="$entry"/>
+
+  <Header value="Is this entry correct?" size="5"/>
+  <Choices name="verdict" toName="entry" choice="single" showInLine="true" required="true">
+    <Choice value="correct"/>
+    <Choice value="fixed"/>
+    <Choice value="remove"/>
+  </Choices>
+
+  <Header value="Part of speech" size="5"/>
+  <Choices name="tag" toName="entry" choice="single" showInLine="true" required="true">
+    <Choice value="noun"/>
+    <Choice value="verb"/>
+    <Choice value="adjective"/>
+    <Choice value="adverb"/>
+    <Choice value="pronoun"/>
+    <Choice value="numeral"/>
+    <Choice value="determiner"/>
+    <Choice value="preposition"/>
+    <Choice value="conjunction"/>
+    <Choice value="auxiliary"/>
+    <Choice value="interjection"/>
+    <Choice value="X"/>
+    <Choice value="Z"/>
+  </Choices>
+
+  <Header value="Definitions" size="5"/>
+  <TextArea name="definitions" toName="entry" editable="true" rows="2" placeholder="Add a definition"/>
+
+  <Header value="Comment" size="5"/>
+  <TextArea name="comment" toName="entry" editable="true" rows="2" maxSubmissions="1"/>
+</View>
