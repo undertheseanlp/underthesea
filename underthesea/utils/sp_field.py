@@ -301,9 +301,12 @@ class SubwordField(Field):
             self.embed[self.vocab[tokens]] = embed.vectors
 
     def transform(self, sequences):
-        sequences_ = [self.vi_preprocess(seq) for seq in sequences]
-        sequences_ = [self.vi_preprocess(seq) for seq in sequences]
-        sequences = sequences_
+        if self.tokenize is not None:
+            # split each word into subwords, e.g. with the PhoBERT tokenizer
+            sequences = [[self.preprocess(token) for token in seq] for seq in sequences]
+        else:
+            # released char models (e.g. vi-dp-v1a1) are trained with whole words as pieces
+            sequences = [self.vi_preprocess(seq) for seq in sequences]
         if self.fix_len <= 0:
             self.fix_len = max(len(token) for seq in sequences for token in seq)
 
@@ -311,7 +314,7 @@ class SubwordField(Field):
             if i in self.vocab:
                 return self.vocab[i]
             else:
-                return self.vocab['<unk>']
+                return self.unk_index
 
         if self.use_vocab:
             sequences = [[[get_vocab(i) for i in token] if token else [self.unk_index] for token in seq] for seq in

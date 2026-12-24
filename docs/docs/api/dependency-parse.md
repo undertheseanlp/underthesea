@@ -30,14 +30,22 @@ print(result)
 ## Function Signature
 
 ```python
-def dependency_parse(sentence: str) -> list[tuple[str, int, str]]
+def dependency_parse(
+    text: str | list[str],
+    batch_size: int = 5000,
+    buckets: int = 8,
+    model: str | None = None,
+) -> list[tuple[str, int, str]] | list[list[tuple[str, int, str]]]
 ```
 
 ## Parameters
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `sentence` | `str` | The input text to parse |
+| `text` | `str` or `list[str]` | A sentence, or a list of sentences, to parse |
+| `batch_size` | `int` | Number of tokens per batch |
+| `buckets` | `int` | Number of length buckets used for batching |
+| `model` | `str` | Name, URL or path of the parser. Default: the released `vi-dp-v1a1` model |
 
 ## Returns
 
@@ -113,6 +121,25 @@ objects = [word for word, head, rel in result if rel == 'obj']
 print(f"Subjects: {subjects}")
 print(f"Objects: {objects}")
 ```
+
+### Training a PhoBERT Parser
+
+A parser can use [PhoBERT](https://huggingface.co/vinai/phobert-base) features instead of the
+default character features. Train it on a corpus in CoNLL-X format, then pass its path as `model`:
+
+```python
+from underthesea import dependency_parse
+from underthesea.datasets.vlsp2020_dp import VLSP2020_DP
+from underthesea.trainers import ParserTrainer
+
+trainer = ParserTrainer(VLSP2020_DP(), feat='bert', bert='vinai/phobert-base')
+trainer.train(output_dir='./models/vi-dp-phobert', max_epochs=100)
+
+dependency_parse("Tôi yêu Việt Nam", model='./models/vi-dp-phobert')
+```
+
+PhoBERT itself is kept frozen; the layers on top of it are trained. No pretrained PhoBERT parser
+is released yet.
 
 ## Notes
 

@@ -40,6 +40,13 @@ class DependencyParser(underthesea.modules.nn.Model):
     """
     NAME = 'biaffine-dependency'
 
+    # hyperparameters needed to rebuild the network of a saved parser
+    HPARAMS = (
+        'feat', 'bert', 'n_embed', 'n_feat_embed', 'n_char_embed', 'n_bert_layers', 'max_len',
+        'embed_dropout', 'mix_dropout', 'n_lstm_hidden', 'n_lstm_layers', 'lstm_dropout',
+        'n_mlp_arc', 'n_mlp_rel', 'mlp_dropout',
+    )
+
     def __init__(
             self,
             n_words=None,
@@ -86,6 +93,20 @@ class DependencyParser(underthesea.modules.nn.Model):
             "n_rels": n_rels,
             'feat_pad_index': feat_pad_index,
             "feat": feat,
+            'bert': bert,
+            'n_embed': n_embed,
+            'n_feat_embed': n_feat_embed,
+            'n_char_embed': n_char_embed,
+            'n_bert_layers': n_bert_layers,
+            'max_len': max_len,
+            'embed_dropout': embed_dropout,
+            'mix_dropout': mix_dropout,
+            'n_lstm_hidden': n_lstm_hidden,
+            'n_lstm_layers': n_lstm_layers,
+            'lstm_dropout': lstm_dropout,
+            'n_mlp_arc': n_mlp_arc,
+            'n_mlp_rel': n_mlp_rel,
+            'mlp_dropout': mlp_dropout,
             'tree': False,
             'proj': False,
             'punct': False
@@ -109,7 +130,7 @@ class DependencyParser(underthesea.modules.nn.Model):
                                             pad_index=feat_pad_index,
                                             max_len=max_len,
                                             dropout=mix_dropout)
-            self.n_feat_embed = self.feat_embed.n_out
+            n_feat_embed = self.feat_embed.n_out
         elif feat == 'tag':
             self.feat_embed = nn.Embedding(num_embeddings=n_feats,
                                            embedding_dim=n_feat_embed)
@@ -273,6 +294,8 @@ class DependencyParser(underthesea.modules.nn.Model):
         args = state['args']
         transform = state['transform']
         embeddings = state['embeddings']
+        # parsers saved by older versions only have some of the hyperparameters
+        hparams = {name: args[name] for name in DependencyParser.HPARAMS if name in args}
         model = DependencyParser(
             n_words=args['n_words'],
             n_feats=args['n_feats'],
@@ -282,7 +305,8 @@ class DependencyParser(underthesea.modules.nn.Model):
             # bos_index=args.bos_index,
             feat_pad_index=args['feat_pad_index'],
             transform=transform,
-            embeddings=embeddings
+            embeddings=embeddings,
+            **hparams
         )
         model.load_pretrained(state['pretrained'])
         model.load_state_dict(state['state_dict'], False)

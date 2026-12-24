@@ -1,9 +1,43 @@
 
+import torch
 import torch.nn as nn
 from torch.nn.utils.rnn import pad_sequence
-from transformers import AutoConfig, AutoModel
+from transformers import AutoModel, AutoTokenizer
 
 from underthesea.modules.scalar_mix import ScalarMix
+
+
+class BertTokenizer:
+    r"""
+    Splits a single word into the subwords of a pretrained model in `transformers`.
+
+    PhoBERT is trained on word-segmented text in which the syllables of a word are joined by
+    underscores, while words in underthesea contain spaces (``'Việt Nam'``). They are converted
+    to the PhoBERT format (``'Việt_Nam'``) before tokenization.
+
+    Only the name of the model is pickled, so that saved parsers do not depend on the internals of
+    the tokenizers in a specific version of `transformers`.
+
+    Args:
+        model (str):
+            Path or name of the pretrained model, e.g., ``'vinai/phobert-base'``.
+    """
+
+    def __init__(self, model):
+        self.model = model
+        self.tokenizer = AutoTokenizer.from_pretrained(model)
+        self.join_syllables = 'phobert' in type(self.tokenizer).__name__.lower()
+
+    def __call__(self, word):
+        if self.join_syllables:
+            word = '_'.join(word.split())
+        return self.tokenizer.tokenize(word)
+
+    def __getstate__(self):
+        return {'model': self.model}
+
+    def __setstate__(self, state):
+        self.__init__(state['model'])
 
 
 class BertEmbedding(nn.Module):
@@ -41,8 +75,7 @@ class BertEmbedding(nn.Module):
         super().__init__()
 
         self.model = model
-        self.bert = AutoModel.from_pretrained(model,
-                                              config=AutoConfig.from_pretrained(model, output_hidden_states=True))
+        self.bert = AutoModel.from_pretrained(model)
         self.bert = self.bert.requires_grad_(requires_grad)
         self.n_layers = n_layers or self.bert.config.num_hidden_layers
         self.hidden_size = self.bert.config.hidden_size
@@ -51,6 +84,10 @@ class BertEmbedding(nn.Module):
         self.max_len = max_len
         self.dropout = dropout
         self.requires_grad = requires_grad
+        # the number of subwords that the model can encode at once
+        # RoBERTa-like models (e.g. PhoBERT) reserve the first two positions
+        max_positions = getattr(self.bert.config, 'max_position_embeddings', None)
+        self.max_subwords = max_positions - 2 if max_positions and max_positions > 2 else None
 
         self.scalar_mix = ScalarMix(self.n_layers, dropout)
         self.projection = nn.Linear(self.hidden_size, self.n_out, False) if self.hidden_size != n_out else nn.Identity()
@@ -65,6 +102,34 @@ class BertEmbedding(nn.Module):
             s += f", requires_grad={self.requires_grad}"
 
         return f"{self.__class__.__name__}({s})"
+
+    def encode(self, subwords, mask):
+        r"""
+        Encodes subwords, window by window if there are more of them than the model supports.
+
+        Args:
+            subwords (~torch.Tensor): ``[batch_size, n_subwords]``.
+            mask (~torch.BoolTensor): ``[batch_size, n_subwords]``.
+
+        Returns:
+            ~torch.Tensor:
+                Mixed hidden states of shape ``[batch_size, n_subwords, hidden_size]``.
+        """
+        n_subwords = subwords.size(1)
+        window = self.max_subwords or n_subwords
+        outputs = []
+        for start in range(0, n_subwords, window):
+            window_mask = mask[:, start:start + window]
+            # skip the sentences that end before this window
+            rows = window_mask.any(1)
+            hidden_states = self.bert(subwords[:, start:start + window][rows],
+                                      attention_mask=window_mask[rows].long(),
+                                      output_hidden_states=True).hidden_states
+            mixed = self.scalar_mix(hidden_states[-self.n_layers:])
+            output = mixed.new_zeros(*window_mask.shape, self.hidden_size)
+            output[rows] = mixed
+            outputs.append(output)
+        return torch.cat(outputs, 1)
 
     def forward(self, subwords):
         r"""
@@ -85,12 +150,8 @@ class BertEmbedding(nn.Module):
         # [batch_size, n_subwords]
         subwords = pad_sequence(subwords[mask].split(lens.tolist()), True)
         bert_mask = pad_sequence(mask[mask].split(lens.tolist()), True)
-        # return the hidden states of all layers
-        bert = self.bert(subwords, attention_mask=bert_mask.float())[-1]
-        # [n_layers, batch_size, n_subwords, hidden_size]
-        bert = bert[-self.n_layers:]
         # [batch_size, n_subwords, hidden_size]
-        bert = self.scalar_mix(bert)
+        bert = self.encode(subwords, bert_mask)
         # [batch_size, n_subwords]
         bert_lens = mask.sum(-1)
         bert_lens = bert_lens.masked_fill_(bert_lens.eq(0), 1)

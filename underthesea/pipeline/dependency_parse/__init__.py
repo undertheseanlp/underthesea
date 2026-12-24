@@ -1,19 +1,21 @@
 from underthesea.util.model_lock import model_lock
 
-uts_parser = None
+DEFAULT_MODEL = 'vi-dp-v1a1'
+
+parsers = {}
 
 
-def init_parser():
-    global uts_parser
-    if not uts_parser:
+def init_parser(model=None):
+    model = str(model or DEFAULT_MODEL)
+    if model not in parsers:
         with model_lock():
-            if not uts_parser:
+            if model not in parsers:
                 from underthesea.models.dependency_parser import DependencyParser
-                uts_parser = DependencyParser.load('vi-dp-v1a1')
-    return uts_parser
+                parsers[model] = DependencyParser.load(model)
+    return parsers[model]
 
 
-def dependency_parse(text, batch_size=5000, buckets=8):
+def dependency_parse(text, batch_size=5000, buckets=8, model=None):
     """Dependency-parse a single sentence or a batch of sentences.
 
     Args:
@@ -21,6 +23,9 @@ def dependency_parse(text, batch_size=5000, buckets=8):
         batch_size (int): number of tokens per torch batch (token-level).
             Passed straight to the model. Default: ``5000``.
         buckets (int): number of length buckets used for batching. Default: ``8``.
+        model (str): name, URL or path of the parser to use, e.g. the path of a
+            PhoBERT parser trained with ``ParserTrainer(corpus, feat='bert')``.
+            Default: the released ``vi-dp-v1a1`` model.
 
     Returns:
         For a ``str`` input: a list of ``(word, head, relation)`` tuples
@@ -36,7 +41,7 @@ def dependency_parse(text, batch_size=5000, buckets=8):
         return []
 
     sentences = [word_tokenize(t) for t in texts]
-    parser = init_parser()
+    parser = init_parser(model)
     dataset = parser.predict(sentences, batch_size=batch_size, buckets=buckets)
 
     results = []

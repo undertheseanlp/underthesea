@@ -78,14 +78,15 @@ class DependencyParserTrainer:
         if feat == 'char':
             FEAT = SubwordField('chars', pad=pad, unk=unk, bos=bos, fix_len=fix_len)
         elif feat == 'bert':
-            from transformers import AutoTokenizer
-            tokenizer = AutoTokenizer.from_pretrained(self.parser.bert)
+            from underthesea.modules.bert import BertTokenizer
+            tokenize = BertTokenizer(self.parser.bert)
+            tokenizer = tokenize.tokenizer
             FEAT = SubwordField('bert',
                                 pad=tokenizer.pad_token,
                                 unk=tokenizer.unk_token,
                                 bos=tokenizer.bos_token or tokenizer.cls_token,
                                 fix_len=fix_len,
-                                tokenize=tokenizer.tokenize)
+                                tokenize=tokenize)
             FEAT.vocab = tokenizer.get_vocab()
         else:
             FEAT = Field('tags', bos=bos)
@@ -115,8 +116,7 @@ class DependencyParserTrainer:
             unk_index=unk_index,
             feat_pad_index=feat_pad_index,
             transform=transform,
-            feat=self.parser.feat,
-            bert=self.parser.bert
+            **{name: self.parser.args[name] for name in DependencyParser.HPARAMS}
         )
         # word_field_embeddings = self.parser.embeddings[0]
         # word_field_embeddings.n_vocab = 100

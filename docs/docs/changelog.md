@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `dependency_parse(text, model=...)` — use a parser you trained, such as a PhoBERT parser ([#376](https://github.com/undertheseanlp/underthesea/issues/376))
+
+### Fixed
+
+- Dependency parsers with PhoBERT features (`ParserTrainer(corpus, feat='bert')`): words are split into PhoBERT subwords instead of being mapped to `<unk>`, saved parsers can be loaded, and sentences longer than the PhoBERT limit can be parsed ([#376](https://github.com/undertheseanlp/underthesea/issues/376))
+
 ## [9.6.0] - 2026-12-24
 
 ### Added
