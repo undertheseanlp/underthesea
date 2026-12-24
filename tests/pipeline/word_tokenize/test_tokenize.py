@@ -4,6 +4,16 @@ from underthesea.pipeline.word_tokenize.regex_tokenize import tokenize
 
 
 class TestTokenize(TestCase):
+    def test_untagged_tokens_match_tagged_spans(self):
+        text = "Ngày 12/12, ghé Hà Nội 🙂 rồi gửi thư tới abc@example.com."
+        for fixed_words in (None, ["Hà Nội"]):
+            with self.subTest(fixed_words=fixed_words):
+                options = {"fixed_words": fixed_words, "use_token_normalize": False}
+                tagged = tokenize(text, tag=True, **options)
+                words = [word for word, _tag in tagged]
+                self.assertEqual(words, tokenize(text, **options))
+                self.assertEqual(" ".join(words), tokenize(text, format="text", **options))
+
     def test_tokenize(self):
         text = u"""Tổng thống Nga coi việc Mỹ không kích căn cứ quân sự của Syria là "sự gây hấn nhằm vào một quốc gia có chủ quyền", gây tổn hại đến quan hệ Moscow-Washington."""
         actual = tokenize(text, format="text")
