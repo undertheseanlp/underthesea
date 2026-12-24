@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- `pos_tag(text, model="tre-1")` — CRF POS tagger with Universal POS tags (UPOS), using the [Tre-1](https://huggingface.co/undertheseanlp/tre-1) model ([#894](https://github.com/undertheseanlp/underthesea/issues/894))
 - `underthesea chat` — local chat TUI bridging the `claude` CLI ([#1021](https://github.com/undertheseanlp/underthesea/pull/1021))
   - Spawns `claude --print --output-format=stream-json --verbose` per turn and parses the JSONL event stream (system / assistant / result), so the user's existing `claude login` subscription provides the LLM with no API key or per-token cost
   - Tracks `session_id` from the first system event and replays it as `--resume <id>` on subsequent turns to keep conversation context
