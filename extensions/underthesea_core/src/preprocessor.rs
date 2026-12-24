@@ -106,7 +106,7 @@ fn default_negation_words() -> Vec<String> {
 ///
 /// All fields are serializable. When embedded in TextClassifier and saved
 /// to .bin, the entire config is persisted — no separate config file needed.
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Clone, Serialize, Deserialize)]
 pub struct TextPreprocessor {
     /// Convert text to lowercase. Default: true

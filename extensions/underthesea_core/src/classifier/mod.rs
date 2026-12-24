@@ -14,7 +14,7 @@ use std::fs::File;
 use std::io::{BufReader, BufWriter};
 
 /// Label class compatible with underthesea API
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Clone)]
 pub struct Label {
     #[pyo3(get, set)]
@@ -42,7 +42,7 @@ impl Label {
 }
 
 /// Sentence class compatible with underthesea API
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Clone)]
 pub struct Sentence {
     #[pyo3(get, set)]
@@ -354,7 +354,7 @@ impl FastTfIdfVectorizer {
 /// Fast Text Classifier combining TF-IDF and Linear SVM
 ///
 /// Keeps the entire pipeline in Rust to avoid FFI overhead.
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Clone, Serialize, Deserialize)]
 pub struct TextClassifier {
     vectorizer: FastTfIdfVectorizer,

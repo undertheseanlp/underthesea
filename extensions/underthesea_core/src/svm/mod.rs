@@ -13,7 +13,7 @@ use std::io::{BufReader, BufWriter};
 pub type SparseVec = Vec<(u32, f32)>;
 
 /// Linear SVM Classifier (train + predict)
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Clone, Serialize, Deserialize)]
 pub struct LinearSVC {
     weights_flat: Vec<f32>,

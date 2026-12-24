@@ -1,4 +1,4 @@
-import axios, { AxiosRequestConfig, AxiosResponse } from 'axios';
+import axios, { InternalAxiosRequestConfig, AxiosResponse } from 'axios';
 
 const axiosClient = axios.create({
   baseURL: 'http://localhost:8000/api',
@@ -9,7 +9,7 @@ const axiosClient = axios.create({
 })
 
 // Add a request interceptor
-axiosClient.interceptors.request.use(function (config: AxiosRequestConfig) {
+axiosClient.interceptors.request.use(function (config: InternalAxiosRequestConfig) {
   // Do something before request is sent
   return config;
 }, function (error) {
