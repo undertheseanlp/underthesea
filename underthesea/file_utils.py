@@ -4,8 +4,7 @@ Utilities for working with the local data set cache. Copied from flair
 import mmap
 import os
 import re
-import shutil
-import tempfile
+import uuid
 from os.path import join
 from pathlib import Path
 from urllib.parse import urlparse
@@ -75,29 +74,35 @@ def get_from_cache(url: str, cache_dir: Path = None) -> Path:
     # etag = response.headers.get("ETag")
 
     if not cache_path.exists():
-        # Download to temporary file, then copy to cache dir once finished.
-        # Otherwise you get corrupt cache entries if the download gets interrupted.
-        fd, temp_filename = tempfile.mkstemp()
-        logger.info("%s not found in cache, downloading to %s", url, temp_filename)
+        # Download to a temporary file next to the destination, then move it in place
+        # atomically, so an interrupted download or another thread or process
+        # downloading the same file never exposes a partial cache entry.
+        temp_path = cache_dir / f"{filename}.{uuid.uuid4().hex}.tmp"
+        logger.info("%s not found in cache, downloading to %s", url, temp_path)
+        try:
+            # GET file object
+            req = requests.get(url, stream=True)
+            content_length = req.headers.get('Content-Length')
+            total = int(content_length) if content_length is not None else None
+            progress = Tqdm.tqdm(unit="B", total=total)
+            with open(temp_path, 'wb') as temp_file:
+                for chunk in req.iter_content(chunk_size=1024):
+                    if chunk:  # filter out keep-alive new chunks
+                        progress.update(len(chunk))
+                        temp_file.write(chunk)
 
-        # GET file object
-        req = requests.get(url, stream=True)
-        content_length = req.headers.get('Content-Length')
-        total = int(content_length) if content_length is not None else None
-        progress = Tqdm.tqdm(unit="B", total=total)
-        with open(temp_filename, 'wb') as temp_file:
-            for chunk in req.iter_content(chunk_size=1024):
-                if chunk:  # filter out keep-alive new chunks
-                    progress.update(len(chunk))
-                    temp_file.write(chunk)
+            progress.close()
 
-        progress.close()
-
-        logger.info("copying %s to cache at %s", temp_filename, cache_path)
-        shutil.copyfile(temp_filename, str(cache_path))
-        logger.info("removing temp file %s", temp_filename)
-        os.close(fd)
-        os.remove(temp_filename)
+            logger.info("moving %s to cache at %s", temp_path, cache_path)
+            try:
+                os.replace(temp_path, cache_path)
+            except PermissionError:
+                # Windows can't replace a file that is in use: another process
+                # already downloaded it and is reading it.
+                if not cache_path.exists():
+                    raise
+        finally:
+            temp_path.unlink(missing_ok=True)
 
     return cache_path
 

@@ -21,6 +21,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - 19 unit tests (`tests/agent/assistant/test_bridge.py` + `test_session.py`) and 3 visual snapshot tests via `pytest-textual-snapshot` (`tests/agent/assistant/test_tui_snapshot.py`) under a new `[test-tui]` extra
   - End-to-end terminal tests live in a sibling `workspace_underthesea/e2e_tests/` Node project driven by [`@microsoft/tui-test`](https://github.com/microsoft/tui-test), covering both the underthesea chat TUI and the upstream `openclaw chat` against a parallel persona workspace
 
+### Fixed
+
+- Make the pipeline functions safe to call from several threads and processes ([#98](https://github.com/undertheseanlp/underthesea/issues/98))
+  - Models are loaded once under a lock: concurrent first calls no longer fail with `'NoneType' object has no attribute 'process'`
+  - Downloaded models are moved into the cache atomically, so a concurrent reader never sees a partial file
+
 ### Changed
 
 - Rename CLI commands so the verb form matches the upstream OpenClaw surface ([#1021](https://github.com/undertheseanlp/underthesea/pull/1021))

@@ -1,13 +1,36 @@
 from os.path import dirname, join
 
+from underthesea.util.model_lock import model_lock
+
 from .model_crf import CRFPOSTagPredictor
 
 pos_model_v2 = None
 pos_model_tre1 = None
 
 
+def _load_model_v2():
+    global pos_model_v2
+    with model_lock():
+        if pos_model_v2 is None:
+            # Lazy import to avoid loading underthesea_core at module load time
+            from underthesea.models.fast_crf_sequence_tagger import FastCRFSequenceTagger
+            tagger = FastCRFSequenceTagger()
+            tagger.load(join(dirname(__file__), "models", "pos_crf_vlsp2013_20230303"))
+            # Publish the model only once loaded: other threads read it without the lock
+            pos_model_v2 = tagger
+    return pos_model_v2
+
+
+def _load_model_tre1():
+    global pos_model_tre1
+    with model_lock():
+        if pos_model_tre1 is None:
+            from .model_tre1 import Tre1POSTagger
+            pos_model_tre1 = Tre1POSTagger()
+    return pos_model_tre1
+
+
 def pos_tag(sentence, format=None, model=None, restore_diacritics=False):
-    global pos_model_v2, pos_model_tre1
     """
     Vietnamese POS tagging
 
@@ -48,24 +71,17 @@ def pos_tag(sentence, format=None, model=None, restore_diacritics=False):
 
     sentence = word_tokenize(sentence, restore_diacritics=restore_diacritics)
     if model == "v2.0":
-        if pos_model_v2 is None:
-            # Lazy import to avoid loading underthesea_core at module load time
-            from underthesea.models.fast_crf_sequence_tagger import FastCRFSequenceTagger
-            pos_model_v2 = FastCRFSequenceTagger()
-            wd = dirname(__file__)
-            pos_model_v2.load(join(wd, "models", "pos_crf_vlsp2013_20230303"))
+        tagger = pos_model_v2 or _load_model_v2()
         tokens = sentence
         features = [[token] for token in sentence]
-        tags = pos_model_v2.predict(features)
+        tags = tagger.predict(features)
         # output of pos_model_v2 in in BOI format B-N, B-CH, B-V,...
         # remove prefix B-
         tags = [tag[2:] for tag in tags]
         result = list(zip(tokens, tags))
     elif model == "tre-1":
-        if pos_model_tre1 is None:
-            from .model_tre1 import Tre1POSTagger
-            pos_model_tre1 = Tre1POSTagger()
-        result = pos_model_tre1.predict(sentence)
+        tagger = pos_model_tre1 or _load_model_tre1()
+        result = tagger.predict(sentence)
     else:
         crf_model = CRFPOSTagPredictor.Instance()
         result = crf_model.predict(sentence, format)

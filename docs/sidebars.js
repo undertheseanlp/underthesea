@@ -73,6 +73,7 @@ const sidebars = {
         'api/asr',
         'api/agent',
         'api/convert-address',
+        'api/parallel',
       ],
     },
     {

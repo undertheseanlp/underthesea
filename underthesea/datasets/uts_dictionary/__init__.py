@@ -51,8 +51,10 @@ class UTSDictionary:
         )
 
         with open(data_path, encoding="utf-8") as f:
-            self._words = [line.strip() for line in f if line.strip()]
-        self._word_set = set(self._words)
+            words = [line.strip() for line in f if line.strip()]
+        self._word_set = set(words)
+        # Assigned last: other threads use it to check that the loading is complete
+        self._words = words
 
     @property
     def words(self) -> list[str]:
