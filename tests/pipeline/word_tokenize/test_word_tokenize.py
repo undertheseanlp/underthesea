@@ -74,6 +74,19 @@ class TestWordTokenize(TestCase):
         expected = "000 85 ."
         self.assertEqual(actual, expected)
 
+    # from issue 397
+    # link: https://github.com/undertheseanlp/underthesea/issues/397
+    def test_compound_words(self):
+        text = "Chàng trai 9X Quảng Trị khởi nghiệp từ nấm sò"
+        expected = ["Chàng trai", "9X", "Quảng Trị", "khởi nghiệp", "từ", "nấm", "sò"]
+        self.assertEqual(expected, word_tokenize(text))
+        self.assertEqual("Chàng_trai 9X Quảng_Trị khởi_nghiệp từ nấm sò", word_tokenize(text, format="text"))
+
+    def test_compound_words_2(self):
+        # the model joins "trai trẻ"
+        self.assertEqual(["Chàng trai", "trẻ"], word_tokenize("Chàng trai trẻ"))
+        self.assertEqual(["Một", "chàng trai"], word_tokenize("Một chàng trai"))
+
     def test_fixed_words(self):
         text = 'tôi không biết'
         fixed_words = ['không biết']
