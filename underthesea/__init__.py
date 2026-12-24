@@ -26,6 +26,7 @@ from underthesea.version import __version__ as __version__
 # TOP-LEVEL MODULES
 ###########################################################
 from .pipeline.chunking import chunk
+from .pipeline.keyword_extraction import extract_keywords
 from .pipeline.ner import ner
 from .pipeline.pos_tag import pos_tag
 from .pipeline.restore_diacritics import restore_diacritics
@@ -64,6 +65,7 @@ __all__ = [
     'pos_tag',
     'chunk',
     'ner',
+    'extract_keywords',
     'lang_detect',
     'classify',
     # 'sentiment',

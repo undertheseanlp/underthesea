@@ -261,6 +261,7 @@ See full documentation at [NLP.md](NLP.md).
 | POS Tagging | `pos_tag(text)` |
 | Chunking | `chunk(text)` |
 | Named Entity Recognition | `ner(text)` |
+| Keyword Extraction | `extract_keywords(text)` |
 | Text Classification | `classify(text)` |
 | Sentiment Analysis | `sentiment(text)` |
 | Language Detection | `lang_detect(text)` |
