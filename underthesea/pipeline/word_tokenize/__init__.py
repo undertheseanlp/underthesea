@@ -6,12 +6,6 @@ from .regex_tokenize import tokenize
 
 word_tokenize_model = None
 
-# Two-syllable words that the training corpus annotates as two separate words,
-# so that the model splits them even though they are in its dictionary (#397)
-COMPOUND_WORDS = {
-    ("chàng", "trai"),
-}
-
 
 def _load_model():
     global word_tokenize_model
@@ -24,20 +18,6 @@ def _load_model():
             # Publish the model only once loaded: other threads read it without the lock
             word_tokenize_model = model
     return word_tokenize_model
-
-
-def _join_compound_words(tokens, tags):
-    """Correct the tags of COMPOUND_WORDS which the model split"""
-    tags = list(tags)
-    for i in range(1, len(tokens)):
-        if tags[i - 1] == "I-W" or tags[i] == "I-W":
-            continue
-        if (tokens[i - 1].lower(), tokens[i].lower()) in COMPOUND_WORDS:
-            tags[i] = "I-W"
-            # "chàng | trai trẻ" becomes "chàng trai | trẻ", not "chàng trai trẻ"
-            if i + 1 < len(tags) and tags[i + 1] == "I-W":
-                tags[i + 1] = "B-W"
-    return tags
 
 
 def word_tokenize(sentence, format=None, use_token_normalize=True, fixed_words=None,
@@ -84,7 +64,7 @@ def word_tokenize(sentence, format=None, use_token_normalize=True, fixed_words=N
     tokens = tokenize(sentence, use_token_normalize=use_token_normalize, fixed_words=fixed_words)
     features = [[token] for token in tokens]
     model = word_tokenize_model or _load_model()
-    tags = _join_compound_words(tokens, model.predict(features))
+    tags = model.predict(features)
 
     output = []
     num_words = 0
