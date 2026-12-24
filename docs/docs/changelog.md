@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [9.6.0] - 2026-12-24
+
 ### Added
 
 - `asr(audio)` and `underthesea asr` — Vietnamese speech recognition with Whisper models, under a new `[voice-asr]` extra ([#173](https://github.com/undertheseanlp/underthesea/issues/173))
@@ -20,22 +22,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - New `[assistant]` optional extra (`textual>=0.50`, `rich>=13.0`); the rest of the assistant module is import-safe without it
   - 19 unit tests (`tests/agent/assistant/test_bridge.py` + `test_session.py`) and 3 visual snapshot tests via `pytest-textual-snapshot` (`tests/agent/assistant/test_tui_snapshot.py`) under a new `[test-tui]` extra
   - End-to-end terminal tests live in a sibling `workspace_underthesea/e2e_tests/` Node project driven by [`@microsoft/tui-test`](https://github.com/microsoft/tui-test), covering both the underthesea chat TUI and the upstream `openclaw chat` against a parallel persona workspace
-
-### Fixed
-
-- Make the pipeline functions safe to call from several threads and processes ([#98](https://github.com/undertheseanlp/underthesea/issues/98))
-  - Models are loaded once under a lock: concurrent first calls no longer fail with `'NoneType' object has no attribute 'process'`
-  - Downloaded models are moved into the cache atomically, so a concurrent reader never sees a partial file
+- `restore_diacritics(text)` — restore diacritics for Vietnamese text written without them ([#1076](https://github.com/undertheseanlp/underthesea/pull/1076))
+- `restore_diacritics` option for `word_tokenize` and `pos_tag` ([#200](https://github.com/undertheseanlp/underthesea/issues/200))
+- `tts(text, backend="vieneu")` — optional VieNeu-TTS backend, under a new `[voice-vieneu]` extra ([#1048](https://github.com/undertheseanlp/underthesea/pull/1048))
+- `dependency_parse` accepts a list of sentences and parses them in batches ([#1038](https://github.com/undertheseanlp/underthesea/pull/1038))
+- Agent: parallel tool calls, tool error recovery, `@tool` decorator, retry of transient HTTP failures and token usage tracking ([#1015](https://github.com/undertheseanlp/underthesea/pull/1015))
 
 ### Changed
 
 - Rename CLI commands so the verb form matches the upstream OpenClaw surface ([#1021](https://github.com/undertheseanlp/underthesea/pull/1021))
   - `underthesea chat` — was `underthesea assistant` (the chat TUI introduced in this release)
   - `underthesea agent` — was `underthesea chat` (the Next.js + Node web app already shipped in v9.4)
+- Agent: tool failures are now fed back to the model by default; pass `tool_error_handling="raise"` for the previous behavior ([#1015](https://github.com/undertheseanlp/underthesea/pull/1015))
+- Agent: update the default Anthropic and Gemini models, whose previous versions were retired ([#1059](https://github.com/undertheseanlp/underthesea/pull/1059))
+- Speed up untagged word tokenization ([#1134](https://github.com/undertheseanlp/underthesea/pull/1134))
 
 ### Fixed
 
+- Make the pipeline functions safe to call from several threads and processes ([#98](https://github.com/undertheseanlp/underthesea/issues/98))
+  - Models are loaded once under a lock: concurrent first calls no longer fail with `'NoneType' object has no attribute 'process'`
+  - Downloaded models are moved into the cache atomically, so a concurrent reader never sees a partial file
 - `tts` with recent JAX versions, which removed the `a_min`/`a_max` arguments of `jnp.clip`, and add the missing `scipy` dependency to `[voice]` ([#173](https://github.com/undertheseanlp/underthesea/issues/173))
+- `fixed_words` no longer leaks into later `word_tokenize` calls ([#1075](https://github.com/undertheseanlp/underthesea/pull/1075))
+- `ner` in deep mode keeps hyphenated person names as one entity ([#1121](https://github.com/undertheseanlp/underthesea/pull/1121))
+- Repeated `pos_tag` v2 calls after the model is cached ([#1084](https://github.com/undertheseanlp/underthesea/pull/1084))
+- `import underthesea` no longer loads the translation backend ([#1053](https://github.com/undertheseanlp/underthesea/pull/1053)) or changes the root logger of the host application ([#1051](https://github.com/undertheseanlp/underthesea/pull/1051))
+- Anthropic provider skips `temperature` for models that reject it ([#1128](https://github.com/undertheseanlp/underthesea/pull/1128))
+- Gemini provider groups parallel tool responses, uses the real function name ([#1130](https://github.com/undertheseanlp/underthesea/pull/1130)) and preserves `thoughtSignature` ([#1129](https://github.com/undertheseanlp/underthesea/pull/1129))
 
 ### Documentation
 
