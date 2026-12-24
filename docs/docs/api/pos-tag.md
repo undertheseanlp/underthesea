@@ -30,7 +30,7 @@ def pos_tag(
 |-----------|------|---------|-------------|
 | `sentence` | `str` | | The input text to tag |
 | `format` | `str` | `None` | Output format (currently only `None` supported) |
-| `model` | `str` | `None` | Path to custom model |
+| `model` | `str` | `None` | Model to use: `None` (default), `"v2.0"` or `"tre-1"` |
 
 ## Returns
 
@@ -55,6 +55,21 @@ def pos_tag(
 | `X` | Unknown | - |
 | `CH` | Punctuation | . , ? ! |
 
+### Universal POS tags (`model="tre-1"`)
+
+[Tre-1](https://huggingface.co/undertheseanlp/tre-1) returns [Universal POS tags](https://universaldependencies.org/u/pos/) instead of the tags above.
+
+| Tag | Description | Tag | Description |
+|-----|-------------|-----|-------------|
+| `ADJ` | Adjective | `NUM` | Numeral |
+| `ADP` | Adposition | `PART` | Particle |
+| `ADV` | Adverb | `PRON` | Pronoun |
+| `AUX` | Auxiliary | `PROPN` | Proper noun |
+| `CCONJ` | Coordinating conjunction | `PUNCT` | Punctuation |
+| `DET` | Determiner | `SCONJ` | Subordinating conjunction |
+| `INTJ` | Interjection | `VERB` | Verb |
+| `NOUN` | Noun | `X` | Other |
+
 ## Examples
 
 ### Basic Usage
@@ -74,6 +89,15 @@ for word, tag in tagged:
 # Sài Gòn: Np
 # bị: V
 # truy quét: V
+```
+
+### Universal POS Tags
+
+```python
+from underthesea import pos_tag
+
+pos_tag("Tôi yêu Việt Nam", model="tre-1")
+# [('Tôi', 'PRON'), ('yêu', 'VERB'), ('Việt Nam', 'PROPN')]
 ```
 
 ### Filtering by POS Tag
@@ -109,5 +133,6 @@ for sentence in sentences:
 ## Notes
 
 - Word segmentation is performed automatically before POS tagging
-- The model is trained on Vietnamese treebank data
+- The default model is trained on Vietnamese treebank data
+- Tre-1 is a CRF model trained on [UDD-1](https://huggingface.co/datasets/undertheseanlp/UDD-1), with 95.9% accuracy on its test set (gold word segmentation)
 - Proper nouns (Np) include names, locations, organizations

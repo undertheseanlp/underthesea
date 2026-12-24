@@ -3,10 +3,11 @@ from os.path import dirname, join
 from .model_crf import CRFPOSTagPredictor
 
 pos_model_v2 = None
+pos_model_tre1 = None
 
 
 def pos_tag(sentence, format=None, model=None):
-    global pos_model_v2
+    global pos_model_v2, pos_model_tre1
     """
     Vietnamese POS tagging
 
@@ -15,6 +16,9 @@ def pos_tag(sentence, format=None, model=None):
 
     sentence: {unicode, str}
         Raw sentence
+    model: str, optional
+        None (default) and "v2.0" use the VLSP tagset (N, V, A, ...),
+        "tre-1" uses Universal POS tags (NOUN, VERB, ADJ, ...)
 
     Returns
     =======
@@ -52,6 +56,11 @@ def pos_tag(sentence, format=None, model=None):
         # remove prefix B-
         tags = [tag[2:] for tag in tags]
         result = list(zip(tokens, tags))
+    elif model == "tre-1":
+        if pos_model_tre1 is None:
+            from .model_tre1 import Tre1POSTagger
+            pos_model_tre1 = Tre1POSTagger()
+        result = pos_model_tre1.predict(sentence)
     else:
         crf_model = CRFPOSTagPredictor.Instance()
         result = crf_model.predict(sentence, format)
