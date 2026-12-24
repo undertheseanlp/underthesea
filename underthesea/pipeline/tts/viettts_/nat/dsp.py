@@ -126,5 +126,5 @@ class MelFilter:
         )
         mag = jnp.sqrt(jnp.square(spec.real) + jnp.square(spec.imag) + 1e-9)
         mel = jnp.einsum("ms,sfn->nfm", self.melfb, mag)
-        cond = jnp.log(jnp.clip(mel, a_min=1e-5, a_max=None))
+        cond = jnp.log(jnp.clip(mel, 1e-5))
         return cond

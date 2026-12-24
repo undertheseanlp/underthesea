@@ -27,7 +27,7 @@ use std::collections::HashSet;
 /// ===========================
 /// offset1, offset2 and column may contains negative value (for offset value)
 /// Supported functions: lower, isdigit, istitle, is_in_dict
-*/
+ */
 #[derive(Debug)]
 pub struct FeatureTemplate {
     syntax: String,

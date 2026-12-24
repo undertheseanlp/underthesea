@@ -47,7 +47,7 @@ rand = "0.8"                # Random number generation for SGD shuffling
 unicode-normalization = "0.1"  # Unicode NFC normalization for Vietnamese text
 
 [dependencies.pyo3]
-version = "0.25.1"
+version = "0.29.0"
 features = ["extension-module"]
 
 [dev-dependencies]

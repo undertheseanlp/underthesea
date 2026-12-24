@@ -70,6 +70,7 @@ const sidebars = {
         'api/translate',
         'api/lang-detect',
         'api/tts',
+        'api/asr',
         'api/agent',
         'api/convert-address',
         'api/parallel',

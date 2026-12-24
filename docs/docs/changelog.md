@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- `asr(audio)` and `underthesea asr` — Vietnamese speech recognition with Whisper models, under a new `[voice-asr]` extra ([#173](https://github.com/undertheseanlp/underthesea/issues/173))
 - `pos_tag(text, model="tre-1")` — CRF POS tagger with Universal POS tags (UPOS), using the [Tre-1](https://huggingface.co/undertheseanlp/tre-1) model ([#894](https://github.com/undertheseanlp/underthesea/issues/894))
 - `underthesea chat` — local chat TUI bridging the `claude` CLI ([#1021](https://github.com/undertheseanlp/underthesea/pull/1021))
   - Spawns `claude --print --output-format=stream-json --verbose` per turn and parses the JSONL event stream (system / assistant / result), so the user's existing `claude login` subscription provides the LLM with no API key or per-token cost
@@ -31,6 +32,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Rename CLI commands so the verb form matches the upstream OpenClaw surface ([#1021](https://github.com/undertheseanlp/underthesea/pull/1021))
   - `underthesea chat` — was `underthesea assistant` (the chat TUI introduced in this release)
   - `underthesea agent` — was `underthesea chat` (the Next.js + Node web app already shipped in v9.4)
+
+### Fixed
+
+- `tts` with recent JAX versions, which removed the `a_min`/`a_max` arguments of `jnp.clip`, and add the missing `scipy` dependency to `[voice]` ([#173](https://github.com/undertheseanlp/underthesea/issues/173))
 
 ### Documentation
 

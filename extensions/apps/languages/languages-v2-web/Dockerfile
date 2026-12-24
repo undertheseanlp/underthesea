@@ -1,7 +1,7 @@
 # Dockerfile for building the React app with TypeScript
 
 # Step 1: Use an official Node.js image to create the build environment
-FROM node:18-alpine AS build
+FROM node:22-alpine AS build
 
 # Set the working directory
 WORKDIR /app

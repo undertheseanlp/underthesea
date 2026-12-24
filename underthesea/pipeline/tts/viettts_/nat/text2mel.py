@@ -96,7 +96,7 @@ def text2mel(
     durations = predict_duration(tokens, duration_ckpt)
     durations = jnp.where(
         np.array(tokens)[None, :] == FLAGS.sil_index,
-        jnp.clip(durations, a_min=silence_duration, a_max=None),
+        jnp.clip(durations, silence_duration),
         durations,
     )
     durations = jnp.where(

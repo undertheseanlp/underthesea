@@ -42,6 +42,17 @@ def tts(text, backend):
 
 
 @main.command()
+@click.argument('audio', type=click.Path(exists=True, dir_okay=False))
+@click.option('--model', '-m', default=None,
+              help='Hugging Face id or local path of a Whisper model')
+def asr(audio, model):
+    """Transcribe a Vietnamese AUDIO file to text."""
+    from underthesea.pipeline.asr import DEFAULT_MODEL
+    from underthesea.pipeline.asr import asr as underthesea_asr
+    click.echo(underthesea_asr(audio, model=model or DEFAULT_MODEL))
+
+
+@main.command()
 @click.argument('model', required=True)
 def remove_model(model):
     ModelFetcher.remove(model)
