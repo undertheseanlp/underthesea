@@ -20,7 +20,8 @@ underthesea/
 │   ├── sentiment/         # Sentiment analysis
 │   ├── translate/         # Translation
 │   ├── lang_detect/       # Language detection
-│   └── tts/               # Text-to-speech
+│   ├── tts/               # Text-to-speech
+│   └── asr/               # Speech recognition
 ├── models/                # Model implementations
 ├── datasets/              # Built-in datasets
 ├── corpus/                # Corpus handling

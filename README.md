@@ -267,6 +267,7 @@ See full documentation at [NLP.md](NLP.md).
 | Dependency Parsing | `dependency_parse(text)` |
 | Translation | `translate(text)` |
 | Text-to-Speech | `tts(text)` |
+| Speech Recognition | `asr(audio)` |
 
 ```python
 from underthesea import word_tokenize, ner, sentiment
