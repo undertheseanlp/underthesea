@@ -44,13 +44,15 @@ class TestWordTokenize(TestCase):
     def test_word_tokenize_2(self):
         """ Case with special character tab
         """
-        signal.signal(signal.SIGALRM, timeout_handler)
+        previous_handler = signal.signal(signal.SIGALRM, timeout_handler)
         signal.alarm(1)
         try:
             text = u"""000000000000_753889211466429	"""
             word_tokenize(text)
-        except Exception as e:
-            raise (e)
+        finally:
+            # Cancel the alarm, otherwise it goes off in a later test
+            signal.alarm(0)
+            signal.signal(signal.SIGALRM, previous_handler)
 
     def test_word_tokenize_3(self):
         text = "Thời Trần, những người đứng đầu xã được gọi là Xã quan."
