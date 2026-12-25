@@ -49,8 +49,13 @@ class TestDictionary2026(TestCase):
                     self.assertNotEqual(word, related)
 
     def test_model_definitions_are_marked(self):
-        entry = self.dictionary.lookup("xảy ra")
-        self.assertIn("underthesea-model", entry["sources"])
         for word, entry in self.dictionary.words.items():
             marked = any(sense.get("origin") == "model" for sense in entry["senses"])
             self.assertEqual(marked, "underthesea-model" in entry["sources"], word)
+
+    def test_reviewed_words(self):
+        entry = self.dictionary.lookup("xảy ra")
+        self.assertIn("underthesea", entry["sources"])
+        self.assertNotIn("origin", entry["senses"][0])
+        for word in ["trường đại học", "ôtô"]:
+            self.assertIsNone(self.dictionary.lookup(word))

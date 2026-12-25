@@ -54,6 +54,8 @@ Tần suất của từ ghép có thể cao hơn thực tế vì chuỗi âm ti�
 - Định nghĩa do mô hình ngôn ngữ viết, chưa được người duyệt. Đã so với Wiktionary tiếng Việt và viết lại các câu quá giống. Không so được với các từ điển có bản quyền.
 - Chỉ giữ quan hệ trỏ tới từ có trong từ điển. Vì vậy một số cặp chắc chắn bị bỏ do thiếu mục từ: "bạn trai", "sau khi", "câu trả lời", "nỗi buồn", "hằng năm", "lá thư", "độ tuổi".
 
+Kết quả duyệt (bản 2026.2.1): 68 mục được duyệt, 2 mục bị loại, 65 mục bỏ qua để xem lại sau, 81 mục chưa xem.
+
 ## Chạy lại khảo sát
 
 ```bash

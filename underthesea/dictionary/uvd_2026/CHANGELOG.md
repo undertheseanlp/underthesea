@@ -1,5 +1,15 @@
 # Changelog
 
+## [2026.2.1] - 2026-12-25
+
+### Changed
+
+- 68 trong 216 mục từ của bản 2026.2.0 (82 định nghĩa) đã được người duyệt, nên bỏ nhãn `origin: model`. Còn 146 mục (158 định nghĩa) chưa duyệt.
+
+### Removed
+
+- Bỏ mục từ "trường đại học" và "ôtô" (sai chính tả, đã có "ô tô") theo kết quả duyệt.
+
 ## [2026.2.0] - 2026-12-25
 
 ### Added

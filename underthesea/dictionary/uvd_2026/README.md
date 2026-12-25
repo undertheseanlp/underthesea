@@ -6,11 +6,11 @@ Từ điển tiếng Việt đi kèm underthesea, dùng được không cần m�
 
 | | Số lượng |
 |---|---:|
-| Mục từ | 79.367 |
-| Mục từ có định nghĩa | 31.547 |
-| Định nghĩa | 42.259 |
-| Định nghĩa do mô hình viết, chưa duyệt | 242 |
-| Định nghĩa có từ đồng nghĩa | 36 |
+| Mục từ | 79.365 |
+| Mục từ có định nghĩa | 31.545 |
+| Định nghĩa | 42.257 |
+| Định nghĩa do mô hình viết, chưa duyệt | 158 |
+| Định nghĩa có từ đồng nghĩa | 35 |
 | Định nghĩa có từ trái nghĩa | 26 |
 
 47.820 mục từ còn lại chưa có định nghĩa.
@@ -51,11 +51,11 @@ Mỗi định nghĩa có thể có thêm các trường tùy chọn, chỉ xuấ
 
 - `hongocduc`, `tudientv`, `wiktionary`: danh sách mục từ tổng hợp trong `extensions/datasets/DI_Vietnamese-UVD`.
 - `underthesea`: từ điển có định nghĩa đi kèm underthesea từ trước, và các từ bổ sung trong `additions_2026.yaml`.
-- `underthesea-model`: định nghĩa do mô hình ngôn ngữ viết, trong `additions_2026_model.yaml`.
+- `underthesea-model`: định nghĩa do mô hình ngôn ngữ viết và chưa được người duyệt, trong `additions_2026_model.yaml`. Khi đã duyệt, chuyển từ sang `additions_2026.yaml`.
 
 ## Cập nhật
 
-Không sửa trực tiếp `data.jsonl`. Thêm từ vào `extensions/datasets/DI_Vietnamese-UVD/corpus/additions_2026.yaml` (hoặc `additions_2026_model.yaml` nếu do mô hình viết), rồi chạy:
+Không sửa trực tiếp `data.jsonl`. Thêm từ vào `extensions/datasets/DI_Vietnamese-UVD/corpus/additions_2026.yaml` (hoặc `additions_2026_model.yaml` nếu do mô hình viết), rồi chạy lệnh dưới đây. Các từ bị loại khi duyệt nằm trong `removed_2026.yaml`.
 
 ```bash
 python extensions/datasets/DI_Vietnamese-UVD/scripts/build_2026.py

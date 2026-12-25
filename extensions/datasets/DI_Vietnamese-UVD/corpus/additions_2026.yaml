@@ -1,5 +1,6 @@
 # Words added or defined by underthesea for the 2026 dictionary.
 # Definitions are written for this project, not copied from another dictionary.
+# The words from "cho biết" on were written by a language model, then approved by a person.
 - word: nhúng chàm
   senses:
   - pos: V
@@ -24,3 +25,513 @@
     sub_pos: Nt
     definition: người con gái trẻ tuổi, đã trưởng thành
     example: "một cô gái trẻ"
+- word: cho biết
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: nói ra hoặc đưa ra thông tin để người khác biết
+    example: công an cho biết đã bắt được thủ phạm ~ xin cho biết ý kiến
+- word: trong khi
+  senses:
+  - pos: C
+    sub_pos: C
+    definition: từ biểu thị thời gian một việc đang diễn ra, làm nền cho một việc khác xảy ra cùng lúc
+    example: đừng nói chuyện trong khi ăn
+    synonyms:
+    - trong lúc
+  - pos: C
+    sub_pos: C
+    definition: từ biểu thị ý đối chiếu giữa hai việc, hai tình trạng trái ngược nhau
+    example: nhà này thừa ăn, trong khi nhà bên phải chạy gạo từng bữa
+- word: sau đó
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp biểu thị điều sắp nêu ra diễn ra tiếp theo điều vừa nói đến
+    example: học xong phổ thông, sau đó đi làm
+- word: xảy ra
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: '[sự việc, thường là không hay] phát sinh và diễn ra trong thực tế'
+    example: tai nạn xảy ra lúc nửa đêm ~ đề phòng mọi việc có thể xảy ra
+- word: cho rằng
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: có ý kiến, nhận định như thế nào đó về một điều
+    example: nhiều người cho rằng anh ấy vô tội
+- word: như vậy
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng để chỉ tính chất, mức độ hoặc cách thức đúng như điều vừa nói đến hoặc đang thấy
+    example: làm như vậy là đúng ~ ai lại nói như vậy
+    synonyms:
+    - như thế
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng ở đầu câu để nêu kết luận rút ra từ điều đã nói
+    example: như vậy, đội khách đã thắng chung cuộc
+- word: năm nay
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: năm hiện tại, năm đang nói
+    example: năm nay được mùa ~ mùa đông năm nay rét hơn mọi năm
+- word: diễn ra
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: '[sự việc, hoạt động] được tiến hành hoặc xảy ra trong một khoảng thời gian, ở một nơi nào đó'
+    example: buổi lễ diễn ra trong không khí trang nghiêm
+- word: so với
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng để nêu đối tượng được lấy làm chuẩn khi so sánh
+    example: giá tăng gấp đôi so với năm ngoái
+- word: như thế
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng để chỉ tính chất, mức độ hoặc cách thức đúng như điều vừa nói đến hoặc đang thấy
+    example: đừng nói như thế ~ một người tốt như thế thật hiếm
+    synonyms:
+    - như vậy
+- word: đưa ra
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: nêu lên hoặc trình ra để mọi người biết, xem xét
+    example: đưa ra nhiều dẫn chứng ~ đưa ra quyết định cuối cùng
+- word: trước khi
+  senses:
+  - pos: C
+    sub_pos: C
+    definition: từ biểu thị một việc diễn ra sớm hơn việc sắp nêu
+    example: rửa tay trước khi ăn
+- word: trận đấu
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: cuộc thi đấu thể thao giữa hai bên để phân định thắng thua
+    example: trận đấu kết thúc với tỉ số hoà ~ trọng tài cho dừng trận đấu
+- word: số tiền
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: lượng tiền cụ thể được nói đến
+    example: số tiền quyên góp được khá lớn
+- word: bên cạnh
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: vị trí ở sát ngay cạnh, rất gần
+    example: ngồi bên cạnh mẹ ~ ngôi nhà bên cạnh
+  - pos: C
+    sub_pos: C
+    definition: từ biểu thị điều sắp nêu ra cùng tồn tại với một điều khác được nói đến trong câu
+    example: bên cạnh thành tích, vẫn còn nhiều thiếu sót
+- word: đội bóng
+  senses:
+  - pos: N
+    sub_pos: Nu
+    definition: tập thể cầu thủ được tổ chức để cùng luyện tập và thi đấu một môn bóng
+    example: đội bóng của trường ~ đội bóng vừa thay huấn luyện viên
+- word: gần đây
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: khoảng thời gian không lâu trước lúc đang nói
+    example: gần đây trời hay mưa ~ mấy năm gần đây
+    synonyms:
+    - mới đây
+  - pos: N
+    sub_pos: Na
+    definition: khu vực ở không xa chỗ đang nói
+    example: nhà tôi ở gần đây
+- word: cảm thấy
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: nhận biết được một trạng thái, một tình cảm nào đó trong mình bằng cảm giác hoặc cảm tính
+    example: cảm thấy mệt ~ cảm thấy vui khi được giúp người khác
+- word: cuộc thi
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: hoạt động có tổ chức để những người tham gia tranh tài theo thể lệ chung
+    example: cuộc thi hát dân ca ~ thể lệ cuộc thi
+- word: kéo dài
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: tiếp diễn lâu hơn bình thường hoặc lâu hơn dự định
+    example: cuộc họp kéo dài đến tận khuya
+  - pos: V
+    sub_pos: Vt
+    definition: làm cho dài thêm về thời gian hoặc về khoảng cách
+    example: kéo dài thời hạn hợp đồng ~ kéo dài đường ống
+    antonyms:
+    - rút ngắn
+- word: vượt qua
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đi qua được một nơi có trở ngại
+    example: vượt qua đèo
+  - pos: V
+    sub_pos: Vt
+    definition: khắc phục được khó khăn, thử thách
+    example: vượt qua nỗi đau mất con ~ vượt qua vòng loại
+- word: con đường
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: lối đi nối liền các nơi, thường được làm rộng để người và xe đi lại
+    example: con đường làng rợp bóng tre
+  - pos: N
+    sub_pos: Na
+    definition: cách thức hoạt động, hướng đi để đạt tới mục đích
+    example: con đường học vấn ~ con đường dẫn đến thành công
+- word: câu hỏi
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: câu hoặc vấn đề đưa ra để người khác trả lời
+    example: đặt câu hỏi ~ câu hỏi trắc nghiệm
+- word: khác nhau
+  senses:
+  - pos: A
+    sub_pos: Ar
+    definition: không giống nhau
+    example: hai chị em tính nết khác nhau ~ nhiều ý kiến khác nhau
+    antonyms:
+    - giống nhau
+- word: ngôi nhà
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: công trình xây dựng có mái, có tường vách để ở, xét về mặt là từng cái riêng lẻ
+    example: ngôi nhà ba tầng ~ xây lại ngôi nhà cũ
+- word: người dùng
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người sử dụng một sản phẩm, một dịch vụ, thường là thiết bị hoặc phần mềm
+    example: điện thoại được nhiều người dùng ưa chuộng ~ mật khẩu của người dùng
+- word: vụ án
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: sự việc có dấu hiệu phạm pháp hoặc có tranh chấp được đưa ra cơ quan pháp luật giải quyết
+    example: vụ án giết người ~ khởi tố vụ án
+- word: đi làm
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đến nơi làm việc để làm công việc thường ngày
+    example: sáng nào chị cũng đi làm bằng xe buýt
+  - pos: V
+    sub_pos: Vt
+    definition: bắt đầu có việc làm, có nghề nghiệp để kiếm sống
+    example: tốt nghiệp xong là đi làm ngay
+- word: cặp đôi
+  senses:
+  - pos: N
+    sub_pos: Ng
+    definition: hai người hoặc hai cá thể gắn với nhau thành một đôi, thường nói về đôi nam nữ yêu nhau
+    example: cặp đôi vừa tổ chức lễ cưới
+- word: hàng ngày
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: như hằng ngày
+    example: công việc hàng ngày
+    synonyms:
+    - hằng ngày
+- word: một thời
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: khoảng thời gian đã qua, thường để lại dấu ấn đáng nhớ
+    example: ca sĩ nổi tiếng một thời ~ nhớ lại một thời gian khổ
+- word: căn nhà
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: nhà ở, thường là không lớn, xét về mặt là từng cái riêng lẻ
+    example: căn nhà cấp bốn ~ thuê một căn nhà nhỏ
+- word: người đẹp
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người phụ nữ có nhan sắc
+    example: người đẹp nổi tiếng trong vùng ~ cuộc thi người đẹp
+    synonyms:
+    - mĩ nhân
+- word: niềm vui
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: trạng thái tình cảm vui sướng, thoả mãn
+    example: niềm vui chiến thắng ~ chia sẻ niềm vui
+- word: tòa nhà
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: ngôi nhà to, thường có nhiều tầng
+    example: tòa nhà hai mươi tầng
+- word: sinh ra
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đẻ ra, làm cho ra đời
+    example: chị sinh ra được hai cô con gái
+  - pos: V
+    sub_pos: Vs
+    definition: được đẻ ra, ra đời
+    example: ông sinh ra ở miền Trung
+    synonyms:
+    - chào đời
+  - pos: V
+    sub_pos: Vs
+    definition: trở nên như thế nào đó, thường là không tốt, do một nguyên nhân nhất định
+    example: được nuông chiều quá sinh ra hư
+- word: cô bé
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: từ dùng để gọi hoặc chỉ người con gái còn nhỏ tuổi, có ý thân mật
+    example: cô bé tám tuổi hát rất hay
+    antonyms:
+    - cậu bé
+- word: để lại
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: giữ hoặc bỏ lại ở nơi mình đã rời đi
+    example: để lại chìa khoá cho hàng xóm ~ kẻ gian để lại dấu vân tay
+  - pos: V
+    sub_pos: Vt
+    definition: làm cho còn lại, lưu lại về sau
+    example: để lại nhiều ấn tượng đẹp ~ cha mẹ để lại cho con mảnh vườn
+- word: bên trong
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: phía ở trong phạm vi hoặc trong lòng của một vật
+    example: bên trong ngôi nhà ~ tiếng động từ bên trong vọng ra
+    antonyms:
+    - bên ngoài
+- word: nâng cao
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: làm cho cao hơn, tốt hơn trước
+    example: nâng cao trình độ ~ nâng cao chất lượng sản phẩm
+    antonyms:
+    - hạ thấp
+- word: thầy cô
+  senses:
+  - pos: N
+    sub_pos: Ng
+    definition: thầy giáo và cô giáo [nói khái quát]
+    example: kính trọng thầy cô ~ về trường thăm thầy cô
+- word: chụp ảnh
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: ghi lại hình ảnh bằng máy ảnh hoặc thiết bị có chức năng tương tự
+    example: chụp ảnh kỉ niệm ~ cấm chụp ảnh
+    synonyms:
+    - chụp hình
+- word: niềm tin
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: sự tin tưởng vững chắc vào ai hoặc điều gì
+    example: giữ vững niềm tin ~ đánh mất niềm tin của khách hàng
+    synonyms:
+    - lòng tin
+- word: bài viết
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: tác phẩm, thường là ngắn, được viết để đăng báo, đăng mạng hoặc để trình bày một vấn đề
+    example: bài viết về bảo vệ rừng
+- word: trải qua
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đã sống, đã chịu đựng hoặc đi qua hết một khoảng thời gian, một hoàn cảnh nào đó
+    example: trải qua nhiều gian khổ ~ trải qua ba cuộc phẫu thuật
+- word: xăng dầu
+  senses:
+  - pos: N
+    sub_pos: Ng
+    definition: xăng và dầu dùng làm nhiên liệu [nói khái quát]
+    example: cửa hàng xăng dầu ~ giá xăng dầu tăng
+- word: tấm lòng
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: tình cảm tốt đẹp, chân thành đối với người khác
+    example: tấm lòng nhân hậu ~ cảm động trước tấm lòng của bà con
+- word: mùa đông
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: mùa lạnh nhất trong năm, sau mùa thu và trước mùa xuân
+    example: mùa đông giá rét ~ áo ấm mùa đông
+- word: phía sau
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: phía ở đằng sau lưng hoặc ở mặt sau của một vật
+    example: ngồi ở phía sau ~ vườn ở phía sau nhà
+    synonyms:
+    - đằng sau
+    antonyms:
+    - phía trước
+- word: mùa hè
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: mùa nóng nhất trong năm, sau mùa xuân và trước mùa thu
+    example: mùa hè nóng nực ~ mùa hè đi tắm biển
+    synonyms:
+    - mùa hạ
+- word: mùa xuân
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: mùa đầu tiên của năm, giữa mùa đông và mùa hè, thời tiết ấm dần lên
+    example: mùa xuân cây cối đâm chồi nảy lộc
+- word: đi chơi
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đi đến nơi nào đó để giải trí, vui chơi
+    example: cuối tuần cả nhà đi chơi công viên
+- word: em bé
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: đứa trẻ còn rất nhỏ tuổi
+    example: em bé mới sinh ~ dỗ em bé ngủ
+- word: tuyến đường
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: đường giao thông nối liền các điểm nhất định
+    example: tuyến đường sắt Bắc Nam ~ mở thêm tuyến đường mới
+- word: con tàu
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: tàu, xét về mặt là từng chiếc riêng lẻ
+    example: con tàu cập bến ~ con tàu vũ trụ
+- word: giấc mơ
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: hình ảnh, sự việc hiện ra trong khi ngủ
+    example: tỉnh dậy sau giấc mơ
+  - pos: N
+    sub_pos: Na
+    definition: điều mong ước tốt đẹp, khó thực hiện
+    example: giấc mơ trở thành phi công
+    synonyms:
+    - ước mơ
+- word: đáng yêu
+  senses:
+  - pos: A
+    sub_pos: Ap
+    definition: có những nét dễ thương, làm cho người khác yêu mến
+    example: em bé có khuôn mặt đáng yêu
+    synonyms:
+    - dễ thương
+    antonyms:
+    - đáng ghét
+- word: buổi sáng
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: khoảng thời gian từ khi trời sáng đến gần trưa
+    example: tập thể dục vào buổi sáng
+- word: phòng học
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: phòng dùng làm nơi dạy và học
+    example: phòng học ngoại ngữ ~ trường có hai mươi phòng học
+- word: bài hát
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: tác phẩm âm nhạc có lời để hát
+    example: bài hát ru ~ sáng tác bài hát cho thiếu nhi
+    synonyms:
+    - ca khúc
+- word: trải nghiệm
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: tự mình trải qua, tiếp xúc để có được hiểu biết, kinh nghiệm
+    example: trải nghiệm cuộc sống ở nông thôn
+  - pos: N
+    sub_pos: Na
+    definition: điều đã trải qua và cảm nhận được
+    example: một trải nghiệm khó quên
+- word: nhận thấy
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: nhận ra được, thấy được bằng quan sát, suy nghĩ
+    example: nhận thấy có điều bất thường
+- word: phương tây
+  senses:
+  - pos: N
+    sub_pos: Np
+    definition: các nước ở phía tây châu Âu và Bắc Mĩ, phân biệt với các nước phương đông [thường viết hoa]
+    example: văn hoá phương tây
+    antonyms:
+    - phương đông
+- word: đông nam
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: hướng ở giữa hướng đông và hướng nam
+    example: gió đông nam ~ nhà quay về hướng đông nam
+    antonyms:
+    - tây bắc
+- word: lớn lên
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: trở nên lớn hơn, trưởng thành hơn
+    example: sinh ra và lớn lên ở Huế ~ lớn lên em muốn làm bác sĩ
+- word: gặp phải
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: vấp phải điều không hay, không mong muốn
+    example: gặp phải khó khăn ~ thuyền gặp phải bão
+- word: tỏa sáng
+  senses:
+  - pos: V
+    sub_pos: Vi
+    definition: phát ra ánh sáng ra xung quanh
+    example: ngọn đèn tỏa sáng trong đêm
+  - pos: V
+    sub_pos: Vs
+    definition: bộc lộ tài năng, vẻ đẹp một cách nổi bật
+    example: tiền đạo trẻ tỏa sáng trong trận chung kết
+- word: mối tình
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: quan hệ yêu đương giữa hai người
+    example: mối tình đầu ~ mối tình éo le

@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- `underthesea dictionary` — look up a word in the new Underthesea Vietnamese Dictionary 2026 (79,367 words, 31,331 with definitions), also available as `underthesea.dictionary.Dictionary2026`
+- `underthesea dictionary` — look up a word in the new Underthesea Vietnamese Dictionary 2026 (79,365 words, 31,545 with definitions), also available as `underthesea.dictionary.Dictionary2026`
 
 ### Changed
 

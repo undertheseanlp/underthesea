@@ -7267,7 +7267,7 @@
 {"word": "buổi biểu diễn", "sources": ["wiktionary"], "senses": []}
 {"word": "buổi chiều", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khoảng thời gian từ sau trưa đến trước khi trời tối", "example": "buổi chiều trời dịu mát", "origin": "model"}]}
 {"word": "buổi mai", "sources": ["tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "buổi sáng sớm", "example": "\"Thân em như cây lúa trĩu bông, Ngả nghiêng dưới ngọn nắng hồng buổi mai.\" (Cdao)"}]}
-{"word": "buổi sáng", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khoảng thời gian từ khi trời sáng đến gần trưa", "example": "tập thể dục vào buổi sáng", "origin": "model"}]}
+{"word": "buổi sáng", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khoảng thời gian từ khi trời sáng đến gần trưa", "example": "tập thể dục vào buổi sáng"}]}
 {"word": "buổi sớm", "sources": ["hongocduc"], "senses": []}
 {"word": "buổi trưa", "sources": ["hongocduc"], "senses": []}
 {"word": "buổi tối", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khoảng thời gian từ lúc trời bắt đầu tối đến khoảng giờ đi ngủ", "example": "buổi tối cả nhà quây quần xem phim", "origin": "model"}]}
@@ -7359,7 +7359,7 @@
 {"word": "bài cào", "sources": ["hongocduc"], "senses": []}
 {"word": "bài giải", "sources": ["hongocduc"], "senses": []}
 {"word": "bài giảng", "sources": ["hongocduc"], "senses": []}
-{"word": "bài hát", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "tác phẩm âm nhạc có lời để hát", "example": "bài hát ru ~ sáng tác bài hát cho thiếu nhi", "synonyms": ["ca khúc"], "origin": "model"}]}
+{"word": "bài hát", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "tác phẩm âm nhạc có lời để hát", "example": "bài hát ru ~ sáng tác bài hát cho thiếu nhi", "synonyms": ["ca khúc"]}]}
 {"word": "bài hương", "sources": ["hongocduc"], "senses": []}
 {"word": "bài hải", "sources": ["hongocduc"], "senses": []}
 {"word": "bài học", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "bài học sinh phải học", "example": "bài học lịch sử ~ nắm vững nội dung bài học"}, {"pos": "N", "sub_pos": "Na", "definition": "điều có tác dụng giáo dục, kinh nghiệm bổ ích thường được rút ra từ những sai lầm, thất bại", "example": "bài học nhớ đời ~ rút ra bài học kinh nghiệm"}]}
@@ -7385,7 +7385,7 @@
 {"word": "bài tây", "sources": ["hongocduc", "tudientv"], "senses": []}
 {"word": "bài tính", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "bài toán chỉ đòi hỏi thực hiện một số phép tính", "example": ""}]}
 {"word": "bài tập", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "bài ra cho học sinh làm để tập vận dụng những điều đã học", "example": "làm bài tập đại số ~ ra bài tập về nhà"}, {"pos": "N", "sub_pos": "Nt", "definition": "nội dung tập luyện về thể dục thể thao, bao gồm một số động tác nhất định", "example": "bài tập dưỡng sinh"}]}
-{"word": "bài viết", "sources": ["underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "tác phẩm, thường là ngắn, được viết để đăng báo, đăng mạng hoặc để trình bày một vấn đề", "example": "bài viết về bảo vệ rừng", "origin": "model"}]}
+{"word": "bài viết", "sources": ["underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "tác phẩm, thường là ngắn, được viết để đăng báo, đăng mạng hoặc để trình bày một vấn đề", "example": "bài viết về bảo vệ rừng"}]}
 {"word": "bài văn", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "bài vị", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "tấm biển gỗ khắc họ tên, ngày sinh, ngày mất, chức tước [nếu có] của người chết, để ở nơi thờ cúng", "example": ""}]}
 {"word": "bài vở", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "bài giảng, bài học hoặc bài làm [nói khái quát]", "example": "chuẩn bị bài vở lên lớp ~ lo làm bài vở"}, {"pos": "N", "sub_pos": "Ng", "definition": "bài viết nói chung [thường để đăng báo]", "example": "gửi bài vở về toà soạn"}]}
@@ -8339,7 +8339,7 @@
 {"word": "bên bờ", "sources": ["hongocduc"], "senses": []}
 {"word": "bên cha cũng kính, bên mẹ cũng vái", "sources": ["hongocduc"], "senses": []}
 {"word": "bên có", "sources": ["hongocduc"], "senses": []}
-{"word": "bên cạnh", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "vị trí ở sát ngay cạnh, rất gần", "example": "ngồi bên cạnh mẹ ~ ngôi nhà bên cạnh", "origin": "model"}, {"pos": "C", "sub_pos": "C", "definition": "từ biểu thị điều sắp nêu ra cùng tồn tại với một điều khác được nói đến trong câu", "example": "bên cạnh thành tích, vẫn còn nhiều thiếu sót", "origin": "model"}]}
+{"word": "bên cạnh", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "vị trí ở sát ngay cạnh, rất gần", "example": "ngồi bên cạnh mẹ ~ ngôi nhà bên cạnh"}, {"pos": "C", "sub_pos": "C", "definition": "từ biểu thị điều sắp nêu ra cùng tồn tại với một điều khác được nói đến trong câu", "example": "bên cạnh thành tích, vẫn còn nhiều thiếu sót"}]}
 {"word": "bên dưới", "sources": ["hongocduc"], "senses": []}
 {"word": "bên khinh bên trọng", "sources": ["hongocduc"], "senses": []}
 {"word": "bên kia", "sources": ["hongocduc"], "senses": []}
@@ -8352,7 +8352,7 @@
 {"word": "bên nội", "sources": ["hongocduc"], "senses": []}
 {"word": "bên nớ", "sources": ["hongocduc"], "senses": []}
 {"word": "bên nợ", "sources": ["hongocduc"], "senses": []}
-{"word": "bên trong", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "phía ở trong phạm vi hoặc trong lòng của một vật", "example": "bên trong ngôi nhà ~ tiếng động từ bên trong vọng ra", "antonyms": ["bên ngoài"], "origin": "model"}]}
+{"word": "bên trong", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "phía ở trong phạm vi hoặc trong lòng của một vật", "example": "bên trong ngôi nhà ~ tiếng động từ bên trong vọng ra", "antonyms": ["bên ngoài"]}]}
 {"word": "bên trên", "sources": ["hongocduc"], "senses": []}
 {"word": "bên trọng bên khinh", "sources": ["hongocduc"], "senses": []}
 {"word": "bên trời góc bể", "sources": ["hongocduc"], "senses": []}
@@ -12661,7 +12661,7 @@
 {"word": "chlorur", "sources": ["hongocduc"], "senses": []}
 {"word": "chlorure", "sources": ["tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "hợp chất của chlor với một nguyên tố khác hoặc với một gốc hữu cơ", "example": ""}]}
 {"word": "cho", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "chuyển cái thuộc sở hữu của mình sang thành của người khác mà không đổi lấy gì cả", "example": "mẹ cho tôi tiền"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm người khác có được, nhận được cái gì hoặc điều kiện để làm việc gì", "example": "cô giáo cho học sinh điểm 10 ~ anh cho tôi thời gian để chuẩn bị ~ lịch sử cho ta nhiều bài học quý"}, {"pos": "V", "sub_pos": "Vt", "definition": "tạo ra ở khách thể một hoạt động nào đó", "example": "tôi cho xe đi chậm lại ~ công nhân cho máy chạy thử ~ gia đình cho người đi tìm con trâu lạc"}, {"pos": "V", "sub_pos": "Vt", "definition": "chuyển sự vật đến một chỗ nào đó để phát huy tác dụng", "example": "cho dầu vào máy ~ cho vào nồi canh một ít mì chính ~ hàng đã cho lên tàu"}, {"pos": "V", "sub_pos": "Vs", "definition": "coi là, nghĩ rằng", "example": "hắn cho mình là giỏi ~ tôi cho rằng đó không phải là việc xấu"}, {"pos": "V", "sub_pos": "Vt", "definition": "chuyển, đưa hoặc bán cho [nói tắt]", "example": "anh cho tôi một cốc bia nhé"}, {"pos": "E", "sub_pos": "E", "definition": "từ biểu thị điều sắp nêu ra là đối tượng nhằm đến hoặc đối tượng chịu tác động, ảnh hưởng của điều vừa được nói đến", "example": "gửi thư cho bạn ~ đưa tiền cho mẹ ~ nói cho mọi người rõ ~ không may cho anh ta"}, {"pos": "E", "sub_pos": "E", "definition": "từ biểu thị điều sắp nêu ra là yêu cầu, mục đích, mức độ nhằm đạt tới của điều vừa được nói đến", "example": "viết cho rõ ràng ~ học cho giỏi ~ chờ cho trời sáng hãy đi ~ đói cho sạch, rách cho thơm (tng)"}, {"pos": "E", "sub_pos": "E", "definition": "từ biểu thị điều sắp nêu ra là kết quả tự nhiên, hoặc là hệ quả tất yếu của điều vừa được nói đến", "example": "khôn cho người ta dái, dại cho người ta thương, dở dở ương ương tổ người ta ghét (tng)"}, {"pos": "I", "sub_pos": "I", "definition": "từ biểu thị ý nhấn mạnh về mức độ [cho là có thể như thế]", "example": "mặc cho mưa gió, vẫn cứ đi ~ không tin cho lắm"}, {"pos": "I", "sub_pos": "I", "definition": "từ biểu thị ý nhấn mạnh về một tác động không hay phải chịu đựng", "example": "đánh cho một trận ~ làm như thế để nó mắng cho!"}, {"pos": "I", "sub_pos": "I", "definition": "từ biểu thị một đề nghị, một yêu cầu, với mong muốn có được sự đồng ý, thông cảm", "example": "mong anh giúp cho ~ để tôi làm cho ~ mời ông đi cho!"}]}
-{"word": "cho biết", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "nói ra hoặc đưa ra thông tin để người khác biết", "example": "công an cho biết đã bắt được thủ phạm ~ xin cho biết ý kiến", "origin": "model"}]}
+{"word": "cho biết", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "nói ra hoặc đưa ra thông tin để người khác biết", "example": "công an cho biết đã bắt được thủ phạm ~ xin cho biết ý kiến"}]}
 {"word": "cho biết mặt", "sources": ["hongocduc"], "senses": []}
 {"word": "cho biết tay", "sources": ["hongocduc"], "senses": []}
 {"word": "cho bõ", "sources": ["hongocduc"], "senses": []}
@@ -12688,7 +12688,7 @@
 {"word": "cho qua", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "coi như không có gì quan trọng, không cần chú ý đến", "example": "tôi đã cho qua chuyện cũ"}]}
 {"word": "cho qua chuyện", "sources": ["hongocduc", "tudientv"], "senses": []}
 {"word": "cho ra rìa", "sources": ["hongocduc"], "senses": []}
-{"word": "cho rằng", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "có ý kiến, nhận định như thế nào đó về một điều", "example": "nhiều người cho rằng anh ấy vô tội", "origin": "model"}]}
+{"word": "cho rằng", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "có ý kiến, nhận định như thế nào đó về một điều", "example": "nhiều người cho rằng anh ấy vô tội"}]}
 {"word": "cho rồi", "sources": ["hongocduc", "tudientv"], "senses": []}
 {"word": "cho thuê", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "giao cho người khác dùng một thời gian để lấy tiền", "example": "nhà cho thuê ~ cho thuê xe máy", "origin": "model"}]}
 {"word": "cho vay", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "giao tiền hoặc tài sản cho người khác dùng với điều kiện phải hoàn trả, thường có lãi", "example": "ngân hàng cho vay với lãi suất thấp", "origin": "model"}]}
@@ -15811,7 +15811,7 @@
 {"word": "chụp điện", "sources": ["hongocduc"], "senses": []}
 {"word": "chụp đèn", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "bộ phận hình phễu hoặc loe rộng đặt úp trên bóng đèn để che gió, ngăn chói, hoặc để tập trung ánh sáng xuống phía dưới", "example": ""}]}
 {"word": "chụp đìa", "sources": ["hongocduc"], "senses": []}
-{"word": "chụp ảnh", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "ghi lại hình ảnh bằng máy ảnh hoặc thiết bị có chức năng tương tự", "example": "chụp ảnh kỉ niệm ~ cấm chụp ảnh", "synonyms": ["chụp hình"], "origin": "model"}]}
+{"word": "chụp ảnh", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "ghi lại hình ảnh bằng máy ảnh hoặc thiết bị có chức năng tương tự", "example": "chụp ảnh kỉ niệm ~ cấm chụp ảnh", "synonyms": ["chụp hình"]}]}
 {"word": "chụp ếch", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "như vồ ếch", "example": "dọc đường, tôi chụp ếch hai lần"}]}
 {"word": "chụt", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ao", "definition": "từ mô phỏng tiếng hôn, tiếng mút mạnh", "example": "hôn chụt vào má"}]}
 {"word": "chụt chà chụt chịt", "sources": ["hongocduc"], "senses": []}
@@ -16607,7 +16607,7 @@
 {"word": "con trẻ", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "như trẻ con [nhưng hàm ý thân mật]", "example": "hết lòng thương yêu con trẻ"}]}
 {"word": "con trỏ", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "kí hiệu di chuyển quanh màn hình máy tính theo sự điều khiển chuột của người dùng", "example": "di chuyển con trỏ đến vị trí cần kích chuột"}]}
 {"word": "con trốt", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "xem trốt", "example": "con trốt"}]}
-{"word": "con tàu", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "tàu, xét về mặt là từng chiếc riêng lẻ", "example": "con tàu cập bến ~ con tàu vũ trụ", "origin": "model"}]}
+{"word": "con tàu", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "tàu, xét về mặt là từng chiếc riêng lẻ", "example": "con tàu cập bến ~ con tàu vũ trụ"}]}
 {"word": "con tính", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "bài tính thực hiện phép tính đơn giản", "example": "làm sai một con tính"}]}
 {"word": "con tông gà nòi", "sources": ["hongocduc"], "senses": []}
 {"word": "con tạo", "sources": ["hongocduc", "tudientv"], "senses": []}
@@ -16645,7 +16645,7 @@
 {"word": "con đĩ", "sources": ["hongocduc"], "senses": []}
 {"word": "con đĩ thập thành", "sources": ["hongocduc"], "senses": []}
 {"word": "con đĩ đánh bồng", "sources": ["hongocduc"], "senses": []}
-{"word": "con đường", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "lối đi nối liền các nơi, thường được làm rộng để người và xe đi lại", "example": "con đường làng rợp bóng tre", "origin": "model"}, {"pos": "N", "sub_pos": "Na", "definition": "cách thức hoạt động, hướng đi để đạt tới mục đích", "example": "con đường học vấn ~ con đường dẫn đến thành công", "origin": "model"}]}
+{"word": "con đường", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "lối đi nối liền các nơi, thường được làm rộng để người và xe đi lại", "example": "con đường làng rợp bóng tre"}, {"pos": "N", "sub_pos": "Na", "definition": "cách thức hoạt động, hướng đi để đạt tới mục đích", "example": "con đường học vấn ~ con đường dẫn đến thành công"}]}
 {"word": "con đường tơ lụa", "sources": ["tudientv"], "senses": []}
 {"word": "con đầm", "sources": ["hongocduc"], "senses": []}
 {"word": "con đầu", "sources": ["hongocduc"], "senses": []}
@@ -16953,7 +16953,7 @@
 {"word": "cuộc say", "sources": ["hongocduc"], "senses": []}
 {"word": "cuộc sống", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "tổng thể nói chung những hoạt động trong đời sống của một con người hay một xã hội", "example": "cuộc sống lam lũ ~ những thăng trầm của cuộc sống"}]}
 {"word": "cuộc tang thương", "sources": ["hongocduc"], "senses": []}
-{"word": "cuộc thi", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "hoạt động có tổ chức để những người tham gia tranh tài theo thể lệ chung", "example": "cuộc thi hát dân ca ~ thể lệ cuộc thi", "origin": "model"}]}
+{"word": "cuộc thi", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "hoạt động có tổ chức để những người tham gia tranh tài theo thể lệ chung", "example": "cuộc thi hát dân ca ~ thể lệ cuộc thi"}]}
 {"word": "cuộc thí nghiệm", "sources": ["wiktionary"], "senses": []}
 {"word": "cuộc thế", "sources": ["tudientv"], "senses": []}
 {"word": "cuộc thử nghiệm", "sources": ["wiktionary"], "senses": []}
@@ -17766,7 +17766,7 @@
 {"word": "câu hoạ", "sources": ["hongocduc"], "senses": []}
 {"word": "câu hào thả rãnh", "sources": ["hongocduc"], "senses": []}
 {"word": "câu hát", "sources": ["hongocduc"], "senses": []}
-{"word": "câu hỏi", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "câu hoặc vấn đề đưa ra để người khác trả lời", "example": "đặt câu hỏi ~ câu hỏi trắc nghiệm", "origin": "model"}]}
+{"word": "câu hỏi", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "câu hoặc vấn đề đưa ra để người khác trả lời", "example": "đặt câu hỏi ~ câu hỏi trắc nghiệm"}]}
 {"word": "câu khách", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "tìm cách để thu hút khách hàng nhằm kiếm lợi [hàm ý chê]", "example": "phim có nhiều cảnh giật gân để câu khách ~ hạ giá bán để câu khách"}]}
 {"word": "câu kéo", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "như câu cú", "example": "văn viết chẳng ra câu kéo gì!"}, {"pos": "V", "sub_pos": "Vu", "definition": "câu [nói khái quát]", "example": "ngồi cả buổi chẳng câu kéo được con cá nào"}]}
 {"word": "câu kẹo", "sources": ["hongocduc", "tudientv"], "senses": []}
@@ -18294,7 +18294,7 @@
 {"word": "cô ai tử", "sources": ["hongocduc"], "senses": []}
 {"word": "cô bay", "sources": ["hongocduc"], "senses": []}
 {"word": "cô bác", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "từ dùng để gọi thân mật những người cao tuổi coi như cùng một thế hệ với cha mẹ mình [nói khái quát]", "example": "cảm ơn sự giúp đỡ tận tình của bà con cô bác"}]}
-{"word": "cô bé", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "từ dùng để gọi hoặc chỉ người con gái còn nhỏ tuổi, có ý thân mật", "example": "cô bé tám tuổi hát rất hay", "antonyms": ["cậu bé"], "origin": "model"}]}
+{"word": "cô bé", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "từ dùng để gọi hoặc chỉ người con gái còn nhỏ tuổi, có ý thân mật", "example": "cô bé tám tuổi hát rất hay", "antonyms": ["cậu bé"]}]}
 {"word": "cô bồng", "sources": ["wiktionary"], "senses": []}
 {"word": "cô chiêu", "sources": ["hongocduc", "tudientv"], "senses": []}
 {"word": "cô chú", "sources": ["hongocduc"], "senses": []}
@@ -18896,7 +18896,7 @@
 {"word": "căn lều", "sources": ["hongocduc"], "senses": []}
 {"word": "căn nguyên", "sources": ["hongocduc", "tudientv", "wiktionary"], "senses": []}
 {"word": "căn ngữ", "sources": ["wiktionary"], "senses": []}
-{"word": "căn nhà", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "nhà ở, thường là không lớn, xét về mặt là từng cái riêng lẻ", "example": "căn nhà cấp bốn ~ thuê một căn nhà nhỏ", "origin": "model"}]}
+{"word": "căn nhà", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "nhà ở, thường là không lớn, xét về mặt là từng cái riêng lẻ", "example": "căn nhà cấp bốn ~ thuê một căn nhà nhỏ"}]}
 {"word": "căn số", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "căn của một số", "example": ""}]}
 {"word": "căn thâm đế cố", "sources": ["hongocduc"], "senses": []}
 {"word": "căn thức", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "căn của một biểu thức", "example": ""}]}
@@ -19650,7 +19650,7 @@
 {"word": "cảm thán ngữ", "sources": ["hongocduc"], "senses": []}
 {"word": "cảm thông", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "thông cảm và chia sẻ một cách sâu sắc", "example": "chúng ta đều cảm thông trước nỗi đau của người khác"}]}
 {"word": "cảm thương", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "như thương cảm", "example": "mọi người đều cảm thương cho những đứa trẻ mồ côi"}]}
-{"word": "cảm thấy", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "nhận biết được một trạng thái, một tình cảm nào đó trong mình bằng cảm giác hoặc cảm tính", "example": "cảm thấy mệt ~ cảm thấy vui khi được giúp người khác", "origin": "model"}]}
+{"word": "cảm thấy", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "nhận biết được một trạng thái, một tình cảm nào đó trong mình bằng cảm giác hoặc cảm tính", "example": "cảm thấy mệt ~ cảm thấy vui khi được giúp người khác"}]}
 {"word": "cảm thụ", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "[giác quan] tiếp nhận sự kích thích của sự vật bên ngoài", "example": "năng lực cảm thụ của tai"}, {"pos": "V", "sub_pos": "Vs", "definition": "nhận biết được cái tế nhị bằng cảm tính", "example": "người nghe đã cảm thụ cái hay, cái đẹp của bài thơ ấy"}]}
 {"word": "cảm thức", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "điều nhận thức được bằng cảm quan; nhận thức cảm giác", "example": "cảm thức dân tộc ~ cảm thức về thời gian của trẻ nhỏ"}]}
 {"word": "cảm thử", "sources": ["hongocduc"], "senses": []}
@@ -20409,7 +20409,7 @@
 {"word": "cặp thai", "sources": ["hongocduc"], "senses": []}
 {"word": "cặp tóc", "sources": ["hongocduc"], "senses": []}
 {"word": "cặp xâu", "sources": ["hongocduc"], "senses": []}
-{"word": "cặp đôi", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "hai người hoặc hai cá thể gắn với nhau thành một đôi, thường nói về đôi nam nữ yêu nhau", "example": "cặp đôi vừa tổ chức lễ cưới", "origin": "model"}]}
+{"word": "cặp đôi", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "hai người hoặc hai cá thể gắn với nhau thành một đôi, thường nói về đôi nam nữ yêu nhau", "example": "cặp đôi vừa tổ chức lễ cưới"}]}
 {"word": "cặt", "sources": ["wiktionary"], "senses": []}
 {"word": "cọ", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "cây cao, thuộc họ dừa, lá hình quạt, mọc thành chùm ở ngọn, thường dùng để lợp nhà, làm nón, v.v.", "example": "nhà lợp lá cọ"}, {"pos": "N", "sub_pos": "Nt", "definition": "bút lông dùng để vẽ", "example": "cây cọ vẽ"}, {"pos": "V", "sub_pos": "Vt", "definition": "áp vào và chuyển động sát bề mặt một vật rắn khác", "example": "chú dê con đang cọ chiếc sừng non vào vách chuồng ~ con trâu mộng cặp sừng nhọn lên thân cây"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho sạch lớp bẩn bám ở mặt ngoài bằng cách dùng vật ráp chà xát nhiều lần", "example": "bà đang cọ nồi"}]}
 {"word": "cọ dầu", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "cây thuộc họ cau, dừa, quả nhỏ hình trứng, vỏ quả chứa chất dầu ăn được và dùng trong công nghiệp", "example": ""}]}
@@ -21865,7 +21865,7 @@
 {"word": "diễn khơi", "sources": ["hongocduc"], "senses": []}
 {"word": "diễn kịch", "sources": ["hongocduc"], "senses": []}
 {"word": "diễn nghĩa", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "dựa theo sử hoặc truyền thuyết, viết thành tiểu thuyết theo thể chương hồi [một hình thức tiểu thuyết lịch sử cổ của Trung Quốc]", "example": "truyện Tam quốc diễn nghĩa"}]}
-{"word": "diễn ra", "sources": ["underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "[sự việc, hoạt động] được tiến hành hoặc xảy ra trong một khoảng thời gian, ở một nơi nào đó", "example": "buổi lễ diễn ra trong không khí trang nghiêm", "origin": "model"}]}
+{"word": "diễn ra", "sources": ["underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "[sự việc, hoạt động] được tiến hành hoặc xảy ra trong một khoảng thời gian, ở một nơi nào đó", "example": "buổi lễ diễn ra trong không khí trang nghiêm"}]}
 {"word": "diễn thuyết", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vi", "definition": "nói trước công chúng về một vấn đề gì, thường nhằm mục đích tuyên truyền, thuyết phục", "example": "ông ấy đang diễn thuyết"}]}
 {"word": "diễn tiến", "sources": ["hongocduc"], "senses": []}
 {"word": "diễn trường", "sources": ["hongocduc"], "senses": []}
@@ -23963,7 +23963,7 @@
 {"word": "elip", "sources": ["hongocduc"], "senses": []}
 {"word": "ellipse", "sources": ["tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "quỹ tích các điểm trong mặt phẳng mà tổng các khoảng cách tới hai điểm cố định bằng một số không đổi cho trước", "example": ""}]}
 {"word": "em", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "người cùng một thế hệ trong gia đình, trong họ, nhưng thuộc hàng dưới [sinh sau, là con nhà chú, v.v.], trong quan hệ với anh, chị của mình [có thể dùng để xưng gọi]", "example": "em gái ruột ~ em họ ~ em dâu ~ chị ngã em nâng (tng)"}, {"pos": "N", "sub_pos": "Nc", "definition": "từ dùng để chỉ hoặc gọi người còn nhỏ tuổi, hay dùng để gọi người vai em mình một cách thân mật hoặc để tự xưng một cách thân mật với người vai anh, chị mình", "example": "em gái nhỏ ~ các em thiếu nhi"}, {"pos": "N", "sub_pos": "Nt", "definition": "từ giáo viên dùng để gọi học sinh hoặc học sinh dùng để tự xưng khi nói với giáo viên", "example": "thưa cô cho em vào lớp! ~ em chào thầy!"}, {"pos": "N", "sub_pos": "Nt", "definition": "từ người đàn ông dùng để gọi vợ, người yêu, hoặc người phụ nữ dùng để tự xưng khi nói với chồng, người yêu", "example": "\"Tình anh như nước dâng cao, Tình em như dải lụa đào tẩm hương.\" (Cdao)"}]}
-{"word": "em bé", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "đứa trẻ còn rất nhỏ tuổi", "example": "em bé mới sinh ~ dỗ em bé ngủ", "origin": "model"}]}
+{"word": "em bé", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "đứa trẻ còn rất nhỏ tuổi", "example": "em bé mới sinh ~ dỗ em bé ngủ"}]}
 {"word": "em chồng", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "em dâu", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "em em", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "suýt soát, không chênh lệch bao nhiêu", "example": "hai đứa tuổi cũng em em nhau ~ mới đó mà cũng em em hai năm rồi"}]}
@@ -25475,7 +25475,7 @@
 {"word": "giấc mai", "sources": ["hongocduc"], "senses": []}
 {"word": "giấc mây mưa", "sources": ["hongocduc"], "senses": []}
 {"word": "giấc mòng", "sources": ["hongocduc", "wiktionary"], "senses": []}
-{"word": "giấc mơ", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "hình ảnh, sự việc hiện ra trong khi ngủ", "example": "tỉnh dậy sau giấc mơ", "origin": "model"}, {"pos": "N", "sub_pos": "Na", "definition": "điều mong ước tốt đẹp, khó thực hiện", "example": "giấc mơ trở thành phi công", "synonyms": ["ước mơ"], "origin": "model"}]}
+{"word": "giấc mơ", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "hình ảnh, sự việc hiện ra trong khi ngủ", "example": "tỉnh dậy sau giấc mơ"}, {"pos": "N", "sub_pos": "Na", "definition": "điều mong ước tốt đẹp, khó thực hiện", "example": "giấc mơ trở thành phi công", "synonyms": ["ước mơ"]}]}
 {"word": "giấc mộng", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "giấc mộng cây hoè", "sources": ["hongocduc"], "senses": []}
 {"word": "giấc mộng dương đài", "sources": ["hongocduc"], "senses": []}
@@ -26689,7 +26689,7 @@
 {"word": "gần sát", "sources": ["wiktionary"], "senses": []}
 {"word": "gần tới", "sources": ["wiktionary"], "senses": []}
 {"word": "gần xa", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "gần cũng như xa, khắp mọi nơi, mọi chốn", "example": "bạn bè gần xa ~ tiếng thơm lừng lẫy gần xa"}, {"pos": "A", "sub_pos": "Ap", "definition": "xa xôi cách trở", "example": "\"Yêu nhau chẳng quản gần xa, Một ngày chẳng đến thì ba bốn ngày.\" (Cdao)"}, {"pos": "A", "sub_pos": "Ap", "definition": "gần và xa, đủ cả", "example": "chuyện gần xa ~ nghĩ hết gần xa"}]}
-{"word": "gần đây", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khoảng thời gian không lâu trước lúc đang nói", "example": "gần đây trời hay mưa ~ mấy năm gần đây", "synonyms": ["mới đây"], "origin": "model"}, {"pos": "N", "sub_pos": "Na", "definition": "khu vực ở không xa chỗ đang nói", "example": "nhà tôi ở gần đây", "origin": "model"}]}
+{"word": "gần đây", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khoảng thời gian không lâu trước lúc đang nói", "example": "gần đây trời hay mưa ~ mấy năm gần đây", "synonyms": ["mới đây"]}, {"pos": "N", "sub_pos": "Na", "definition": "khu vực ở không xa chỗ đang nói", "example": "nhà tôi ở gần đây"}]}
 {"word": "gần đất xa trời", "sources": ["hongocduc", "tudientv"], "senses": []}
 {"word": "gần đến", "sources": ["hongocduc"], "senses": []}
 {"word": "gầu", "sources": ["hongocduc", "tudientv", "wiktionary"], "senses": []}
@@ -26814,7 +26814,7 @@
 {"word": "gặp may", "sources": ["hongocduc"], "senses": []}
 {"word": "gặp mặt", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "gặp nhau nhân dịp gì giữa những người có cùng một quan hệ nào đó", "example": "hôm nay tôi gặp mặt các học sinh cũ"}]}
 {"word": "gặp nhau", "sources": ["wiktionary"], "senses": []}
-{"word": "gặp phải", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "vấp phải điều không hay, không mong muốn", "example": "gặp phải khó khăn ~ thuyền gặp phải bão", "origin": "model"}]}
+{"word": "gặp phải", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "vấp phải điều không hay, không mong muốn", "example": "gặp phải khó khăn ~ thuyền gặp phải bão"}]}
 {"word": "gặp sao hay vậy", "sources": ["hongocduc"], "senses": []}
 {"word": "gặp thầy gặp thuốc", "sources": ["hongocduc"], "senses": []}
 {"word": "gặp thời", "sources": ["hongocduc", "wiktionary"], "senses": []}
@@ -28439,7 +28439,7 @@
 {"word": "hàng lối", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "hàng đã được sắp xếp một cách có trật tự, có tổ chức [nói khái quát]", "example": "trồng cây theo hàng lối ~ người chen chúc lộn xộn, không ra hàng lối"}]}
 {"word": "hàng mã", "sources": ["tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "xem mã", "example": "bán hàng mã ~ nghề làm hàng mã"}, {"pos": "N", "sub_pos": "Na", "definition": "đồ có phẩm chất kém, chóng hỏng", "example": "chiếc xe hàng mã ~ mua làm gì cái đồ hàng mã ấy!"}]}
 {"word": "hàng ngà", "sources": ["hongocduc"], "senses": []}
-{"word": "hàng ngày", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "như hằng ngày", "example": "công việc hàng ngày", "synonyms": ["hằng ngày"], "origin": "model"}]}
+{"word": "hàng ngày", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "như hằng ngày", "example": "công việc hàng ngày", "synonyms": ["hằng ngày"]}]}
 {"word": "hàng ngũ", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "tập thể người được sắp xếp theo đội hình nhất định hoặc được tổ chức chặt chẽ", "example": "hàng ngũ chỉnh tề ~ được đứng trong hàng ngũ của Đảng"}]}
 {"word": "hàng năm", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "năm nào cũng vậy, lặp lại đều đặn mỗi năm", "example": "lễ hội tổ chức hàng năm", "origin": "model"}]}
 {"word": "hàng nước", "sources": ["hongocduc"], "senses": []}
@@ -31826,7 +31826,7 @@
 {"word": "khác lọ cùng nước", "sources": ["hongocduc"], "senses": []}
 {"word": "khác máu khác mủ", "sources": ["hongocduc"], "senses": []}
 {"word": "khác máu tanh lòng", "sources": ["hongocduc", "tudientv"], "senses": []}
-{"word": "khác nhau", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "A", "sub_pos": "Ar", "definition": "không giống nhau", "example": "hai chị em tính nết khác nhau ~ nhiều ý kiến khác nhau", "antonyms": ["giống nhau"], "origin": "model"}]}
+{"word": "khác nhau", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "A", "sub_pos": "Ar", "definition": "không giống nhau", "example": "hai chị em tính nết khác nhau ~ nhiều ý kiến khác nhau", "antonyms": ["giống nhau"]}]}
 {"word": "khác nào", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "X", "sub_pos": "X", "definition": "giống như, không có gì phân biệt", "example": "\"Thân em đi lấy chồng chung, Khác nào như cái bung xung chịu đòn!\" (Cdao)"}]}
 {"word": "khác nào quạ mượn lông công", "sources": ["hongocduc"], "senses": []}
 {"word": "khác số", "sources": ["hongocduc"], "senses": []}
@@ -33551,7 +33551,7 @@
 {"word": "kéo cưa", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "kéo cưa lừa xẻ", "sources": ["hongocduc"], "senses": []}
 {"word": "kéo cờ", "sources": ["hongocduc"], "senses": []}
-{"word": "kéo dài", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "tiếp diễn lâu hơn bình thường hoặc lâu hơn dự định", "example": "cuộc họp kéo dài đến tận khuya", "origin": "model"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho dài thêm về thời gian hoặc về khoảng cách", "example": "kéo dài thời hạn hợp đồng ~ kéo dài đường ống", "antonyms": ["rút ngắn"], "origin": "model"}]}
+{"word": "kéo dài", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "tiếp diễn lâu hơn bình thường hoặc lâu hơn dự định", "example": "cuộc họp kéo dài đến tận khuya"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho dài thêm về thời gian hoặc về khoảng cách", "example": "kéo dài thời hạn hợp đồng ~ kéo dài đường ống", "antonyms": ["rút ngắn"]}]}
 {"word": "kéo gỗ", "sources": ["hongocduc", "tudientv"], "senses": []}
 {"word": "kéo lê", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "kéo lên", "sources": ["wiktionary"], "senses": []}
@@ -37725,7 +37725,7 @@
 {"word": "lớn gan", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "lớn khôn", "sources": ["tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "như khôn lớn", "example": "con cái đã lớn khôn"}]}
 {"word": "lớn lao", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "to lớn [về giá trị tinh thần hay về ý nghĩa, tác dụng]", "example": "những cống hiến lớn lao ~ trách nhiệm lớn lao ~ sự kiện có ý nghĩa lớn lao"}]}
-{"word": "lớn lên", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "trở nên lớn hơn, trưởng thành hơn", "example": "sinh ra và lớn lên ở Huế ~ lớn lên em muốn làm bác sĩ", "origin": "model"}]}
+{"word": "lớn lên", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "trở nên lớn hơn, trưởng thành hơn", "example": "sinh ra và lớn lên ở Huế ~ lớn lên em muốn làm bác sĩ"}]}
 {"word": "lớn miệng", "sources": ["hongocduc"], "senses": []}
 {"word": "lớn mạnh", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "phát triển trở thành lực lượng mạnh mẽ", "example": "nền kinh tế nước nhà đang lớn mạnh ~ phong trào chưa lớn mạnh"}]}
 {"word": "lớn nhanh như thổi", "sources": ["hongocduc"], "senses": []}
@@ -39735,7 +39735,7 @@
 {"word": "mùa gió chướng", "sources": ["hongocduc"], "senses": []}
 {"word": "mùa gặt", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "mùa hanh", "sources": ["hongocduc", "wiktionary"], "senses": []}
-{"word": "mùa hè", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "mùa nóng nhất trong năm, sau mùa xuân và trước mùa thu", "example": "mùa hè nóng nực ~ mùa hè đi tắm biển", "synonyms": ["mùa hạ"], "origin": "model"}]}
+{"word": "mùa hè", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "mùa nóng nhất trong năm, sau mùa xuân và trước mùa thu", "example": "mùa hè nóng nực ~ mùa hè đi tắm biển", "synonyms": ["mùa hạ"]}]}
 {"word": "mùa hạ", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "mùa khí hậu", "sources": ["hongocduc"], "senses": []}
 {"word": "mùa khô", "sources": ["hongocduc"], "senses": []}
@@ -39750,8 +39750,8 @@
 {"word": "mùa thiên văn", "sources": ["hongocduc"], "senses": []}
 {"word": "mùa thu", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "mùa vụ", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "mùa, vụ gieo trồng hoặc thu hoạch, trong sản xuất nông nghiệp [nói khái quát]", "example": "gieo trồng đúng mùa vụ ~ chuyển đổi cơ cấu mùa vụ"}, {"pos": "N", "sub_pos": "Na", "definition": "khoảng thời gian nhất định [thường là ngắn] gắn với một công việc nào đó", "example": "hợp đồng lao động theo mùa vụ ~ công việc có tính chất mùa vụ"}]}
-{"word": "mùa xuân", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "mùa đầu tiên của năm, giữa mùa đông và mùa hè, thời tiết ấm dần lên", "example": "mùa xuân cây cối đâm chồi nảy lộc", "origin": "model"}]}
-{"word": "mùa đông", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "mùa lạnh nhất trong năm, sau mùa thu và trước mùa xuân", "example": "mùa đông giá rét ~ áo ấm mùa đông", "origin": "model"}]}
+{"word": "mùa xuân", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "mùa đầu tiên của năm, giữa mùa đông và mùa hè, thời tiết ấm dần lên", "example": "mùa xuân cây cối đâm chồi nảy lộc"}]}
+{"word": "mùa đông", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "mùa lạnh nhất trong năm, sau mùa thu và trước mùa xuân", "example": "mùa đông giá rét ~ áo ấm mùa đông"}]}
 {"word": "mùa đông tháng giá", "sources": ["hongocduc"], "senses": []}
 {"word": "mùi", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "hơi toả ra được nhận biết bằng mũi", "example": "mùi thơm ~ mùi hương ngào ngạt ~ tanh mùi cá ~ thức ăn đã bốc mùi khó chịu"}, {"pos": "N", "sub_pos": "Na", "definition": "vị của thức ăn, nói về mặt sự cảm nhận của con người", "example": "ăn cho biết mùi"}, {"pos": "N", "sub_pos": "Na", "definition": "cái nếm trải, hưởng, chịu trong cuộc đời, nói về mặt sự cảm nhận của con người", "example": "mùi vinh hoa phú quý ~ chưa biết mùi đời"}, {"pos": "N", "sub_pos": "Nt", "definition": "rau thơm thuộc họ hoa tán, lá nhỏ hình tròn chia thành các tua, thường dùng làm gia vị", "example": ""}, {"pos": "N", "sub_pos": "Na", "definition": "[thường viết hoa] kí hiệu thứ tám trong địa chi [lấy dê làm tượng trưng; sau ngọ, trước thân], dùng trong phép đếm thời gian cổ truyền của Trung Quốc và một số nước châu á, trong đó có Việt Nam", "example": "giờ Mùi (từ 1 giờ trưa đến 3 giờ chiều) ~ tuổi Mùi"}]}
 {"word": "mùi chó", "sources": ["hongocduc"], "senses": []}
@@ -41006,7 +41006,7 @@
 {"word": "mối mọt", "sources": ["hongocduc"], "senses": []}
 {"word": "mối quân", "sources": ["hongocduc"], "senses": []}
 {"word": "mối thợ", "sources": ["hongocduc"], "senses": []}
-{"word": "mối tình", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "quan hệ yêu đương giữa hai người", "example": "mối tình đầu ~ mối tình éo le", "origin": "model"}]}
+{"word": "mối tình", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "quan hệ yêu đương giữa hai người", "example": "mối tình đầu ~ mối tình éo le"}]}
 {"word": "mối tơ thừa", "sources": ["wiktionary"], "senses": []}
 {"word": "mối tơ vò", "sources": ["hongocduc"], "senses": []}
 {"word": "mống", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "đoạn cầu vồng hiện ra ở chân trời", "example": "mống bên đông, vồng bên tây, chẳng mưa dây thì bão giật (tng)"}, {"pos": "N", "sub_pos": "Nt", "definition": "mầm mới nhú", "example": "mống khoai"}, {"pos": "N", "sub_pos": "Nc", "definition": "từ dùng để chỉ từng cá thể người hoặc động vật, thường với số lượng ít [hàm ý coi thường]", "example": "không còn một mống ~ nhà chỉ có mấy mống"}]}
@@ -41258,7 +41258,7 @@
 {"word": "một thú", "sources": ["hongocduc"], "senses": []}
 {"word": "một thước cắm dùi không có", "sources": ["hongocduc"], "senses": []}
 {"word": "một thể", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "R", "sub_pos": "R", "definition": "[làm việc gì] cùng hoặc liền một lúc", "example": "làm luôn một thể ~ anh đợi tôi rồi ta cùng về một thể"}]}
-{"word": "một thời", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khoảng thời gian đã qua, thường để lại dấu ấn đáng nhớ", "example": "ca sĩ nổi tiếng một thời ~ nhớ lại một thời gian khổ", "origin": "model"}]}
+{"word": "một thời", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khoảng thời gian đã qua, thường để lại dấu ấn đáng nhớ", "example": "ca sĩ nổi tiếng một thời ~ nhớ lại một thời gian khổ"}]}
 {"word": "một tiền gà ba tiền thóc", "sources": ["hongocduc"], "senses": []}
 {"word": "một trăm cái giỗ đổ đầu trưởng nam", "sources": ["hongocduc"], "senses": []}
 {"word": "một trăm người bán một vạn người mua", "sources": ["hongocduc"], "senses": []}
@@ -42887,7 +42887,7 @@
 {"word": "ngôi", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "chức vị thường được coi là cao nhất trong làng, trong nước, theo thể chế phong kiến", "example": "lên ngôi thiên tử ~ ngôi tiên chỉ ~ giành ngôi bá chủ"}, {"pos": "N", "sub_pos": "Nt", "definition": "ngôi vua [nói tắt]", "example": "truất ngôi ~ cướp ngôi ~ chọn người nối ngôi"}, {"pos": "N", "sub_pos": "Nc", "definition": "từ dùng để chỉ từng đơn vị một số loại sự vật nhất định", "example": "ngôi nhà lá ~ ngôi chùa ~ những ngôi sao lung linh trên nền trời"}, {"pos": "N", "sub_pos": "Na", "definition": "phạm trù ngữ pháp gắn với các loại từ như đại từ, động từ, v.v., biểu thị vị trí của các nhân vật trong giao tiếp: là người nói, người nghe hay người hoặc vật được nói đến", "example": "''tôi'' là đại từ nhân xưng ngôi thứ nhất ~ động từ tiếng Nga có ba ngôi"}, {"pos": "N", "sub_pos": "Na", "definition": "thế nằm của thai nhi gần ngày sinh, xét về mặt bộ phận nào ở sát nhất lối ra cửa mình", "example": "ngôi đầu ~ ngôi ngang (thai nằm ngang)"}, {"pos": "N", "sub_pos": "Na", "definition": "đường ngôi [nói tắt]", "example": "rẽ ngôi giữa"}]}
 {"word": "ngôi báu", "sources": ["hongocduc", "tudientv", "wiktionary"], "senses": []}
 {"word": "ngôi hàng", "sources": ["hongocduc"], "senses": []}
-{"word": "ngôi nhà", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "công trình xây dựng có mái, có tường vách để ở, xét về mặt là từng cái riêng lẻ", "example": "ngôi nhà ba tầng ~ xây lại ngôi nhà cũ", "origin": "model"}]}
+{"word": "ngôi nhà", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "công trình xây dựng có mái, có tường vách để ở, xét về mặt là từng cái riêng lẻ", "example": "ngôi nhà ba tầng ~ xây lại ngôi nhà cũ"}]}
 {"word": "ngôi sao", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "người đạt thành tích nổi bật trong biểu diễn nghệ thuật hoặc hoạt động thể thao [thường là còn trẻ], được công chúng hâm mộ, ví như ngôi sao sáng trên bầu trời", "example": "ngôi sao màn bạc ~ ngôi sao trên sân cỏ ~ trở thành ngôi sao trong làng ca nhạc"}]}
 {"word": "ngôi thứ", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "địa vị và cấp bậc [nói khái quát]", "example": "tranh giành ngôi thứ"}]}
 {"word": "ngôi thứ ba", "sources": ["hongocduc", "wiktionary"], "senses": []}
@@ -43113,7 +43113,7 @@
 {"word": "người còn thì của hãy còn", "sources": ["hongocduc"], "senses": []}
 {"word": "người có chức", "sources": ["wiktionary"], "senses": []}
 {"word": "người có quyền", "sources": ["wiktionary"], "senses": []}
-{"word": "người dùng", "sources": ["underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "người sử dụng một sản phẩm, một dịch vụ, thường là thiết bị hoặc phần mềm", "example": "điện thoại được nhiều người dùng ưa chuộng ~ mật khẩu của người dùng", "origin": "model"}]}
+{"word": "người dùng", "sources": ["underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "người sử dụng một sản phẩm, một dịch vụ, thường là thiết bị hoặc phần mềm", "example": "điện thoại được nhiều người dùng ưa chuộng ~ mật khẩu của người dùng"}]}
 {"word": "người dưng", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "người không có quan hệ họ hàng, thân thích với mình", "example": "\"Người dưng có ngãi thì đãi người dưng, Anh em không ngãi thì đừng anh em.\" (Cdao)"}]}
 {"word": "người dưng nước lã", "sources": ["hongocduc", "tudientv"], "senses": []}
 {"word": "người dại cởi truồng người khôn xấu mặt", "sources": ["hongocduc"], "senses": []}
@@ -43193,7 +43193,7 @@
 {"word": "người đua", "sources": ["wiktionary"], "senses": []}
 {"word": "người đông như kiến cỏ", "sources": ["hongocduc"], "senses": []}
 {"word": "người đơn của hiếm", "sources": ["hongocduc"], "senses": []}
-{"word": "người đẹp", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "người phụ nữ có nhan sắc", "example": "người đẹp nổi tiếng trong vùng ~ cuộc thi người đẹp", "synonyms": ["mĩ nhân"], "origin": "model"}]}
+{"word": "người đẹp", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "người phụ nữ có nhan sắc", "example": "người đẹp nổi tiếng trong vùng ~ cuộc thi người đẹp", "synonyms": ["mĩ nhân"]}]}
 {"word": "người đẹp về lụa, lúa tốt về phân", "sources": ["hongocduc"], "senses": []}
 {"word": "người đời", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "con người sống ở đời, nói chung", "example": "được người đời kính trọng ~ miệng tiếng của người đời"}, {"pos": "N", "sub_pos": "Nt", "definition": "người không tinh nhạy, ngây ngô, kém cỏi [dùng trong tiếng mắng]", "example": "\"Rõ người đời! Bao nhiêu tuổi mà cũng không nhớ.\" (Mạnh Phú Tư; 1)"}]}
 {"word": "người ốm", "sources": ["hongocduc"], "senses": []}
@@ -45003,7 +45003,7 @@
 {"word": "như thiêu như đốt", "sources": ["hongocduc"], "senses": []}
 {"word": "như thiết như tha, như trác như ma", "sources": ["wiktionary"], "senses": []}
 {"word": "như thường", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "X", "sub_pos": "X", "definition": "như bình thường, như chẳng có điều gì khác thường xảy ra cả", "example": "vẫn vui vẻ như thường ~ thức cả đêm mà hôm sau vẫn tỉnh táo như thường"}]}
-{"word": "như thế", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "X", "sub_pos": "X", "definition": "tổ hợp dùng để chỉ tính chất, mức độ hoặc cách thức đúng như điều vừa nói đến hoặc đang thấy", "example": "đừng nói như thế ~ một người tốt như thế thật hiếm", "synonyms": ["như vậy"], "origin": "model"}]}
+{"word": "như thế", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "X", "sub_pos": "X", "definition": "tổ hợp dùng để chỉ tính chất, mức độ hoặc cách thức đúng như điều vừa nói đến hoặc đang thấy", "example": "đừng nói như thế ~ một người tốt như thế thật hiếm", "synonyms": ["như vậy"]}]}
 {"word": "như thể", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "C", "sub_pos": "C", "definition": "như là, tựa như", "example": "sáng như thể ban ngày ~ thương người như thể thương thân (tng)"}]}
 {"word": "như thỏ đế", "sources": ["hongocduc"], "senses": []}
 {"word": "như tre ấm bụi", "sources": ["hongocduc"], "senses": []}
@@ -45022,7 +45022,7 @@
 {"word": "như vũ bão", "sources": ["hongocduc"], "senses": []}
 {"word": "như vạc ăn đêm", "sources": ["hongocduc"], "senses": []}
 {"word": "như vầy", "sources": ["hongocduc", "tudientv", "wiktionary"], "senses": []}
-{"word": "như vậy", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "X", "sub_pos": "X", "definition": "tổ hợp dùng để chỉ tính chất, mức độ hoặc cách thức đúng như điều vừa nói đến hoặc đang thấy", "example": "làm như vậy là đúng ~ ai lại nói như vậy", "synonyms": ["như thế"], "origin": "model"}, {"pos": "X", "sub_pos": "X", "definition": "tổ hợp dùng ở đầu câu để nêu kết luận rút ra từ điều đã nói", "example": "như vậy, đội khách đã thắng chung cuộc", "origin": "model"}]}
+{"word": "như vậy", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "X", "sub_pos": "X", "definition": "tổ hợp dùng để chỉ tính chất, mức độ hoặc cách thức đúng như điều vừa nói đến hoặc đang thấy", "example": "làm như vậy là đúng ~ ai lại nói như vậy", "synonyms": ["như thế"]}, {"pos": "X", "sub_pos": "X", "definition": "tổ hợp dùng ở đầu câu để nêu kết luận rút ra từ điều đã nói", "example": "như vậy, đội khách đã thắng chung cuộc"}]}
 {"word": "như vết dầu loang", "sources": ["hongocduc"], "senses": []}
 {"word": "như vịt nghe sấm", "sources": ["hongocduc"], "senses": []}
 {"word": "như vỏ don", "sources": ["hongocduc"], "senses": []}
@@ -45375,7 +45375,7 @@
 {"word": "nhận nhị", "sources": ["hongocduc"], "senses": []}
 {"word": "nhận ra", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "phân biệt được, biết rõ đối tượng nhờ những dấu hiệu nào đó", "example": "nhận ra người quen trong đám đông", "origin": "model"}, {"pos": "V", "sub_pos": "Vt", "definition": "hiểu ra, ý thức được điều mà trước đó chưa biết", "example": "nhận ra sai lầm của mình", "origin": "model"}]}
 {"word": "nhận rõ", "sources": ["hongocduc"], "senses": []}
-{"word": "nhận thấy", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "nhận ra được, thấy được bằng quan sát, suy nghĩ", "example": "nhận thấy có điều bất thường", "origin": "model"}]}
+{"word": "nhận thấy", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "nhận ra được, thấy được bằng quan sát, suy nghĩ", "example": "nhận thấy có điều bất thường"}]}
 {"word": "nhận thầu", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "nhận thực hiện công việc cho người khác, căn cứ vào các điều kiện đã được thoả thuận trong hợp đồng kí kết giữa hai bên", "example": "nhận thầu công trình ~ đơn vị nhận thầu"}]}
 {"word": "nhận thức", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "kết quả của quá trình phản ánh và tái hiện hiện thực vào trong tư duy; kết quả con người nhận biết, hiểu biết thế giới khách quan", "example": "nâng cao nhận thức ~ có nhận thức đúng đắn"}, {"pos": "V", "sub_pos": "Vs", "definition": "nhận ra và biết được, hiểu được", "example": "tôi nhận thức được việc mình làm ~ nhận thức đúng tình hình"}]}
 {"word": "nhận thức luận", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "bộ phận của triết học chuyên nghiên cứu về nguồn gốc, hình thức, phương pháp và giá trị của nhận thức đối với thế giới khách quan", "example": ""}]}
@@ -45968,9 +45968,9 @@
 {"word": "niềm nở", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "[tiếp đãi] vui vẻ, tỏ ra nhiệt tình, mến khách", "example": "chào hỏi niềm nở ~ tiếp đãi niềm nở"}]}
 {"word": "niềm riêng", "sources": ["tudientv"], "senses": []}
 {"word": "niềm thương", "sources": ["hongocduc"], "senses": []}
-{"word": "niềm tin", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "sự tin tưởng vững chắc vào ai hoặc điều gì", "example": "giữ vững niềm tin ~ đánh mất niềm tin của khách hàng", "synonyms": ["lòng tin"], "origin": "model"}]}
+{"word": "niềm tin", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "sự tin tưởng vững chắc vào ai hoặc điều gì", "example": "giữ vững niềm tin ~ đánh mất niềm tin của khách hàng", "synonyms": ["lòng tin"]}]}
 {"word": "niềm tây", "sources": ["hongocduc", "tudientv", "wiktionary"], "senses": []}
-{"word": "niềm vui", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "trạng thái tình cảm vui sướng, thoả mãn", "example": "niềm vui chiến thắng ~ chia sẻ niềm vui", "origin": "model"}]}
+{"word": "niềm vui", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "trạng thái tình cảm vui sướng, thoả mãn", "example": "niềm vui chiến thắng ~ chia sẻ niềm vui"}]}
 {"word": "niền", "sources": ["hongocduc"], "senses": []}
 {"word": "niềng niễng", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "xem cà niễng", "example": ""}]}
 {"word": "niễng", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "xem cà niễng", "example": ""}, {"pos": "N", "sub_pos": "Nt", "definition": "cây họ lúa, mọc ở nước, củ màu trắng có nhiều đốm đen, ăn được", "example": ""}, {"pos": "N", "sub_pos": "Nt", "definition": "mễ", "example": ""}, {"pos": "V", "sub_pos": "Vt", "definition": "nghển, kiễng", "example": "con bé niễng chân lên nhìn"}]}
@@ -46195,7 +46195,7 @@
 {"word": "nân nấn", "sources": ["hongocduc"], "senses": []}
 {"word": "nâng", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "đưa lên cao [thường bằng tay, một cách nhẹ nhàng]", "example": "mọi người nâng chén rượu lên chúc mừng"}, {"pos": "V", "sub_pos": "Vt", "definition": "đưa lên cao hoặc lên mức cao hơn", "example": "nâng nền nhà ~ họ đã nâng giá sản phẩm"}, {"pos": "V", "sub_pos": "Vt", "definition": "đỡ dậy", "example": "chị ấy nâng tôi ngồi dậy"}]}
 {"word": "nâng bậc", "sources": ["hongocduc"], "senses": []}
-{"word": "nâng cao", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "làm cho cao hơn, tốt hơn trước", "example": "nâng cao trình độ ~ nâng cao chất lượng sản phẩm", "antonyms": ["hạ thấp"], "origin": "model"}]}
+{"word": "nâng cao", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "làm cho cao hơn, tốt hơn trước", "example": "nâng cao trình độ ~ nâng cao chất lượng sản phẩm", "antonyms": ["hạ thấp"]}]}
 {"word": "nâng cấp", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "cải tạo, sửa chữa hoặc trang bị thêm để nâng cao chất lượng", "example": "nâng cấp máy tính cũ ~ nâng cấp mặt đường"}]}
 {"word": "nâng cốc", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "cầm cốc rượu, bia nâng lên [để chạm cốc, uống chúc mừng nhau]", "example": "mọi người nâng cốc chúc mừng"}]}
 {"word": "nâng dậy", "sources": ["hongocduc"], "senses": []}
@@ -46832,7 +46832,7 @@
 {"word": "năm một", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "năm mới", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "năm vừa bắt đầu hoặc sắp bắt đầu, thay cho năm cũ", "example": "chúc mừng năm mới", "origin": "model"}]}
 {"word": "năm mới năm me", "sources": ["hongocduc"], "senses": []}
-{"word": "năm nay", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "năm hiện tại, năm đang nói", "example": "năm nay được mùa ~ mùa đông năm nay rét hơn mọi năm", "origin": "model"}]}
+{"word": "năm nay", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "năm hiện tại, năm đang nói", "example": "năm nay được mùa ~ mùa đông năm nay rét hơn mọi năm"}]}
 {"word": "năm ngoái", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "năm vừa qua, liền trước năm hiện tại", "example": "chuyện xảy ra từ năm ngoái"}]}
 {"word": "năm ngày ba tật", "sources": ["hongocduc"], "senses": []}
 {"word": "năm ngân sách", "sources": ["hongocduc"], "senses": []}
@@ -49159,7 +49159,7 @@
 {"word": "phí tiêu hà", "sources": ["wiktionary"], "senses": []}
 {"word": "phí tổn", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "các khoản chi tiêu cụ thể, cần cho công việc gì [nói khái quát]", "example": "phí tổn vận chuyển ~ chịu mọi phí tổn"}]}
 {"word": "phía", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khoảng không gian mà khi đứng ở một vị trí nhất định có thể nhìn bao quát được trong một lúc, đối lập với những khoảng không gian không thể nhìn thấy trong lúc đó", "example": "phía trước mặt ~ bị đánh từ phía sau ~ nhìn về phía chân trời"}, {"pos": "N", "sub_pos": "Na", "definition": "những người mà đứng trên một quan điểm nhất định có thể gộp chung vào với nhau, dựa trên một số điểm chung nào đó, đối lập với những người khác [nói tổng quát]", "example": "phía nhà trai ~ ông ta đứng về phía bảo thủ"}]}
-{"word": "phía sau", "sources": ["underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "phía ở đằng sau lưng hoặc ở mặt sau của một vật", "example": "ngồi ở phía sau ~ vườn ở phía sau nhà", "synonyms": ["đằng sau"], "antonyms": ["phía trước"], "origin": "model"}]}
+{"word": "phía sau", "sources": ["underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "phía ở đằng sau lưng hoặc ở mặt sau của một vật", "example": "ngồi ở phía sau ~ vườn ở phía sau nhà", "synonyms": ["đằng sau"], "antonyms": ["phía trước"]}]}
 {"word": "phía trước", "sources": ["underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "phía ở đằng trước mặt hoặc ở mặt trước của một vật", "example": "nhìn về phía trước ~ phía trước nhà có cây đa", "synonyms": ["đằng trước"], "antonyms": ["phía sau"], "origin": "model"}]}
 {"word": "phích", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "bình bằng kim loại hoặc thuỷ tinh tráng thuỷ ngân, có hai lớp vỏ, giữa là khoảng chân không cách nhiệt, dùng để giữ nguyên nhiệt độ của vật chứa đựng trong đó trong nhiều giờ", "example": "rót nước sôi vào phích ~ phích đá"}, {"pos": "N", "sub_pos": "Nt", "definition": "dụng cụ để cắm vào ổ cắm nối dòng điện với đồ dùng điện", "example": "hỏng mất cái phích cắm"}, {"pos": "N", "sub_pos": "Na", "definition": "phiếu ghi tên, tác giả, năm xuất bản, nơi xuất bản, v.v. của sách, báo, tư liệu, thường dùng ở các thư viện", "example": ""}]}
 {"word": "phím", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "miếng nhỏ bằng gỗ, nhựa hay kim loại chắn dây trên một số loại đàn dây, dùng để định cung trên cần đàn", "example": ""}, {"pos": "N", "sub_pos": "Nt", "definition": "bộ phận bấm ngón của các nhạc khí hay những vật có bàn phím, như piano, accordeon, máy chữ, máy tính, v.v.", "example": "ấn phím Enter để xuống dòng"}]}
@@ -49187,7 +49187,7 @@
 {"word": "phòng gĩữ", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "phòng hoả", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "đề phòng hoả hoạn", "example": "công tác phòng hoả"}]}
 {"word": "phòng hạn", "sources": ["hongocduc"], "senses": []}
-{"word": "phòng học", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "phòng dùng làm nơi dạy và học", "example": "phòng học ngoại ngữ ~ trường có hai mươi phòng học", "origin": "model"}]}
+{"word": "phòng học", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "phòng dùng làm nơi dạy và học", "example": "phòng học ngoại ngữ ~ trường có hai mươi phòng học"}]}
 {"word": "phòng họp", "sources": ["hongocduc"], "senses": []}
 {"word": "phòng hỏa", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "phòng hộ", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "che chắn để bảo vệ", "example": "đắp kè để phòng hộ đê ~ trồng rừng phòng hộ"}]}
@@ -49566,7 +49566,7 @@
 {"word": "phương trưởng", "sources": ["hongocduc", "tudientv", "wiktionary"], "senses": []}
 {"word": "phương trượng", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "phòng riêng của sư trụ trì trong chùa", "example": ""}]}
 {"word": "phương trời", "sources": ["hongocduc"], "senses": []}
-{"word": "phương tây", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Np", "definition": "các nước ở phía tây châu Âu và Bắc Mĩ, phân biệt với các nước phương đông [thường viết hoa]", "example": "văn hoá phương tây", "antonyms": ["phương đông"], "origin": "model"}]}
+{"word": "phương tây", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Np", "definition": "các nước ở phía tây châu Âu và Bắc Mĩ, phân biệt với các nước phương đông [thường viết hoa]", "example": "văn hoá phương tây", "antonyms": ["phương đông"]}]}
 {"word": "phương tích", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "hiệu số giữa bình phương khoảng cách từ điểm đã cho đến tâm đường tròn (hoặc mặt cầu) và bình phương bán kính đường tròn (hoặc mặt cầu)", "example": ""}]}
 {"word": "phương tướng", "sources": ["hongocduc"], "senses": []}
 {"word": "phương viên", "sources": ["hongocduc"], "senses": []}
@@ -53647,7 +53647,7 @@
 {"word": "sau trước", "sources": ["hongocduc"], "senses": []}
 {"word": "sau xưa", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "sau đây", "sources": ["hongocduc", "wiktionary"], "senses": []}
-{"word": "sau đó", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "X", "sub_pos": "X", "definition": "tổ hợp biểu thị điều sắp nêu ra diễn ra tiếp theo điều vừa nói đến", "example": "học xong phổ thông, sau đó đi làm", "origin": "model"}]}
+{"word": "sau đó", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "X", "sub_pos": "X", "definition": "tổ hợp biểu thị điều sắp nêu ra diễn ra tiếp theo điều vừa nói đến", "example": "học xong phổ thông, sau đó đi làm"}]}
 {"word": "sau đại học", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "bậc học trên đại học, đào tạo thạc sĩ và tiến sĩ", "example": ""}]}
 {"word": "say", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "ở trạng thái bị ngây ngất, choáng váng, nôn nao do tác động của rượu, thuốc hay các yếu tố có tác dụng kích thích", "example": "say sóng ~ say nắng ~ \"Rượu lạt uống lắm cũng say, Người khôn nói lắm dẫu hay cũng nhàm.\" (Cdao)"}, {"pos": "V", "sub_pos": "Vt", "definition": "ở trạng thái bị cuốn hút hoàn toàn, đến mức như không biết gì đến xung quanh", "example": "những chàng trai say tiếng hát của những cô gái Tây Nguyên"}, {"pos": "A", "sub_pos": "Ap", "definition": "[ngủ] rất sâu, không còn hay biết gì cả", "example": "ngủ say như chết"}]}
 {"word": "say bét nhè", "sources": ["hongocduc", "wiktionary"], "senses": []}
@@ -53812,7 +53812,7 @@
 {"word": "sinh quyển", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khoảng không gian và tầng khí quyển làm thành môi trường bảo đảm sự sống cho sinh vật", "example": "khu dự trữ sinh quyển vùng ngập mặn"}]}
 {"word": "sinh quán", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "nơi sinh ra và lớn lên của một người", "example": ""}]}
 {"word": "sinh quần", "sources": ["hongocduc"], "senses": []}
-{"word": "sinh ra", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "đẻ ra, làm cho ra đời", "example": "chị sinh ra được hai cô con gái", "origin": "model"}, {"pos": "V", "sub_pos": "Vs", "definition": "được đẻ ra, ra đời", "example": "ông sinh ra ở miền Trung", "synonyms": ["chào đời"], "origin": "model"}, {"pos": "V", "sub_pos": "Vs", "definition": "trở nên như thế nào đó, thường là không tốt, do một nguyên nhân nhất định", "example": "được nuông chiều quá sinh ra hư", "origin": "model"}]}
+{"word": "sinh ra", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "đẻ ra, làm cho ra đời", "example": "chị sinh ra được hai cô con gái"}, {"pos": "V", "sub_pos": "Vs", "definition": "được đẻ ra, ra đời", "example": "ông sinh ra ở miền Trung", "synonyms": ["chào đời"]}, {"pos": "V", "sub_pos": "Vs", "definition": "trở nên như thế nào đó, thường là không tốt, do một nguyên nhân nhất định", "example": "được nuông chiều quá sinh ra hư"}]}
 {"word": "sinh sau đẻ muộn", "sources": ["hongocduc"], "senses": []}
 {"word": "sinh sinh hoá hoá", "sources": ["hongocduc"], "senses": []}
 {"word": "sinh sát", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "[quyền] tự ý quyết định sự sống chết của những người khác", "example": "nắm quyền sinh sát trong tay"}]}
@@ -53978,7 +53978,7 @@
 {"word": "so tày vót nhọn", "sources": ["hongocduc"], "senses": []}
 {"word": "so tơ", "sources": ["hongocduc"], "senses": []}
 {"word": "so vai rụt cổ", "sources": ["hongocduc"], "senses": []}
-{"word": "so với", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "X", "sub_pos": "X", "definition": "tổ hợp dùng để nêu đối tượng được lấy làm chuẩn khi so sánh", "example": "giá tăng gấp đôi so với năm ngoái", "origin": "model"}]}
+{"word": "so với", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "X", "sub_pos": "X", "definition": "tổ hợp dùng để nêu đối tượng được lấy làm chuẩn khi so sánh", "example": "giá tăng gấp đôi so với năm ngoái"}]}
 {"word": "so đo", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "so sánh để tính toán chi li hơn thiệt", "example": "nó so đo tính toán mọi thứ ~ so đo hơn thiệt"}]}
 {"word": "so đũa", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "cầm dựng cả nắm đũa để so rồi lấy ra từng đôi bằng nhau", "example": ""}, {"pos": "N", "sub_pos": "Nt", "definition": "cây gỗ, lá kép lông chim, hoa to, màu trắng hay hồng, hình bướm, xếp thành chùm thõng, thường trồng làm cảnh", "example": "hàng so đũa"}]}
 {"word": "so đọ", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "như so đo", "example": ""}]}
@@ -55506,7 +55506,7 @@
 {"word": "số thập phân", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "phân số thập phân viết dưới hình thức không có mẫu số và vạch ngang phân số, mà dùng một dấu phẩy đặt ở vị trí thích hợp trong tử số", "example": "1,22 (= R) là một số thập phân"}]}
 {"word": "số thừa", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "số thực", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "tên gọi chung số hữu tỉ và số vô tỉ; phân biệt với số ảo", "example": ""}]}
-{"word": "số tiền", "sources": ["underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "lượng tiền cụ thể được nói đến", "example": "số tiền quyên góp được khá lớn", "origin": "model"}]}
+{"word": "số tiền", "sources": ["underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "lượng tiền cụ thể được nói đến", "example": "số tiền quyên góp được khá lớn"}]}
 {"word": "số trung bình", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "số trị", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "số trừ", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "số được đem trừ vào số bị trừ trong một phép trừ", "example": "trong phép tính 25 - 7 = 18, thì 7 là số trừ"}]}
@@ -59024,7 +59024,7 @@
 {"word": "thầy chùa", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "người ở chùa trông nom việc cúng Phật nhưng không xuất gia tu hành", "example": ""}, {"pos": "N", "sub_pos": "Nt", "definition": "nhà sư", "example": ""}]}
 {"word": "thầy cãi", "sources": ["hongocduc", "tudientv", "wiktionary"], "senses": []}
 {"word": "thầy cò", "sources": ["hongocduc", "tudientv", "wiktionary"], "senses": []}
-{"word": "thầy cô", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "thầy giáo và cô giáo [nói khái quát]", "example": "kính trọng thầy cô ~ về trường thăm thầy cô", "origin": "model"}]}
+{"word": "thầy cô", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "thầy giáo và cô giáo [nói khái quát]", "example": "kính trọng thầy cô ~ về trường thăm thầy cô"}]}
 {"word": "thầy cúng", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "người chuyên làm nghề cúng bái cầu thần thánh", "example": ""}]}
 {"word": "thầy cả", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "thầy cử", "sources": ["hongocduc"], "senses": []}
@@ -61557,7 +61557,7 @@
 {"word": "trong", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nl", "definition": "phía những vị trí thuộc phạm vi được xác định nào đó; đối lập với ngoài", "example": "trong rừng ~ quần áo để trong tủ ~ người trong họ ~ sản phẩm trong nước"}, {"pos": "N", "sub_pos": "Nl", "definition": "phía sau, so với phía trước, hoặc phía những vị trí ở gần trung tâm, so với những vị trí ở xa trung tâm", "example": "nhà trong ~ đưa bóng vào trong vòng cấm địa"}, {"pos": "N", "sub_pos": "Nl", "definition": "vùng địa lí ở vào phía nam so với địa phương xác định nào đó lấy làm mốc, trong phạm vi đất nước Việt Nam", "example": "người miền trong ~ trong Nam ngoài Bắc"}, {"pos": "E", "sub_pos": "E", "definition": "từ biểu thị điều sắp nêu ra là khoảng thời gian trước thời điểm xác định nào đó không bao lâu", "example": "về quê từ trong Tết ~ chuyện xảy ra hồi trong năm"}, {"pos": "C", "sub_pos": "C", "definition": "từ biểu thị điều sắp nêu ra là điều kiện, hoàn cảnh, môi trường của hoạt động, sự việc được nói đến", "example": "sống trong nhung lụa ~ trưởng thành trong chiến đấu"}, {"pos": "C", "sub_pos": "C", "definition": "từ biểu thị điều sắp nêu ra là giới hạn về thời gian của hoạt động, sự việc được nói đến", "example": "đi ngay trong đêm nay ~ công trình hoàn thành trong ba năm"}, {"pos": "A", "sub_pos": "Ap", "definition": "tinh khiết, không có gợn, mắt có thể nhìn xuyên suốt qua", "example": "nước trong ~ bầu trời trong ~ đôi mắt trong ~ trong như pha lê"}, {"pos": "A", "sub_pos": "Ap", "definition": "[âm thanh] không có tạp âm, không lẫn tiếng ồn, nghe phân biệt rất rõ các âm với nhau", "example": "giọng hát trong ~ tiếng suối trong"}]}
 {"word": "trong giá trắng ngần", "sources": ["hongocduc"], "senses": []}
 {"word": "trong họ ngoài làng", "sources": ["hongocduc"], "senses": []}
-{"word": "trong khi", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "C", "sub_pos": "C", "definition": "từ biểu thị thời gian một việc đang diễn ra, làm nền cho một việc khác xảy ra cùng lúc", "example": "đừng nói chuyện trong khi ăn", "synonyms": ["trong lúc"], "origin": "model"}, {"pos": "C", "sub_pos": "C", "definition": "từ biểu thị ý đối chiếu giữa hai việc, hai tình trạng trái ngược nhau", "example": "nhà này thừa ăn, trong khi nhà bên phải chạy gạo từng bữa", "origin": "model"}]}
+{"word": "trong khi", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "C", "sub_pos": "C", "definition": "từ biểu thị thời gian một việc đang diễn ra, làm nền cho một việc khác xảy ra cùng lúc", "example": "đừng nói chuyện trong khi ăn", "synonyms": ["trong lúc"]}, {"pos": "C", "sub_pos": "C", "definition": "từ biểu thị ý đối chiếu giữa hai việc, hai tình trạng trái ngược nhau", "example": "nhà này thừa ăn, trong khi nhà bên phải chạy gạo từng bữa"}]}
 {"word": "trong khoảng", "sources": ["hongocduc"], "senses": []}
 {"word": "trong làng ngoài nước", "sources": ["hongocduc"], "senses": []}
 {"word": "trong lành", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "trong sạch và có tác dụng tốt đối với cơ thể con người", "example": "khí hậu trong lành ~ hít thở bầu không khí trong lành"}]}
@@ -62485,7 +62485,7 @@
 {"word": "trước giả", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "trước hạn", "sources": ["hongocduc"], "senses": []}
 {"word": "trước hết", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "trước tất cả những cái khác, vì quan trọng hơn cả", "example": "trước hết phải lo vấn đề nhân lực"}]}
-{"word": "trước khi", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "C", "sub_pos": "C", "definition": "từ biểu thị một việc diễn ra sớm hơn việc sắp nêu", "example": "rửa tay trước khi ăn", "origin": "model"}]}
+{"word": "trước khi", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "C", "sub_pos": "C", "definition": "từ biểu thị một việc diễn ra sớm hơn việc sắp nêu", "example": "rửa tay trước khi ăn"}]}
 {"word": "trước kia", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khoảng thời gian trong quá khứ; đối lập với bây giờ, sau này", "example": "cuộc sống trước kia ~ trước kia đây là bãi đất hoang"}]}
 {"word": "trước lạ sau quen", "sources": ["hongocduc"], "senses": []}
 {"word": "trước mắt", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "hiện nay và trong thời gian ngắn sắp tới", "example": "mục tiêu trước mắt ~ trước mắt, hãy cứ đợi xem đã"}]}
@@ -62555,7 +62555,6 @@
 {"word": "trường đoạn", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "phần của tác phẩm điện ảnh có kết cấu tương đối hoàn chỉnh và độc lập, thể hiện một vấn đề của nội dung tác phẩm", "example": "trích một trường đoạn của bộ phim"}]}
 {"word": "trường đoản cú", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "xem từ [thể từ]", "example": ""}]}
 {"word": "trường đua", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "nơi luyện tập và đua ngựa, xe đạp, mô tô, v.v.", "example": "đưa ngựa đến trường đua"}]}
-{"word": "trường đại học", "sources": ["underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "cơ sở đào tạo ở bậc sau trung học, cấp bằng cử nhân, kĩ sư hoặc tương đương", "example": "thi đỗ vào trường đại học ~ giảng viên trường đại học", "origin": "model"}]}
 {"word": "trường đấu", "sources": ["hongocduc", "tudientv"], "senses": []}
 {"word": "trường độ", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "độ dài [thường nói về âm thanh]", "example": ""}]}
 {"word": "trường đời", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "xã hội, về mặt là nơi con người tiếp nhận kiến thức và kinh nghiệm thực tế", "example": "kinh nghiệm trường đời ~ những vấp váp trên trường đời"}]}
@@ -62660,8 +62659,8 @@
 {"word": "trải", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "thuyền nhỏ và dài, dùng trong các cuộc thi bơi thuyền", "example": "hội bơi trải"}, {"pos": "V", "sub_pos": "Vt", "definition": "mở rộng ra trên mặt phẳng", "example": "trải chiếu ~  trải thảm ~ biển xanh trải dài vô tận"}, {"pos": "V", "sub_pos": "Vs", "definition": "đã từng qua, từng biết, từng chịu đựng", "example": "trải nhiều đắng cay ~ \"Trải qua một cuộc bể dâu, Những điều trông thấy mà đau đớn lòng.\" (TKiều)"}]}
 {"word": "trải gió dầm mưa", "sources": ["hongocduc"], "senses": []}
 {"word": "trải mờ", "sources": ["hongocduc"], "senses": []}
-{"word": "trải nghiệm", "sources": ["hongocduc", "tudientv", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "tự mình trải qua, tiếp xúc để có được hiểu biết, kinh nghiệm", "example": "trải nghiệm cuộc sống ở nông thôn", "origin": "model"}, {"pos": "N", "sub_pos": "Na", "definition": "điều đã trải qua và cảm nhận được", "example": "một trải nghiệm khó quên", "origin": "model"}]}
-{"word": "trải qua", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "đã sống, đã chịu đựng hoặc đi qua hết một khoảng thời gian, một hoàn cảnh nào đó", "example": "trải qua nhiều gian khổ ~ trải qua ba cuộc phẫu thuật", "origin": "model"}]}
+{"word": "trải nghiệm", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "tự mình trải qua, tiếp xúc để có được hiểu biết, kinh nghiệm", "example": "trải nghiệm cuộc sống ở nông thôn"}, {"pos": "N", "sub_pos": "Na", "definition": "điều đã trải qua và cảm nhận được", "example": "một trải nghiệm khó quên"}]}
+{"word": "trải qua", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "đã sống, đã chịu đựng hoặc đi qua hết một khoảng thời gian, một hoàn cảnh nào đó", "example": "trải qua nhiều gian khổ ~ trải qua ba cuộc phẫu thuật"}]}
 {"word": "trải đời", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "đã trải qua nhiều hoàn cảnh, tình huống sống khác nhau ở đời nên tỏ ra già dặn kinh nghiệm trong cuộc sống", "example": "nhìn bằng con mắt trải đời ~ một con người khôn ngoan và trải đời"}]}
 {"word": "trảm", "sources": ["hongocduc", "tudientv", "wiktionary"], "senses": []}
 {"word": "trảm giam hậu", "sources": ["hongocduc"], "senses": []}
@@ -62788,7 +62787,7 @@
 {"word": "trận tuyến", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "hệ thống bố trí lực lượng chiến đấu, có phân rõ ranh giới giữa hai bên giao chiến", "example": "chọc thủng trận tuyến ~ phía bên kia trận tuyến"}, {"pos": "N", "sub_pos": "Na", "definition": "tổ chức rộng rãi tập hợp những lực lượng cùng đấu tranh cho một mục đích chung", "example": "thành lập trận tuyến phòng chống tội phạm"}]}
 {"word": "trận vong", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "trận đánh", "sources": ["wiktionary"], "senses": []}
-{"word": "trận đấu", "sources": ["underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "cuộc thi đấu thể thao giữa hai bên để phân định thắng thua", "example": "trận đấu kết thúc với tỉ số hoà ~ trọng tài cho dừng trận đấu", "origin": "model"}]}
+{"word": "trận đấu", "sources": ["underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "cuộc thi đấu thể thao giữa hai bên để phân định thắng thua", "example": "trận đấu kết thúc với tỉ số hoà ~ trọng tài cho dừng trận đấu"}]}
 {"word": "trận địa", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "khu vực địa hình dùng để bố trí lực lượng chiến đấu", "example": "trận địa pháo ~ trận địa tên lửa"}]}
 {"word": "trận địa chiến", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "trận đồ", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "bản đồ về thế trận của các bên tham chiến", "example": "quan sát trận đồ của giặc"}]}
@@ -63523,7 +63522,7 @@
 {"word": "tuyến tùng", "sources": ["hongocduc"], "senses": []}
 {"word": "tuyến vị", "sources": ["tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "tuyến hình ống nằm trong niêm mạc của thành dạ dày, tiết ra dịch vị", "example": ""}]}
 {"word": "tuyến yên", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "tuyến nội tiết nằm ở mặt dưới của não, có tác dụng điều hoà các tuyến nội tiết khác", "example": ""}]}
-{"word": "tuyến đường", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "đường giao thông nối liền các điểm nhất định", "example": "tuyến đường sắt Bắc Nam ~ mở thêm tuyến đường mới", "origin": "model"}]}
+{"word": "tuyến đường", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "đường giao thông nối liền các điểm nhất định", "example": "tuyến đường sắt Bắc Nam ~ mở thêm tuyến đường mới"}]}
 {"word": "tuyến đầu", "sources": ["hongocduc"], "senses": []}
 {"word": "tuyết", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "tinh thể băng nhỏ và trắng kết thành khối xốp, nhẹ, rơi ở vùng có khí hậu lạnh", "example": "tuyết rơi ~ trắng như tuyết"}, {"pos": "N", "sub_pos": "Nt", "definition": "lớp xơ ngắn đều, mịn và mượt trên mặt một số hàng dệt", "example": "tuyết nhung ~ quần đã sờn tuyết"}, {"pos": "N", "sub_pos": "Nt", "definition": "lớp mịn màu trắng ngà phủ trên búp, lá non, cánh hoa một số cây", "example": "chè tuyết ~ hoa mất tuyết"}]}
 {"word": "tuyết cừu", "sources": ["hongocduc", "wiktionary"], "senses": []}
@@ -64551,7 +64550,7 @@
 {"word": "tòa báo", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "tòa bố", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "tòa giảng", "sources": ["hongocduc", "wiktionary"], "senses": []}
-{"word": "tòa nhà", "sources": ["underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "ngôi nhà to, thường có nhiều tầng", "example": "tòa nhà hai mươi tầng", "origin": "model"}]}
+{"word": "tòa nhà", "sources": ["underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "ngôi nhà to, thường có nhiều tầng", "example": "tòa nhà hai mươi tầng"}]}
 {"word": "tòa sen", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "tòa soạn", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "tòa án", "sources": ["hongocduc", "wiktionary"], "senses": []}
@@ -65432,7 +65431,7 @@
 {"word": "tấm chắn nhiệt", "sources": ["wiktionary"], "senses": []}
 {"word": "tấm ga", "sources": ["hongocduc"], "senses": []}
 {"word": "tấm gương", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "gương dùng để soi, xét về mặt là từng cái riêng lẻ", "example": "soi mình trong tấm gương", "origin": "model"}, {"pos": "N", "sub_pos": "Na", "definition": "người hoặc việc được coi là mẫu mực để noi theo", "example": "tấm gương hiếu học", "origin": "model"}]}
-{"word": "tấm lòng", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "tình cảm tốt đẹp, chân thành đối với người khác", "example": "tấm lòng nhân hậu ~ cảm động trước tấm lòng của bà con", "origin": "model"}]}
+{"word": "tấm lòng", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "tình cảm tốt đẹp, chân thành đối với người khác", "example": "tấm lòng nhân hậu ~ cảm động trước tấm lòng của bà con"}]}
 {"word": "tấm lợp", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "vật liệu có dạng hình tấm, dùng để lợp mái", "example": "tấm lợp bằng nhựa"}]}
 {"word": "tấm phản", "sources": ["hongocduc"], "senses": []}
 {"word": "tấm riêng", "sources": ["hongocduc"], "senses": []}
@@ -65945,7 +65944,7 @@
 {"word": "tỏa khói", "sources": ["wiktionary"], "senses": []}
 {"word": "tỏa nhiệt", "sources": ["wiktionary"], "senses": []}
 {"word": "tỏa nhiệt (hóa)", "sources": ["hongocduc"], "senses": []}
-{"word": "tỏa sáng", "sources": ["underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vi", "definition": "phát ra ánh sáng ra xung quanh", "example": "ngọn đèn tỏa sáng trong đêm", "origin": "model"}, {"pos": "V", "sub_pos": "Vs", "definition": "bộc lộ tài năng, vẻ đẹp một cách nổi bật", "example": "tiền đạo trẻ tỏa sáng trong trận chung kết", "origin": "model"}]}
+{"word": "tỏa sáng", "sources": ["underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vi", "definition": "phát ra ánh sáng ra xung quanh", "example": "ngọn đèn tỏa sáng trong đêm"}, {"pos": "V", "sub_pos": "Vs", "definition": "bộc lộ tài năng, vẻ đẹp một cách nổi bật", "example": "tiền đạo trẻ tỏa sáng trong trận chung kết"}]}
 {"word": "tỏe", "sources": ["hongocduc"], "senses": []}
 {"word": "tỏi", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "cây thân cỏ, củ có nhiều nhánh, vị cay, mùi hăng, dùng làm gia vị và làm thuốc", "example": ""}]}
 {"word": "tỏi gà", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "đùi gà chặt ra [giống hình củ tỏi]", "example": ""}]}
@@ -68652,7 +68651,7 @@
 {"word": "vượt ngòi ngoi nước", "sources": ["hongocduc"], "senses": []}
 {"word": "vượt ngục", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "[tù nhân] trốn khỏi nhà tù", "example": "tù vượt ngục"}]}
 {"word": "vượt núi băng ngàn", "sources": ["hongocduc"], "senses": []}
-{"word": "vượt qua", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "đi qua được một nơi có trở ngại", "example": "vượt qua đèo", "origin": "model"}, {"pos": "V", "sub_pos": "Vt", "definition": "khắc phục được khó khăn, thử thách", "example": "vượt qua nỗi đau mất con ~ vượt qua vòng loại", "origin": "model"}]}
+{"word": "vượt qua", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "đi qua được một nơi có trở ngại", "example": "vượt qua đèo"}, {"pos": "V", "sub_pos": "Vt", "definition": "khắc phục được khó khăn, thử thách", "example": "vượt qua nỗi đau mất con ~ vượt qua vòng loại"}]}
 {"word": "vượt quyền", "sources": ["hongocduc"], "senses": []}
 {"word": "vượt quá", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "vượt rào", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "như phá rào", "example": ""}]}
@@ -69363,7 +69362,7 @@
 {"word": "vụ phó", "sources": ["hongocduc"], "senses": []}
 {"word": "vụ trưởng", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "người đứng đầu lãnh đạo một vụ", "example": ""}]}
 {"word": "vụ việc", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "việc, sự việc không hay xảy ra, thường gây được sự chú ý [nói khái quát]", "example": "vụ việc bê bối ~ cơ quan chức năng đang làm rõ vụ việc"}]}
-{"word": "vụ án", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "sự việc có dấu hiệu phạm pháp hoặc có tranh chấp được đưa ra cơ quan pháp luật giải quyết", "example": "vụ án giết người ~ khởi tố vụ án", "origin": "model"}]}
+{"word": "vụ án", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "sự việc có dấu hiệu phạm pháp hoặc có tranh chấp được đưa ra cơ quan pháp luật giải quyết", "example": "vụ án giết người ~ khởi tố vụ án"}]}
 {"word": "vụ án chuẩn", "sources": ["wiktionary"], "senses": []}
 {"word": "vục", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "úp nghiêng miệng vật đựng và ấn sâu xuống để múc, xúc", "example": "vục tay xuống bùn ~ vục nón xuống ao múc nước"}, {"pos": "V", "sub_pos": "Vt", "definition": "chúi hẳn đầu xuống cho nhúng ngập vào", "example": "vục đầu vào chậu nước ~ con trâu vục đầu xuống ao"}, {"pos": "V", "sub_pos": "Vs", "definition": "bật mạnh dậy đến mức như chúi người xuống", "example": "nó vục dậy"}]}
 {"word": "vụn", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "ở trạng thái là những mảnh, mẩu nhỏ, có hình dạng và kích thước khác nhau, do bị cắt xé hoặc gãy vỡ ra", "example": "thu mua sắt vụn ~ vải vụn ~ xé vụn tờ giấy"}, {"pos": "A", "sub_pos": "Ap", "definition": "ở trạng thái là những cái nhỏ nhặt không có giá trị đáng kể", "example": "mớ cá vụn ~ món tiền vụn"}, {"pos": "N", "sub_pos": "Na", "definition": "mảnh, mẩu vụn [nói khái quát]", "example": "vụn sắt ~ vụn thuỷ tinh"}]}
@@ -70705,7 +70704,7 @@
 {"word": "xăn", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "xem xắn [xắn quần]", "example": "tôi xăn quần lên để lội"}]}
 {"word": "xăn văn", "sources": ["hongocduc"], "senses": []}
 {"word": "xăng", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "dầu nhẹ, dễ bay hơi, dễ bốc cháy, được cất từ dầu mỏ, than đá, dùng làm chất đốt cho các loại động cơ", "example": "xe chạy tốn xăng"}]}
-{"word": "xăng dầu", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "xăng và dầu dùng làm nhiên liệu [nói khái quát]", "example": "cửa hàng xăng dầu ~ giá xăng dầu tăng", "origin": "model"}]}
+{"word": "xăng dầu", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Ng", "definition": "xăng và dầu dùng làm nhiên liệu [nói khái quát]", "example": "cửa hàng xăng dầu ~ giá xăng dầu tăng"}]}
 {"word": "xăng nhớt", "sources": ["hongocduc"], "senses": []}
 {"word": "xăng văng", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "vội vã và tất tả", "example": "chạy xăng văng hết chỗ nọ tới chỗ kia"}]}
 {"word": "xăng xái", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "tỏ ra nhanh nhảu", "example": "xăng xái dẫn đường ~ bước đi xăng xái"}]}
@@ -70884,7 +70883,7 @@
 {"word": "xảo thủ", "sources": ["hongocduc"], "senses": []}
 {"word": "xảo trá", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "dối trá, lừa lọc một cách khôn khéo, tinh vi", "example": "thủ đoạn xảo trá ~ tâm địa xảo trá"}]}
 {"word": "xảy", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "[sự việc thường là không hay] phát sinh ra một cách tự nhiên", "example": "xảy ra hoả hoạn ~ xảy ra án mạng ~ sự việc xảy đến bất ngờ"}]}
-{"word": "xảy ra", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "[sự việc, thường là không hay] phát sinh và diễn ra trong thực tế", "example": "tai nạn xảy ra lúc nửa đêm ~ đề phòng mọi việc có thể xảy ra", "origin": "model"}]}
+{"word": "xảy ra", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "[sự việc, thường là không hay] phát sinh và diễn ra trong thực tế", "example": "tai nạn xảy ra lúc nửa đêm ~ đề phòng mọi việc có thể xảy ra"}]}
 {"word": "xấc", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "thiếu lễ độ, khinh thường người khác", "example": "thái độ rất xấc"}]}
 {"word": "xấc láo", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "tỏ ra vô lễ, không còn coi người khác ra gì", "example": "đứa trẻ xấc láo"}]}
 {"word": "xấc lấc", "sources": ["hongocduc"], "senses": []}
@@ -72434,7 +72433,6 @@
 {"word": "ôplêt", "sources": ["hongocduc"], "senses": []}
 {"word": "ôpêra", "sources": ["hongocduc"], "senses": []}
 {"word": "ôsin", "sources": ["tudientv", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "tên nhân vật chính trong bộ phim cùng tên của Nhật Bản; dùng để chỉ người phụ nữ giúp việc trong gia đình", "example": "thuê ôsin ~ làm ôsin"}]}
-{"word": "ôtô", "sources": ["hongocduc", "tudientv", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "phương tiện giao thông chạy bằng động cơ, thường có bốn bánh, dùng để chở người hoặc chở hàng", "example": "lái ôtô ~ bãi đỗ ôtô", "synonyms": ["xe hơi"], "origin": "model"}]}
 {"word": "ôtô con", "sources": ["hongocduc"], "senses": []}
 {"word": "ôtô du lịch", "sources": ["hongocduc"], "senses": []}
 {"word": "ôtô hòm", "sources": ["hongocduc"], "senses": []}
@@ -73462,7 +73460,7 @@
 {"word": "đi chân", "sources": ["hongocduc"], "senses": []}
 {"word": "đi chân đất", "sources": ["hongocduc"], "senses": []}
 {"word": "đi chăng nữa", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "X", "sub_pos": "X", "definition": "xem đi nữa", "example": "dù thế nào đi chăng nữa tôi cũng đến"}]}
-{"word": "đi chơi", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "đi đến nơi nào đó để giải trí, vui chơi", "example": "cuối tuần cả nhà đi chơi công viên", "origin": "model"}]}
+{"word": "đi chơi", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "đi đến nơi nào đó để giải trí, vui chơi", "example": "cuối tuần cả nhà đi chơi công viên"}]}
 {"word": "đi chợ", "sources": ["hongocduc"], "senses": []}
 {"word": "đi chữ bát", "sources": ["hongocduc"], "senses": []}
 {"word": "đi cà kheo", "sources": ["hongocduc"], "senses": []}
@@ -73491,7 +73489,7 @@
 {"word": "đi kiết", "sources": ["hongocduc"], "senses": []}
 {"word": "đi kiện", "sources": ["hongocduc"], "senses": []}
 {"word": "đi kèm", "sources": ["hongocduc"], "senses": []}
-{"word": "đi làm", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "đến nơi làm việc để làm công việc thường ngày", "example": "sáng nào chị cũng đi làm bằng xe buýt", "origin": "model"}, {"pos": "V", "sub_pos": "Vt", "definition": "bắt đầu có việc làm, có nghề nghiệp để kiếm sống", "example": "tốt nghiệp xong là đi làm ngay", "origin": "model"}]}
+{"word": "đi làm", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "đến nơi làm việc để làm công việc thường ngày", "example": "sáng nào chị cũng đi làm bằng xe buýt"}, {"pos": "V", "sub_pos": "Vt", "definition": "bắt đầu có việc làm, có nghề nghiệp để kiếm sống", "example": "tốt nghiệp xong là đi làm ngay"}]}
 {"word": "đi lên", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "đi lính", "sources": ["hongocduc"], "senses": []}
 {"word": "đi lò", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "đào lò ở mỏ theo kế hoạch đã định trước", "example": ""}]}
@@ -74495,7 +74493,7 @@
 {"word": "đáng tiền", "sources": ["hongocduc"], "senses": []}
 {"word": "đáng tình", "sources": ["hongocduc"], "senses": []}
 {"word": "đáng tội", "sources": ["hongocduc"], "senses": []}
-{"word": "đáng yêu", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "có những nét dễ thương, làm cho người khác yêu mến", "example": "em bé có khuôn mặt đáng yêu", "synonyms": ["dễ thương"], "antonyms": ["đáng ghét"], "origin": "model"}]}
+{"word": "đáng yêu", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "có những nét dễ thương, làm cho người khác yêu mến", "example": "em bé có khuôn mặt đáng yêu", "synonyms": ["dễ thương"], "antonyms": ["đáng ghét"]}]}
 {"word": "đáng đời", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "không có gì là oan ức, bị trừng phạt như vậy cũng là đáng", "example": "đáng đời quân gian ác ~ nhận một bài học đáng đời ~ có thế mới đáng đời"}]}
 {"word": "đánh", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "làm cho đau, cho tổn thương bằng tác động của một lực lên cơ thể", "example": "ông ta đánh thằng bé ~ chủ nhà đánh chó"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho [kẻ địch] bị tổn thất hoặc huỷ diệt bằng vũ khí, vũ lực", "example": "cha ông ta đánh giặc ~ Ngô Quyền đánh quân Nam Hán"}, {"pos": "V", "sub_pos": "Vt", "definition": "gõ vào làm cho phát ra tiếng nhạc hoặc tiếng báo hiệu", "example": "các cụ bô lão đánh cồng chiêng ~ chú bé đang đánh trống ếch"}, {"pos": "V", "sub_pos": "Vt", "definition": "xát, xoa làm cho bề mặt sạch hoặc đẹp ra", "example": "bé đã đánh răng ~ mẹ đang đánh vảy cá"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho thành vật có hình dáng nhất định bằng tác động của lực đập vào vật liệu bằng kim loại đã được nung đỏ", "example": "bác thợ rèn đang đánh con dao ~ đánh chiếc nhẫn vàng hai chỉ"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho có trạng thái nhất định bằng cách khuấy mạnh cho đều", "example": "mẹ đang đánh trứng ~ bố đánh hai cốc kem ~ bố đánh ba bát tiết canh"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho thành vật có hình dáng hoặc trạng thái nhất định bằng cách quấn, xe hoặc gài chung lại", "example": "bà tôi đang đánh thừng ~ bố đang đánh tranh"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho trở thành có hình dáng hoặc trạng thái nhất định bằng cách đào, vun, xới", "example": "Chúng tôi đánh rơm thành từng đống"}, {"pos": "V", "sub_pos": "Vt", "definition": "gõ hoặc xát vào làm cho dụng cụ phát huy tác dụng", "example": "ông ấy vừa đánh diêm"}, {"pos": "V", "sub_pos": "Vt", "definition": "đánh máy [nói tắt]", "example": "cô ấy đang đánh tài liệu"}, {"pos": "V", "sub_pos": "Vt", "definition": "vung, đưa mạnh tay theo một hướng nào đó", "example": "đánh hai tay theo nhịp ~ tài xế đánh tay lái cho xe rẽ trái"}, {"pos": "V", "sub_pos": "Vt", "definition": "chơi có được thua trong một cuộc chơi thường có dùng đến tay", "example": "họ đang đánh bóng bàn ~ ông đang đánh cờ tướng"}, {"pos": "V", "sub_pos": "Vt", "definition": "đưa hoặc chuyển quân bài, quả bóng, thường bằng động tác của tay, để đối thủ phải đối phó lại", "example": "ông ấy đánh quả bóng vào góc bàn ~ tôi đánh quả bóng bay ra xa"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho súc vật hoặc các phương tiện vận tải di chuyển đến nơi khác dưới sự điều khiển trực tiếp của mình", "example": "anh đánh xe vào ga ra ~ đánh xe ngựa vào chuồng"}, {"pos": "V", "sub_pos": "Vt", "definition": "đào cây cối lên để chuyển đi nơi khác", "example": "bố con ông ấy đang đánh gốc cây"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho nội dung thông tin được truyền đi", "example": "đánh điện về nhà ~ đánh thư cho gia đình"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho người, động vật phải chịu tác động của một chất độc hại hoặc của tà thuật", "example": "kẻ gian đánh thuốc mê cô ấy ~ ông ấy đánh bả chuột"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho sa vào lưới, bẫy để bắt", "example": "ngư dân đang đánh cá ~ ông ấy đang đánh chim"}, {"pos": "V", "sub_pos": "Vu", "definition": "làm cho trở thành cái, điều mà lẽ ra không phải như thế", "example": "anh bị đánh xuống loại trung bình"}, {"pos": "V", "sub_pos": "Vt", "definition": "từ biểu đạt một hành vi, một hoạt động do sơ suất, không may mà xảy ra", "example": "thằng bé đánh vỡ cái bát ~ cô thư kí vừa đánh rơi tập tài liệu"}, {"pos": "V", "sub_pos": "Vs", "definition": "diễn ra một hành vi, một hoạt động nào đó một cách có ý thức", "example": "bọn chúng đánh lạc hướng công an"}, {"pos": "V", "sub_pos": "Vt", "definition": "diễn ra một hành vi cụ thể thuộc sinh hoạt hằng ngày, như ăn, ngủ, mặc, v.v.", "example": "thằng bé đánh một giấc dài ~ nó đánh bốn bát cơm"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho phải gánh chịu [thường nói về khoản tiền thuế]", "example": "nhà nước chưa đánh thuế thu nhập"}, {"pos": "V", "sub_pos": "Vs", "definition": "[sự việc] làm phát sinh đột ngột một tiếng động hoặc một trạng thái nào đó", "example": "cửa đóng đánh rầm ~ tiếng roi đập xuống đánh đét một cái"}]}
 {"word": "đánh bom", "sources": ["hongocduc"], "senses": []}
@@ -75257,7 +75255,7 @@
 {"word": "đông ly", "sources": ["wiktionary"], "senses": []}
 {"word": "đông lân", "sources": ["hongocduc", "wiktionary"], "senses": []}
 {"word": "đông lạnh", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "[thực phẩm tươi sống] được làm lạnh ở nhiệt độ rất thấp để bảo quản", "example": "sản xuất tôm đông lạnh"}]}
-{"word": "đông nam", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "hướng ở giữa hướng đông và hướng nam", "example": "gió đông nam ~ nhà quay về hướng đông nam", "antonyms": ["tây bắc"], "origin": "model"}]}
+{"word": "đông nam", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Na", "definition": "hướng ở giữa hướng đông và hướng nam", "example": "gió đông nam ~ nhà quay về hướng đông nam", "antonyms": ["tây bắc"]}]}
 {"word": "đông nghìn nghịt", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "như đông nghịt [nhưng mức độ nhiều hơn]", "example": "người xem đông nghìn nghịt"}]}
 {"word": "đông nghẹt", "sources": ["tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "như đông nghịt", "example": "người xem đông nghẹt"}]}
 {"word": "đông nghịt", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "đông đến mức làm chật kín cả một khoảng rộng", "example": "người xem đông nghịt"}]}
@@ -75506,7 +75504,7 @@
 {"word": "đưa mắt", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vs", "definition": "liếc mắt để ra hiệu hoặc chuyển cái nhìn về phía khác", "example": "đưa mắt nhìn quanh ~ đưa mắt bảo bạn ngồi yên"}]}
 {"word": "đưa người cửa trước rước người cửa sau", "sources": ["hongocduc"], "senses": []}
 {"word": "đưa nhẹ", "sources": ["hongocduc"], "senses": []}
-{"word": "đưa ra", "sources": ["hongocduc", "underthesea-model", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "nêu lên hoặc trình ra để mọi người biết, xem xét", "example": "đưa ra nhiều dẫn chứng ~ đưa ra quyết định cuối cùng", "origin": "model"}]}
+{"word": "đưa ra", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "nêu lên hoặc trình ra để mọi người biết, xem xét", "example": "đưa ra nhiều dẫn chứng ~ đưa ra quyết định cuối cùng"}]}
 {"word": "đưa tang", "sources": ["tudientv", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vu", "definition": "như đưa đám", "example": "đi theo sau đoàn xe đưa tang"}]}
 {"word": "đưa tay", "sources": ["hongocduc"], "senses": []}
 {"word": "đưa thoi", "sources": ["hongocduc"], "senses": []}
@@ -76979,7 +76977,7 @@
 {"word": "để lâu cứt trâu hoá bùn", "sources": ["hongocduc"], "senses": []}
 {"word": "để lâu cứt trâu hóa bùn", "sources": ["hongocduc"], "senses": []}
 {"word": "để lòng", "sources": ["hongocduc"], "senses": []}
-{"word": "để lại", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "giữ hoặc bỏ lại ở nơi mình đã rời đi", "example": "để lại chìa khoá cho hàng xóm ~ kẻ gian để lại dấu vân tay", "origin": "model"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho còn lại, lưu lại về sau", "example": "để lại nhiều ấn tượng đẹp ~ cha mẹ để lại cho con mảnh vườn", "origin": "model"}]}
+{"word": "để lại", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "V", "sub_pos": "Vt", "definition": "giữ hoặc bỏ lại ở nơi mình đã rời đi", "example": "để lại chìa khoá cho hàng xóm ~ kẻ gian để lại dấu vân tay"}, {"pos": "V", "sub_pos": "Vt", "definition": "làm cho còn lại, lưu lại về sau", "example": "để lại nhiều ấn tượng đẹp ~ cha mẹ để lại cho con mảnh vườn"}]}
 {"word": "để lộ", "sources": ["hongocduc"], "senses": []}
 {"word": "để mà", "sources": ["hongocduc"], "senses": []}
 {"word": "để mả", "sources": ["hongocduc"], "senses": []}
@@ -78026,7 +78024,7 @@
 {"word": "độc địa", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "rất độc, chỉ muốn tai hoạ, đau khổ xảy đến cho người khác", "example": "lời nguyền rủa độc địa ~ mồm miệng độc địa"}, {"pos": "A", "sub_pos": "Ap", "definition": "có thể gây những tác hại lớn, đáng nguyền rủa", "example": "khí hậu độc địa ~ thủ đoạn độc địa"}]}
 {"word": "độc ẩm", "sources": ["hongocduc", "tudientv", "underthesea"], "senses": [{"pos": "A", "sub_pos": "Ap", "definition": "[ấm, chén] chuyên dùng cho một người uống", "example": "ấm độc ẩm"}]}
 {"word": "đội", "sources": ["hongocduc", "tudientv", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nu", "definition": "tổ chức chặt chẽ gồm một số người nhất định cùng làm một nhiệm vụ", "example": "đội du kích Bắc Sơn ~ đội kèn ~ đội tuyển quốc gia"}, {"pos": "N", "sub_pos": "Np", "definition": "[thường viết hoa] Đội thiếu niên tiền phong Hồ Chí Minh [nói tắt]", "example": "được kết nạp vào Đội ~ đi sinh hoạt Đội"}, {"pos": "V", "sub_pos": "Vt", "definition": "mang trên đầu", "example": "nó đội cái mũ đen ~ đội thúng gạo"}, {"pos": "V", "sub_pos": "Vt", "definition": "đỡ và nâng lên bằng đầu", "example": "đội nắp hầm chui lên"}]}
-{"word": "đội bóng", "sources": ["hongocduc", "underthesea-model"], "senses": [{"pos": "N", "sub_pos": "Nu", "definition": "tập thể cầu thủ được tổ chức để cùng luyện tập và thi đấu một môn bóng", "example": "đội bóng của trường ~ đội bóng vừa thay huấn luyện viên", "origin": "model"}]}
+{"word": "đội bóng", "sources": ["hongocduc", "underthesea"], "senses": [{"pos": "N", "sub_pos": "Nu", "definition": "tập thể cầu thủ được tổ chức để cùng luyện tập và thi đấu một môn bóng", "example": "đội bóng của trường ~ đội bóng vừa thay huấn luyện viên"}]}
 {"word": "đội bảng", "sources": ["hongocduc", "tudientv"], "senses": []}
 {"word": "đội cầu", "sources": ["hongocduc"], "senses": []}
 {"word": "đội cận vệ", "sources": ["hongocduc"], "senses": []}

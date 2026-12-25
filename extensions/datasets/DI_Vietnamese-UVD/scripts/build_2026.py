@@ -43,6 +43,11 @@ def main():
         for item in yaml.safe_load(f):
             add(item["word"], ["underthesea-model"], [{**sense, "origin": "model"} for sense in item["senses"]])
 
+    # Words that a reviewer rejected
+    with open(CORPUS / "removed_2026.yaml", encoding="utf-8") as f:
+        for item in yaml.safe_load(f):
+            del entries[normalize(item["word"])]
+
     with open(OUTPUT, "w", encoding="utf-8", newline="\n") as f:
         for word in sorted(entries):
             entry = {"word": word, "sources": sorted(entries[word]["sources"]), "senses": entries[word]["senses"]}
