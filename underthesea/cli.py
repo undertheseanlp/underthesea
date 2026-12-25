@@ -118,6 +118,43 @@ def info():
     print("           resources : OK")
 
 
+@main.command()
+@click.argument("word", nargs=-1)
+@click.option("--json", "as_json", is_flag=True, help="Print the entry as JSON.")
+@click.option("--version", "show_version", is_flag=True, help="Show the version of the dictionary.")
+def dictionary(word, as_json, show_version):
+    """Look up a Vietnamese WORD in the 2026 dictionary."""
+    import json
+
+    from underthesea.dictionary import Dictionary2026
+
+    uvd = Dictionary2026.Instance()
+    if show_version:
+        click.echo(f"Underthesea Vietnamese Dictionary {uvd.version} ({len(uvd.words)} words)")
+        return
+    text = " ".join(word).strip()
+    if not text:
+        raise click.UsageError("Missing argument 'WORD'.")
+    entry = uvd.lookup(text)
+    if entry is None:
+        click.echo(f"Không tìm thấy từ: {text}", err=True)
+        similar = uvd.search(text)
+        if similar:
+            click.echo("Các mục có chứa từ này: " + ", ".join(similar), err=True)
+        raise SystemExit(1)
+    if as_json:
+        click.echo(json.dumps(entry, ensure_ascii=False, indent=2))
+        return
+    click.echo(entry["word"])
+    if not entry["senses"]:
+        click.echo("  (chưa có định nghĩa)")
+    for i, sense in enumerate(entry["senses"], start=1):
+        click.echo(f"  {i}. [{sense['pos']}] {sense['definition']}")
+        if sense["example"]:
+            click.echo(f"     Ví dụ: {sense['example']}")
+    click.echo(f"Nguồn: {', '.join(entry['sources'])}")
+
+
 @main.command(name="agent")
 @click.option('--backend-port', default=8001, help='Backend API port')
 @click.option('--frontend-port', default=3000, help='Frontend port')

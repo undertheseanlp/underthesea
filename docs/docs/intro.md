@@ -373,6 +373,14 @@ Supports both OpenAI and Azure OpenAI:
 
 </details>
 
+## Vietnamese Dictionary
+
+Look up a word in the Underthesea Vietnamese Dictionary 2026, which is included in the package:
+
+```bash
+underthesea dictionary "sáng tạo"
+```
+
 ## Vietnamese NLP Resources
 
 List available resources:

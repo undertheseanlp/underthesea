@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `underthesea dictionary` — look up a word in the new Underthesea Vietnamese Dictionary 2026 (79,367 words, 31,331 with definitions), also available as `underthesea.dictionary.Dictionary2026`
+
+### Changed
+
+- `word_tokenize` uses a model retrained on `UTS_WTK`; "chàng trai" is now one word ([#397](https://github.com/undertheseanlp/underthesea/issues/397))
+
+### Fixed
+
+- `CRFTrainer` ignored the dictionary of the model when training
+
 ## [9.6.0] - 2026-12-24
 
 ### Added
