@@ -30,7 +30,7 @@ dictionary.search("chàm")
 
 ## Định dạng
 
-`data.jsonl` có một mục từ trên mỗi dòng, sắp xếp theo `word`:
+`data.jsonl` có một mục từ trên mỗi dòng, sắp xếp theo `word` (theo thứ tự code point, vì `lookup` tra nhị phân trên file này):
 
 ```json
 {"word": "cô gái", "sources": ["hongocduc", "underthesea", "wiktionary"], "senses": [{"pos": "N", "sub_pos": "Nt", "definition": "người con gái trẻ tuổi, đã trưởng thành", "example": "một cô gái trẻ"}]}
