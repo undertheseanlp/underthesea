@@ -19,7 +19,8 @@ print(category)
 def classify(
     X: str,
     domain: str = None,
-    model: str = None
+    model: str = None,
+    llm_model: str = None
 ) -> list[str] | str
 ```
 
@@ -30,6 +31,7 @@ def classify(
 | `X` | `str` | | The input text to classify |
 | `domain` | `str` | `None` | Domain for classification (`'bank'`) |
 | `model` | `str` | `None` | Model type (`'prompt'` for OpenAI) |
+| `llm_model` | `str` | `None` | OpenAI model name, only used with `model='prompt'` |
 
 ## Returns
 
@@ -115,6 +117,14 @@ result = classify(text, model='prompt')
 print(result)
 # 'Thể thao'
 ```
+
+To use a different OpenAI model, pass `llm_model`:
+
+```python
+classify(text, model='prompt', llm_model='gpt-5.6-sol')
+```
+
+or set the `UNDERTHESEA_OPENAI_MODEL` environment variable. `llm_model` takes precedence over the variable. If neither is set, `gpt-5.6-terra` is used.
 
 ### Processing Multiple Documents
 

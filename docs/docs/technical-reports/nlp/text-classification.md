@@ -96,6 +96,7 @@ classify.bank.labels   # Bank domain labels
 | `X` | str | required | Text to classify |
 | `domain` | str | None | Domain — `None` for general, `'bank'` for banking |
 | `model` | str | None | Model type — `None` for default, `'prompt'` for OpenAI |
+| `llm_model` | str | None | OpenAI model name, only used with `model='prompt'` |
 
 ---
 

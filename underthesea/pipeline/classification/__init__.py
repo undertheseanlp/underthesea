@@ -95,7 +95,7 @@ class _DomainNamespace:
         return self._labels
 
 
-def classify(X, domain=None, model=None):
+def classify(X, domain=None, model=None, llm_model=None):
     """
     Text classification
 
@@ -109,6 +109,9 @@ def classify(X, domain=None, model=None):
             Options include:
                 - None: default underthesea classifier
                 - 'prompt': OpenAI prompt model
+        llm_model (str, optional): The OpenAI model name, only used with
+            model='prompt'. Defaults to the UNDERTHESEA_OPENAI_MODEL
+            environment variable, then to the built-in default.
 
     Returns:
         str or list: Category label (str for general, list for bank domain)
@@ -127,8 +130,11 @@ def classify(X, domain=None, model=None):
 
     if model == 'prompt':
         from underthesea.pipeline.classification import classification_prompt
-        args = {"domain": domain}
+        args = {"domain": domain, "llm_model": llm_model}
         return classification_prompt.classify(X, **args)
+
+    if llm_model is not None:
+        raise ValueError("llm_model can only be used with model='prompt'")
 
     if domain == 'bank':
         clf = _load_classifier('bank')
