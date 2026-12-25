@@ -7,6 +7,7 @@ use std::collections::HashSet;
 
 pub mod classifier;
 pub mod crf;
+pub mod dictionary;
 pub mod fasttext;
 pub mod featurizers;
 pub mod lr;
@@ -854,6 +855,8 @@ fn underthesea_core(_py: Python, m: &Bound<PyModule>) -> PyResult<()> {
     m.add_class::<TextPreprocessor>()?;
     // FastText classes
     m.add_class::<PyFastText>()?;
+    // Dictionary classes
+    m.add_class::<PyDictionary>()?;
     Ok(())
 }
 
@@ -914,5 +917,56 @@ impl PyFastText {
     #[getter]
     pub fn nlabels(&self) -> i32 {
         self.model.nlabels()
+    }
+}
+
+// ============================================================================
+// Python bindings for Dictionary
+// ============================================================================
+
+/// Dictionary in a folder with the files `data.jsonl` and `VERSION`
+#[pyclass(name = "Dictionary")]
+pub struct PyDictionary {
+    path: std::path::PathBuf,
+    #[pyo3(get)]
+    version: String,
+}
+
+impl PyDictionary {
+    /// The file is mapped for each call, so that it is not kept open
+    fn read<T>(&self, function: impl FnOnce(dictionary::Dictionary) -> T) -> PyResult<T> {
+        let file = std::fs::File::open(&self.path)?;
+        // Safety: the file is installed with the package and is not modified while in use
+        let data = unsafe { memmap2::Mmap::map(&file)? };
+        // Safety: checked when the file is built. Checking it here would read the whole file
+        let data = unsafe { std::str::from_utf8_unchecked(&data) };
+        Ok(function(dictionary::Dictionary::new(data)))
+    }
+}
+
+#[pymethods]
+impl PyDictionary {
+    #[new]
+    pub fn new(folder: std::path::PathBuf) -> PyResult<Self> {
+        let version = std::fs::read_to_string(folder.join("VERSION"))?;
+        Ok(PyDictionary {
+            path: folder.join("data.jsonl"),
+            version: version.trim().to_string(),
+        })
+    }
+
+    pub fn __len__(&self) -> PyResult<usize> {
+        self.read(|dictionary| dictionary.count())
+    }
+
+    /// The entry of a word as JSON, or None. Falls back to the lowercase word
+    pub fn lookup(&self, text: &str) -> PyResult<Option<String>> {
+        self.read(|dictionary| dictionary.lookup(text).map(str::to_string))
+    }
+
+    /// Words which contain all of `text` as whole syllables, shortest first
+    #[pyo3(signature = (text, limit=10))]
+    pub fn search(&self, text: &str, limit: usize) -> PyResult<Vec<String>> {
+        self.read(|dictionary| dictionary.search(text, limit))
     }
 }

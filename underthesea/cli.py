@@ -136,7 +136,7 @@ def dictionary(word, as_json, show_version):
 
     uvd = Dictionary2026.Instance()
     if show_version:
-        click.echo(f"Underthesea Vietnamese Dictionary {uvd.version} ({len(uvd.words)} words)")
+        click.echo(f"Underthesea Vietnamese Dictionary {uvd.version} ({len(uvd)} words)")
         return
     text = " ".join(word).strip()
     if not text:

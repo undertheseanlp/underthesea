@@ -14,7 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - `word_tokenize` uses a model retrained on `UTS_WTK`; "chàng trai" is now one word ([#397](https://github.com/undertheseanlp/underthesea/issues/397))
-- `import underthesea` and the `underthesea` command start faster: functions are imported when they are first used, and `underthesea dictionary` searches its data file instead of loading it
+- `import underthesea` and the `underthesea` command start faster: functions are imported when they are first used, and `Dictionary2026` uses a Rust dictionary in `underthesea_core`, which searches the data file instead of loading it
 
 ### Fixed
 
