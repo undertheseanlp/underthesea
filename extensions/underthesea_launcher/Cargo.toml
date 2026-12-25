@@ -1,0 +1,21 @@
+[package]
+name = "underthesea_launcher"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Prototype: native `underthesea` command, which answers `underthesea dictionary` without Python"
+
+[[bin]]
+name = "underthesea"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+unicode-normalization = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
