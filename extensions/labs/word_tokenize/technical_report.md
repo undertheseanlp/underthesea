@@ -54,6 +54,17 @@ Our experiments using Conditional Random Fields for Vietnamese Word Segmentation
 
 Following the comprehensive training on the `VSLP2013_WTK` dataset, we secured a model checkpoint dated `20230727`. This refined model was subsequently integrated into the `underthesea` toolkit, specifically its version `6.6.0`.
 
+### Checkpoint 20261225
+
+The checkpoint `20261225` replaces `20230727`. It is trained with `train_uts_wtk.py` on the `large` train split of `UTS_WTK` (95,000 sentences), after correcting its labels: punctuation is never joined to a word, and "chàng trai" is one word ([#397](https://github.com/undertheseanlp/underthesea/issues/397)). It is also the first checkpoint to use the dictionary features: `CRFTrainer` used to extract features with an empty dictionary.
+
+Word F1 on [UD Vietnamese-VTB](https://github.com/UniversalDependencies/UD_Vietnamese-VTB), which is not used for training:
+
+| Checkpoint | dev    | test   |
+|:-----------|-------:|-------:|
+| 20230727   | 0.9554 | 0.9571 |
+| 20261225   | 0.9645 | 0.9750 |
+
 ## References
 
 ```

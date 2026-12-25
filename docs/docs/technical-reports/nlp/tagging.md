@@ -19,7 +19,7 @@ Vietnamese Text
 The word tokenization module performs Vietnamese word segmentation using a Conditional Random Field (CRF) model. Vietnamese word segmentation is challenging because spaces don't always indicate word boundaries — multi-syllable words like "Việt Nam" or "khởi nghiệp" are written with spaces between syllables.
 
 **Author:** Vu Anh
-**Model:** CRF trained on VLSP2013 dataset (checkpoint: `20230727`)
+**Model:** CRF trained on UTS_WTK dataset (checkpoint: `20261225`)
 **Integrated since:** underthesea v6.6.0
 
 ### Architecture

@@ -14,7 +14,7 @@ def _load_model():
             # Lazy import to avoid loading underthesea_core at module load time
             from underthesea.models.fast_crf_sequence_tagger import FastCRFSequenceTagger
             model = FastCRFSequenceTagger()
-            model.load(join(dirname(__file__), "models", "ws_crf_vlsp2013_20230727"))
+            model.load(join(dirname(__file__), "models", "ws_crf_uts_wtk_20261225"))
             # Publish the model only once loaded: other threads read it without the lock
             word_tokenize_model = model
     return word_tokenize_model
