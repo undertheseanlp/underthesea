@@ -1,7 +1,7 @@
 """Parse Vietnamese address strings into components."""
 
 from .models import AdminUnit
-from .normalizer import expand_abbreviations
+from .normalizer import expand_abbreviations, normalize_key
 
 # Ward-level prefixes
 WARD_PREFIXES = ("phường", "xã", "thị trấn")
@@ -19,6 +19,10 @@ def parse_address(address: str) -> AdminUnit:
 
     # Split by comma
     parts = [p.strip() for p in expanded.split(",") if p.strip()]
+
+    # A trailing country name is not an administrative unit of the address
+    if len(parts) > 1 and normalize_key(parts[-1]) == "vietnam":
+        parts.pop()
 
     if not parts:
         return AdminUnit()

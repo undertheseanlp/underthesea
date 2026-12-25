@@ -52,11 +52,15 @@ def normalize_key(text: str) -> str:
 
 
 def expand_abbreviations(text: str) -> str:
-    """Expand common Vietnamese address abbreviations."""
-    result = text.lower().strip()
+    """Expand common Vietnamese address abbreviations.
+
+    The rest of the text keeps its casing, e.g. the street of an address.
+    """
+    result = unicodedata.normalize("NFC", text).strip()
     # Sort by length descending to match longer abbreviations first
     for abbr, full in sorted(ABBREVIATIONS.items(), key=lambda x: -len(x[0])):
-        result = result.replace(abbr, full)
+        # Only at the start of a word: the "p." of "Ấp." is not "phường"
+        result = re.sub(r"(?<!\w)" + re.escape(abbr), full, result, flags=re.IGNORECASE)
     return result.strip()
 
 
