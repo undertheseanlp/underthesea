@@ -1,5 +1,12 @@
 # Changelog
 
+## [2026.2.0] - 2026-12-25
+
+### Added
+
+- Thêm 242 định nghĩa cho 216 mục từ thông dụng còn thiếu. Các định nghĩa này do mô hình ngôn ngữ viết, chưa được người biên soạn duyệt, và được đánh dấu bằng `origin: model` cùng nguồn `underthesea-model`.
+- Thêm hai trường tùy chọn `synonyms` (đồng nghĩa) và `antonyms` (trái nghĩa) cho từng định nghĩa.
+
 ## [2026.1.0] - 2026-12-25
 
 ### Added

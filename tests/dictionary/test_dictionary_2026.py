@@ -36,3 +36,21 @@ class TestDictionary2026(TestCase):
         self.assertRegex(self.dictionary.version, re.compile(r"^2026\.\d+\.\d+$"))
         changelog = (FOLDER / "CHANGELOG.md").read_text(encoding="utf-8")
         self.assertEqual(self.dictionary.version, re.search(r"## \[(.+?)\]", changelog).group(1))
+
+    def test_entries(self):
+        words = list(self.dictionary.words)
+        self.assertEqual(sorted(words), words)
+        for word, entry in self.dictionary.words.items():
+            self.assertLessEqual({"word", "sources", "senses"}, set(entry))
+            for sense in entry["senses"]:
+                self.assertLessEqual({"pos", "sub_pos", "definition", "example"}, set(sense), word)
+                for related in sense.get("synonyms", []) + sense.get("antonyms", []):
+                    self.assertIn(related, self.dictionary.words, word)
+                    self.assertNotEqual(word, related)
+
+    def test_model_definitions_are_marked(self):
+        entry = self.dictionary.lookup("xảy ra")
+        self.assertIn("underthesea-model", entry["sources"])
+        for word, entry in self.dictionary.words.items():
+            marked = any(sense.get("origin") == "model" for sense in entry["senses"])
+            self.assertEqual(marked, "underthesea-model" in entry["sources"], word)

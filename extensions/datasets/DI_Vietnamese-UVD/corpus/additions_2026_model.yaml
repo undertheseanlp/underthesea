@@ -1,0 +1,1531 @@
+# Definitions written by a language model for the 2026 dictionary, most frequent words first.
+# They are not copied from another dictionary. The build marks each of them with `origin: model`
+# and adds the source `underthesea-model`, so that they can be told apart from definitions written by people.
+# After a person has reviewed a word, move it to additions_2026.yaml.
+# `synonyms` and `antonyms` are optional and only contain words of the dictionary.
+- word: cho biết
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: nói ra hoặc đưa ra thông tin để người khác biết
+    example: công an cho biết đã bắt được thủ phạm ~ xin cho biết ý kiến
+- word: trong khi
+  senses:
+  - pos: C
+    sub_pos: C
+    definition: từ biểu thị thời gian một việc đang diễn ra, làm nền cho một việc khác xảy ra cùng lúc
+    example: đừng nói chuyện trong khi ăn
+    synonyms:
+    - trong lúc
+  - pos: C
+    sub_pos: C
+    definition: từ biểu thị ý đối chiếu giữa hai việc, hai tình trạng trái ngược nhau
+    example: nhà này thừa ăn, trong khi nhà bên phải chạy gạo từng bữa
+- word: sau đó
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp biểu thị điều sắp nêu ra diễn ra tiếp theo điều vừa nói đến
+    example: học xong phổ thông, sau đó đi làm
+- word: xảy ra
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: '[sự việc, thường là không hay] phát sinh và diễn ra trong thực tế'
+    example: tai nạn xảy ra lúc nửa đêm ~ đề phòng mọi việc có thể xảy ra
+- word: cho rằng
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: có ý kiến, nhận định như thế nào đó về một điều
+    example: nhiều người cho rằng anh ấy vô tội
+- word: như vậy
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng để chỉ tính chất, mức độ hoặc cách thức đúng như điều vừa nói đến hoặc đang thấy
+    example: làm như vậy là đúng ~ ai lại nói như vậy
+    synonyms:
+    - như thế
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng ở đầu câu để nêu kết luận rút ra từ điều đã nói
+    example: như vậy, đội khách đã thắng chung cuộc
+- word: năm nay
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: năm hiện tại, năm đang nói
+    example: năm nay được mùa ~ mùa đông năm nay rét hơn mọi năm
+- word: diễn ra
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: '[sự việc, hoạt động] được tiến hành hoặc xảy ra trong một khoảng thời gian, ở một nơi nào đó'
+    example: buổi lễ diễn ra trong không khí trang nghiêm
+- word: so với
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng để nêu đối tượng được lấy làm chuẩn khi so sánh
+    example: giá tăng gấp đôi so với năm ngoái
+- word: như thế
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng để chỉ tính chất, mức độ hoặc cách thức đúng như điều vừa nói đến hoặc đang thấy
+    example: đừng nói như thế ~ một người tốt như thế thật hiếm
+    synonyms:
+    - như vậy
+- word: đưa ra
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: nêu lên hoặc trình ra để mọi người biết, xem xét
+    example: đưa ra nhiều dẫn chứng ~ đưa ra quyết định cuối cùng
+- word: trước khi
+  senses:
+  - pos: C
+    sub_pos: C
+    definition: từ biểu thị một việc diễn ra sớm hơn việc sắp nêu
+    example: rửa tay trước khi ăn
+- word: trận đấu
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: cuộc thi đấu thể thao giữa hai bên để phân định thắng thua
+    example: trận đấu kết thúc với tỉ số hoà ~ trọng tài cho dừng trận đấu
+- word: số tiền
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: lượng tiền cụ thể được nói đến
+    example: số tiền quyên góp được khá lớn
+- word: bên cạnh
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: vị trí ở sát ngay cạnh, rất gần
+    example: ngồi bên cạnh mẹ ~ ngôi nhà bên cạnh
+  - pos: C
+    sub_pos: C
+    definition: từ biểu thị điều sắp nêu ra cùng tồn tại với một điều khác được nói đến trong câu
+    example: bên cạnh thành tích, vẫn còn nhiều thiếu sót
+- word: đội bóng
+  senses:
+  - pos: N
+    sub_pos: Nu
+    definition: tập thể cầu thủ được tổ chức để cùng luyện tập và thi đấu một môn bóng
+    example: đội bóng của trường ~ đội bóng vừa thay huấn luyện viên
+- word: gần đây
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: khoảng thời gian không lâu trước lúc đang nói
+    example: gần đây trời hay mưa ~ mấy năm gần đây
+    synonyms:
+    - mới đây
+  - pos: N
+    sub_pos: Na
+    definition: khu vực ở không xa chỗ đang nói
+    example: nhà tôi ở gần đây
+- word: trường đại học
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: cơ sở đào tạo ở bậc sau trung học, cấp bằng cử nhân, kĩ sư hoặc tương đương
+    example: thi đỗ vào trường đại học ~ giảng viên trường đại học
+- word: cảm thấy
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: nhận biết được một trạng thái, một tình cảm nào đó trong mình bằng cảm giác hoặc cảm tính
+    example: cảm thấy mệt ~ cảm thấy vui khi được giúp người khác
+- word: cuộc thi
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: hoạt động có tổ chức để những người tham gia tranh tài theo thể lệ chung
+    example: cuộc thi hát dân ca ~ thể lệ cuộc thi
+- word: đứa con
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người con, trong quan hệ với cha mẹ
+    example: nuôi ba đứa con ăn học
+- word: đi học
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đến trường, đến lớp để học
+    example: em bé chưa đến tuổi đi học ~ đi học đúng giờ
+- word: kéo dài
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: tiếp diễn lâu hơn bình thường hoặc lâu hơn dự định
+    example: cuộc họp kéo dài đến tận khuya
+  - pos: V
+    sub_pos: Vt
+    definition: làm cho dài thêm về thời gian hoặc về khoảng cách
+    example: kéo dài thời hạn hợp đồng ~ kéo dài đường ống
+    antonyms:
+    - rút ngắn
+- word: vượt qua
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đi qua được một nơi có trở ngại
+    example: vượt qua đèo
+  - pos: V
+    sub_pos: Vt
+    definition: khắc phục được khó khăn, thử thách
+    example: vượt qua nỗi đau mất con ~ vượt qua vòng loại
+- word: cùng với
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp biểu thị quan hệ liên hợp giữa người, vật hoặc việc sắp nêu với điều đang nói đến
+    example: cô ấy sống cùng với bố mẹ
+- word: kể từ
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng để nêu mốc bắt đầu của một khoảng thời gian
+    example: quy định có hiệu lực kể từ ngày kí
+- word: làm rõ
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: xem xét, giải thích cho được rõ ràng, không còn điều nghi vấn
+    example: làm rõ nguyên nhân vụ cháy
+    synonyms:
+    - làm sáng tỏ
+- word: con đường
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: lối đi nối liền các nơi, thường được làm rộng để người và xe đi lại
+    example: con đường làng rợp bóng tre
+  - pos: N
+    sub_pos: Na
+    definition: cách thức hoạt động, hướng đi để đạt tới mục đích
+    example: con đường học vấn ~ con đường dẫn đến thành công
+- word: câu hỏi
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: câu hoặc vấn đề đưa ra để người khác trả lời
+    example: đặt câu hỏi ~ câu hỏi trắc nghiệm
+- word: khác nhau
+  senses:
+  - pos: A
+    sub_pos: Ar
+    definition: không giống nhau
+    example: hai chị em tính nết khác nhau ~ nhiều ý kiến khác nhau
+    antonyms:
+    - giống nhau
+- word: ngôi nhà
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: công trình xây dựng có mái, có tường vách để ở, xét về mặt là từng cái riêng lẻ
+    example: ngôi nhà ba tầng ~ xây lại ngôi nhà cũ
+- word: chủ nhà
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người sở hữu hoặc đứng đầu một nhà, trong quan hệ với khách hoặc người ở thuê
+    example: chủ nhà ra tận cổng đón khách ~ trả tiền thuê cho chủ nhà
+  - pos: N
+    sub_pos: Nu
+    definition: bên đứng ra tổ chức cuộc thi đấu, hội nghị tại nơi của mình
+    example: đội chủ nhà thắng đậm ~ nước chủ nhà
+- word: người dùng
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người sử dụng một sản phẩm, một dịch vụ, thường là thiết bị hoặc phần mềm
+    example: điện thoại được nhiều người dùng ưa chuộng ~ mật khẩu của người dùng
+- word: trở về
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: quay lại nơi mình đã rời đi
+    example: trở về quê hương ~ bộ đội trở về sau chiến tranh
+- word: trước đây
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: khoảng thời gian đã qua, tính đến lúc đang nói
+    example: trước đây ông làm thợ mộc ~ khác hẳn trước đây
+    synonyms:
+    - trước kia
+    antonyms:
+    - sau này
+- word: vụ án
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: sự việc có dấu hiệu phạm pháp hoặc có tranh chấp được đưa ra cơ quan pháp luật giải quyết
+    example: vụ án giết người ~ khởi tố vụ án
+- word: nhà khoa học
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người chuyên nghiên cứu khoa học, có trình độ chuyên môn cao
+    example: nhà khoa học đầu ngành về vật lí
+- word: cho phép
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đồng ý để cho được làm việc gì đó
+    example: bác sĩ cho phép bệnh nhân ra viện ~ hút thuốc ở nơi không được cho phép
+    antonyms:
+    - cấm
+  - pos: V
+    sub_pos: Vt
+    definition: '[điều kiện, hoàn cảnh] đủ thuận lợi, không gây cản trở cho việc định làm'
+    example: nếu thời tiết cho phép, mai sẽ khởi hành ~ sức khoẻ không cho phép
+- word: đi làm
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đến nơi làm việc để làm công việc thường ngày
+    example: sáng nào chị cũng đi làm bằng xe buýt
+  - pos: V
+    sub_pos: Vt
+    definition: bắt đầu có việc làm, có nghề nghiệp để kiếm sống
+    example: tốt nghiệp xong là đi làm ngay
+- word: cặp đôi
+  senses:
+  - pos: N
+    sub_pos: Ng
+    definition: hai người hoặc hai cá thể gắn với nhau thành một đôi, thường nói về đôi nam nữ yêu nhau
+    example: cặp đôi vừa tổ chức lễ cưới
+- word: mà còn
+  senses:
+  - pos: C
+    sub_pos: C
+    definition: từ thường dùng phối hợp với “không những”, “không chỉ” ở trước để bổ sung một điều ở mức cao hơn
+    example: không những học giỏi mà còn hát hay
+- word: mẹ con
+  senses:
+  - pos: N
+    sub_pos: Ng
+    definition: mẹ và con, về mặt có quan hệ gắn bó với nhau [nói khái quát]
+    example: hai mẹ con dắt nhau đi chợ ~ tình mẹ con
+- word: hàng ngày
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: như hằng ngày
+    example: công việc hàng ngày
+    synonyms:
+    - hằng ngày
+- word: bạn gái
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: bạn là nữ
+    example: mấy bạn gái cùng lớp
+  - pos: N
+    sub_pos: Nt
+    definition: người con gái có quan hệ yêu đương với một người, thường là với một người con trai
+    example: đưa bạn gái về ra mắt bố mẹ
+    synonyms:
+    - người yêu
+- word: một thời
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: khoảng thời gian đã qua, thường để lại dấu ấn đáng nhớ
+    example: ca sĩ nổi tiếng một thời ~ nhớ lại một thời gian khổ
+- word: năm mới
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: năm vừa bắt đầu hoặc sắp bắt đầu, thay cho năm cũ
+    example: chúc mừng năm mới
+- word: tỏ ra
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: biểu hiện ra bên ngoài cho người khác thấy một tình cảm, tính chất, năng lực nào đó
+    example: tỏ ra bình tĩnh ~ càng đánh càng tỏ ra lúng túng
+- word: bên ngoài
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: phía ở ngoài phạm vi hoặc mặt ngoài của một vật
+    example: chờ ở bên ngoài phòng họp ~ đừng chỉ nhìn vẻ bên ngoài
+    antonyms:
+    - bên trong
+- word: nhìn thấy
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: nhận biết được bằng mắt
+    example: nhìn thấy tận mắt ~ sương mù dày, không nhìn thấy đường
+    synonyms:
+    - trông thấy
+- word: căn nhà
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: nhà ở, thường là không lớn, xét về mặt là từng cái riêng lẻ
+    example: căn nhà cấp bốn ~ thuê một căn nhà nhỏ
+- word: thế nhưng
+  senses:
+  - pos: C
+    sub_pos: C
+    definition: từ biểu thị điều sắp nêu ra trái với điều người ta có thể nghĩ đến từ điều vừa nói
+    example: đã hứa rồi, thế nhưng lại quên
+    synonyms:
+    - nhưng mà
+- word: người đẹp
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người phụ nữ có nhan sắc
+    example: người đẹp nổi tiếng trong vùng ~ cuộc thi người đẹp
+    synonyms:
+    - mĩ nhân
+- word: niềm vui
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: trạng thái tình cảm vui sướng, thoả mãn
+    example: niềm vui chiến thắng ~ chia sẻ niềm vui
+- word: tòa nhà
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: ngôi nhà to, thường có nhiều tầng
+    example: tòa nhà hai mươi tầng
+- word: có vẻ
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp biểu thị sự nhận xét dè dặt, dựa vào những gì thấy ở bên ngoài
+    example: trời có vẻ sắp mưa ~ trông anh có vẻ mệt
+- word: ngay cả
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng để nhấn mạnh phạm vi được nói đến bao gồm cả trường hợp đáng lẽ không có
+    example: ngay cả ngày nghỉ cũng làm việc
+- word: sinh ra
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đẻ ra, làm cho ra đời
+    example: chị sinh ra được hai cô con gái
+  - pos: V
+    sub_pos: Vs
+    definition: được đẻ ra, ra đời
+    example: ông sinh ra ở miền Trung
+    synonyms:
+    - chào đời
+  - pos: V
+    sub_pos: Vs
+    definition: trở nên như thế nào đó, thường là không tốt, do một nguyên nhân nhất định
+    example: được nuông chiều quá sinh ra hư
+- word: cô bé
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: từ dùng để gọi hoặc chỉ người con gái còn nhỏ tuổi, có ý thân mật
+    example: cô bé tám tuổi hát rất hay
+    antonyms:
+    - cậu bé
+- word: để lại
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: giữ hoặc bỏ lại ở nơi mình đã rời đi
+    example: để lại chìa khoá cho hàng xóm ~ kẻ gian để lại dấu vân tay
+  - pos: V
+    sub_pos: Vt
+    definition: làm cho còn lại, lưu lại về sau
+    example: để lại nhiều ấn tượng đẹp ~ cha mẹ để lại cho con mảnh vườn
+- word: bên trong
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: phía ở trong phạm vi hoặc trong lòng của một vật
+    example: bên trong ngôi nhà ~ tiếng động từ bên trong vọng ra
+    antonyms:
+    - bên ngoài
+- word: tìm thấy
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: thấy được, có được cái đang tìm
+    example: đã tìm thấy chiếc ví bị mất
+- word: mang lại
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: tạo ra và đưa đến một kết quả, một tác động nào đó
+    example: cách làm mới mang lại hiệu quả cao
+- word: nâng cao
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: làm cho cao hơn, tốt hơn trước
+    example: nâng cao trình độ ~ nâng cao chất lượng sản phẩm
+    antonyms:
+    - hạ thấp
+- word: phó chủ tịch
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người giữ chức vụ dưới chủ tịch, giúp việc và có thể thay mặt chủ tịch khi được uỷ quyền
+    example: phó chủ tịch uỷ ban nhân dân tỉnh
+- word: thầy cô
+  senses:
+  - pos: N
+    sub_pos: Ng
+    definition: thầy giáo và cô giáo [nói khái quát]
+    example: kính trọng thầy cô ~ về trường thăm thầy cô
+- word: ra đi
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: rời khỏi nơi đang ở để đi đến nơi khác, thường là đi xa hoặc đi lâu
+    example: ra đi từ lúc trời còn tối ~ ngày ra đi hẹn sẽ trở về
+    antonyms:
+    - trở về
+  - pos: V
+    sub_pos: Vi
+    definition: chết [lối nói giảm nhẹ]
+    example: cụ ra đi thanh thản
+    synonyms:
+    - qua đời
+- word: giá bán
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: số tiền mà người bán định ra hoặc thu về cho một đơn vị hàng hoá
+    example: niêm yết giá bán ~ hạ giá bán
+    antonyms:
+    - giá mua
+- word: chụp ảnh
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: ghi lại hình ảnh bằng máy ảnh hoặc thiết bị có chức năng tương tự
+    example: chụp ảnh kỉ niệm ~ cấm chụp ảnh
+    synonyms:
+    - chụp hình
+- word: do đó
+  senses:
+  - pos: C
+    sub_pos: C
+    definition: từ biểu thị điều sắp nêu ra là kết quả của điều vừa nói đến
+    example: trời mưa to, do đó trận đấu phải hoãn
+    synonyms:
+    - vì thế
+    - vì vậy
+- word: niềm tin
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: sự tin tưởng vững chắc vào ai hoặc điều gì
+    example: giữ vững niềm tin ~ đánh mất niềm tin của khách hàng
+    synonyms:
+    - lòng tin
+- word: bài viết
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: tác phẩm, thường là ngắn, được viết để đăng báo, đăng mạng hoặc để trình bày một vấn đề
+    example: bài viết về bảo vệ rừng
+- word: chữa bệnh
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: dùng thuốc hoặc các phương pháp khác làm cho khỏi bệnh
+    example: chữa bệnh bằng thuốc nam
+    synonyms:
+    - trị bệnh
+- word: cậu bé
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: từ dùng để gọi hoặc chỉ người con trai còn nhỏ tuổi, có ý thân mật
+    example: cậu bé chăn trâu
+    antonyms:
+    - cô bé
+- word: dự thi
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: có mặt với tư cách thí sinh trong một kì thi, hoặc gửi tác phẩm tranh giải ở một cuộc thi
+    example: nộp hồ sơ dự thi ~ tác phẩm dự thi
+- word: trải qua
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đã sống, đã chịu đựng hoặc đi qua hết một khoảng thời gian, một hoàn cảnh nào đó
+    example: trải qua nhiều gian khổ ~ trải qua ba cuộc phẫu thuật
+- word: xăng dầu
+  senses:
+  - pos: N
+    sub_pos: Ng
+    definition: xăng và dầu dùng làm nhiên liệu [nói khái quát]
+    example: cửa hàng xăng dầu ~ giá xăng dầu tăng
+- word: cuộc họp
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: sự gặp mặt có tổ chức của nhiều người để bàn bạc công việc
+    example: cuộc họp giao ban ~ triệu tập cuộc họp
+- word: nụ cười
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: sự biểu lộ vui vẻ, thân thiện hoặc một tình cảm nào đó bằng cách cử động miệng, môi khi cười
+    example: nụ cười tươi như hoa ~ nở nụ cười
+- word: cùng nhau
+  senses:
+  - pos: R
+    sub_pos: R
+    definition: '[hai hay nhiều người] cùng làm một việc hoặc cùng ở trong một hoàn cảnh'
+    example: cùng nhau ôn bài ~ cùng nhau vượt qua khó khăn
+- word: về quê
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: trở về nơi quê hương của mình
+    example: về quê ăn tết
+- word: dừng lại
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: thôi không di chuyển hoặc không tiếp diễn nữa
+    example: xe dừng lại trước cổng ~ không chỉ dừng lại ở lời nói
+- word: kỳ thi
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: đợt tổ chức thi theo quy định để kiểm tra kiến thức, trình độ hoặc để tuyển chọn
+    example: kỳ thi tốt nghiệp ~ chuẩn bị cho kỳ thi sắp tới
+- word: trong lúc
+  senses:
+  - pos: C
+    sub_pos: C
+    definition: từ biểu thị thời gian một việc đang diễn ra khi có việc khác xảy ra
+    example: nhà bị trộm trong lúc cả nhà đi vắng
+    synonyms:
+    - trong khi
+- word: nhận ra
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: phân biệt được, biết rõ đối tượng nhờ những dấu hiệu nào đó
+    example: nhận ra người quen trong đám đông
+  - pos: V
+    sub_pos: Vt
+    definition: hiểu ra, ý thức được điều mà trước đó chưa biết
+    example: nhận ra sai lầm của mình
+- word: yêu thích
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: có tình cảm ưa chuộng, thích thú đối với người, vật hoặc việc nào đó
+    example: môn thể thao được nhiều người yêu thích
+    synonyms:
+    - ưa thích
+- word: tấm lòng
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: tình cảm tốt đẹp, chân thành đối với người khác
+    example: tấm lòng nhân hậu ~ cảm động trước tấm lòng của bà con
+- word: bán hàng
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đem hàng hoá ra bán cho người mua
+    example: bán hàng ở chợ ~ nhân viên bán hàng
+    antonyms:
+    - mua hàng
+- word: nguồn tin
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: nơi hoặc người cung cấp tin tức; tin tức xét về nơi phát ra
+    example: theo một nguồn tin đáng tin cậy
+- word: nhà ở
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: nhà dùng để ở, phân biệt với nhà dùng vào việc khác
+    example: xây nhà ở cho công nhân
+- word: mùa đông
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: mùa lạnh nhất trong năm, sau mùa thu và trước mùa xuân
+    example: mùa đông giá rét ~ áo ấm mùa đông
+- word: sắp tới
+  senses:
+  - pos: A
+    sub_pos: Ap
+    definition: ở vào khoảng thời gian gần nhất chưa đến, tính từ lúc đang nói
+    example: kế hoạch sắp tới ~ kì nghỉ hè sắp tới
+- word: thuộc về
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: là của, nằm trong phạm vi sở hữu hoặc phạm vi của ai, cái gì
+    example: chiến thắng thuộc về đội chủ nhà ~ lỗi thuộc về người lái xe
+- word: tìm ra
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: phát hiện được, có được kết quả sau quá trình tìm kiếm, suy nghĩ
+    example: tìm ra lời giải ~ tìm ra thủ phạm
+- word: tạo nên
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: làm cho có được, hình thành được
+    example: phù sa tạo nên những cánh đồng màu mỡ
+- word: mang tên
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: có tên là, được đặt tên là
+    example: con phố mang tên một nhà thơ
+- word: cuối tuần
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: quãng thời gian khép lại một tuần làm việc, học tập, thường tính từ chiều thứ sáu hoặc thứ bảy đến hết chủ nhật
+    example: cuối tuần về thăm nhà ~ nghỉ cuối tuần
+- word: đứng đầu
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: ở vị trí cao nhất hoặc giữ vai trò lãnh đạo cao nhất trong một tổ chức, một thứ bậc
+    example: đứng đầu bảng xếp hạng ~ người đứng đầu cơ quan
+- word: cuộc bầu cử
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: hoạt động có tổ chức để cử tri bỏ phiếu chọn người đại diện hoặc người giữ chức vụ
+    example: cuộc bầu cử tổng thống ~ thắng lợi trong cuộc bầu cử
+- word: món ăn
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: thứ để ăn đã nấu nướng, pha trộn xong, có tên gọi và cách làm riêng
+    example: món ăn dân dã ~ các món ăn ngày tết
+- word: phía sau
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: phía ở đằng sau lưng hoặc ở mặt sau của một vật
+    example: ngồi ở phía sau ~ vườn ở phía sau nhà
+    synonyms:
+    - đằng sau
+    antonyms:
+    - phía trước
+- word: ông chủ
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người đàn ông làm chủ một cơ sở kinh doanh, một tài sản hoặc thuê người khác làm việc cho mình
+    example: ông chủ hiệu ăn
+    antonyms:
+    - bà chủ
+- word: ngày tết
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: những ngày lễ tết, thường chỉ tết Nguyên đán
+    example: bánh chưng ngày tết ~ ngày tết đi chúc họ hàng
+- word: khi nào
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng để hỏi về thời gian, thời điểm
+    example: khi nào anh về?
+    synonyms:
+    - bao giờ
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng để chỉ một thời điểm chưa xác định, lúc mà điều nói đến xảy ra
+    example: khi nào xong thì báo cho tôi
+- word: ở lại
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: tiếp tục ở nơi nào đó, không rời đi
+    example: ở lại ăn cơm ~ ở lại trường sau giờ học
+- word: mùa hè
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: mùa nóng nhất trong năm, sau mùa xuân và trước mùa thu
+    example: mùa hè nóng nực ~ mùa hè đi tắm biển
+    synonyms:
+    - mùa hạ
+- word: mùa xuân
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: mùa đầu tiên của năm, giữa mùa đông và mùa hè, thời tiết ấm dần lên
+    example: mùa xuân cây cối đâm chồi nảy lộc
+- word: kể lại
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: nói cho người khác biết về việc đã xảy ra hoặc đã nghe, đã thấy
+    example: kể lại câu chuyện ~ nhân chứng kể lại sự việc
+- word: có lợi
+  senses:
+  - pos: A
+    sub_pos: Ap
+    definition: đem lại điều tốt, điều lợi
+    example: ăn nhiều rau có lợi cho sức khoẻ ~ thế trận có lợi
+- word: ôtô
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: phương tiện giao thông chạy bằng động cơ, thường có bốn bánh, dùng để chở người hoặc chở hàng
+    example: lái ôtô ~ bãi đỗ ôtô
+    synonyms:
+    - xe hơi
+- word: đi chơi
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đi đến nơi nào đó để giải trí, vui chơi
+    example: cuối tuần cả nhà đi chơi công viên
+- word: em bé
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: đứa trẻ còn rất nhỏ tuổi
+    example: em bé mới sinh ~ dỗ em bé ngủ
+- word: tuyến đường
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: đường giao thông nối liền các điểm nhất định
+    example: tuyến đường sắt Bắc Nam ~ mở thêm tuyến đường mới
+- word: tên gọi
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: tên dùng để gọi người, sự vật
+    example: tên gọi khác của loài cây này
+- word: cuộc đua
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: sự tranh tài về tốc độ hoặc tranh giành vị trí hơn kém giữa nhiều người, nhiều bên
+    example: cuộc đua xe đạp ~ cuộc đua giành chức vô địch
+- word: cú sút
+  senses:
+  - pos: N
+    sub_pos: Nu
+    definition: lần dùng chân đá mạnh vào bóng, thường là về phía khung thành
+    example: cú sút trúng xà ngang
+- word: con tàu
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: tàu, xét về mặt là từng chiếc riêng lẻ
+    example: con tàu cập bến ~ con tàu vũ trụ
+- word: hàng năm
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: năm nào cũng vậy, lặp lại đều đặn mỗi năm
+    example: lễ hội tổ chức hàng năm
+- word: giấc mơ
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: hình ảnh, sự việc hiện ra trong khi ngủ
+    example: tỉnh dậy sau giấc mơ
+  - pos: N
+    sub_pos: Na
+    definition: điều mong ước tốt đẹp, khó thực hiện
+    example: giấc mơ trở thành phi công
+    synonyms:
+    - ước mơ
+- word: đáng yêu
+  senses:
+  - pos: A
+    sub_pos: Ap
+    definition: có những nét dễ thương, làm cho người khác yêu mến
+    example: em bé có khuôn mặt đáng yêu
+    synonyms:
+    - dễ thương
+    antonyms:
+    - đáng ghét
+- word: khắp nơi
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: tất cả mọi nơi, mọi chỗ
+    example: tin lan đi khắp nơi ~ khắp nơi tưng bừng mở hội
+    synonyms:
+    - mọi nơi
+- word: buổi sáng
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: khoảng thời gian từ khi trời sáng đến gần trưa
+    example: tập thể dục vào buổi sáng
+- word: phòng học
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: phòng dùng làm nơi dạy và học
+    example: phòng học ngoại ngữ ~ trường có hai mươi phòng học
+- word: nữ diễn viên
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người phụ nữ làm nghề biểu diễn trên sân khấu hoặc đóng phim
+    example: nữ diễn viên điện ảnh
+- word: bài hát
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: tác phẩm âm nhạc có lời để hát
+    example: bài hát ru ~ sáng tác bài hát cho thiếu nhi
+    synonyms:
+    - ca khúc
+- word: trải nghiệm
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: tự mình trải qua, tiếp xúc để có được hiểu biết, kinh nghiệm
+    example: trải nghiệm cuộc sống ở nông thôn
+  - pos: N
+    sub_pos: Na
+    definition: điều đã trải qua và cảm nhận được
+    example: một trải nghiệm khó quên
+- word: đi bộ
+  senses:
+  - pos: V
+    sub_pos: Vi
+    definition: tự bước đi trên mặt đất, phân biệt với đi xe, đi tàu
+    example: đi bộ đến trường ~ đường dành cho người đi bộ
+- word: nhận thấy
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: nhận ra được, thấy được bằng quan sát, suy nghĩ
+    example: nhận thấy có điều bất thường
+- word: phương tây
+  senses:
+  - pos: N
+    sub_pos: Np
+    definition: các nước ở phía tây châu Âu và Bắc Mĩ, phân biệt với các nước phương đông [thường viết hoa]
+    example: văn hoá phương tây
+    antonyms:
+    - phương đông
+- word: đông nam
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: hướng ở giữa hướng đông và hướng nam
+    example: gió đông nam ~ nhà quay về hướng đông nam
+    antonyms:
+    - tây bắc
+- word: mẹ chồng
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: mẹ của người chồng, trong quan hệ với con dâu
+    example: mẹ chồng nàng dâu ~ sống chung với mẹ chồng
+- word: lớn lên
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: trở nên lớn hơn, trưởng thành hơn
+    example: sinh ra và lớn lên ở Huế ~ lớn lên em muốn làm bác sĩ
+- word: giết người
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: làm cho người khác chết, tước đoạt mạng sống của người khác
+    example: kẻ giết người ~ phạm tội giết người
+    synonyms:
+    - sát nhân
+- word: gặp phải
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: vấp phải điều không hay, không mong muốn
+    example: gặp phải khó khăn ~ thuyền gặp phải bão
+- word: tỏa sáng
+  senses:
+  - pos: V
+    sub_pos: Vi
+    definition: phát ra ánh sáng ra xung quanh
+    example: ngọn đèn tỏa sáng trong đêm
+  - pos: V
+    sub_pos: Vs
+    definition: bộc lộ tài năng, vẻ đẹp một cách nổi bật
+    example: tiền đạo trẻ tỏa sáng trong trận chung kết
+- word: mối tình
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: quan hệ yêu đương giữa hai người
+    example: mối tình đầu ~ mối tình éo le
+- word: phía trước
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: phía ở đằng trước mặt hoặc ở mặt trước của một vật
+    example: nhìn về phía trước ~ phía trước nhà có cây đa
+    synonyms:
+    - đằng trước
+    antonyms:
+    - phía sau
+- word: thầy trò
+  senses:
+  - pos: N
+    sub_pos: Ng
+    definition: thầy và trò [nói khái quát]
+    example: tình nghĩa thầy trò ~ thầy trò nhà trường
+- word: hạ tầng
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: những công trình làm nền tảng cho hoạt động kinh tế, xã hội như đường sá, điện, nước, thông tin
+    example: đầu tư phát triển hạ tầng ~ hạ tầng giao thông
+    synonyms:
+    - cơ sở hạ tầng
+- word: mức lương
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: số tiền lương được trả theo quy định hoặc theo thoả thuận trong một đơn vị thời gian
+    example: mức lương khởi điểm ~ tăng mức lương tối thiểu
+- word: đưa tin
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: thông báo tin tức, thường là trên báo chí, phát thanh, truyền hình
+    example: các báo đồng loạt đưa tin về vụ việc
+- word: quay lại
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: trở về chỗ cũ, tình trạng cũ
+    example: để quên ví nên phải quay lại lấy
+    synonyms:
+    - trở lại
+  - pos: V
+    sub_pos: Vi
+    definition: ngoảnh về phía sau
+    example: nghe gọi, chị quay lại nhìn
+- word: cho thuê
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: giao cho người khác dùng một thời gian để lấy tiền
+    example: nhà cho thuê ~ cho thuê xe máy
+- word: độ cao
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: khoảng cách tính từ một mặt chuẩn, thường là mặt đất hoặc mặt biển, lên đến một điểm
+    example: máy bay giảm độ cao ~ ở độ cao 3.000 mét
+- word: bạn thân
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người bạn có quan hệ gần gũi, gắn bó
+    example: hai người là bạn thân từ nhỏ
+- word: đáng tiếc
+  senses:
+  - pos: A
+    sub_pos: Ap
+    definition: gây cảm giác tiếc, đáng để lấy làm tiếc
+    example: sai sót đáng tiếc ~ thất bại đáng tiếc
+- word: bữa ăn
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: lần ăn uống vào giờ nhất định trong ngày; các thức ăn trong lần đó
+    example: bữa ăn gia đình ~ cải thiện bữa ăn cho công nhân
+- word: ra sao
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp dùng để hỏi hoặc nói về tình trạng, cách thức của điều gì
+    example: tình hình ra sao? ~ chưa biết sự việc sẽ ra sao
+    synonyms:
+    - thế nào
+- word: bà ngoại
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: mẹ của mẹ, trong quan hệ với cháu
+    example: về quê thăm bà ngoại
+- word: bữa tiệc
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: bữa ăn có nhiều món ngon, có mời khách, thường để mừng một việc gì
+    example: bữa tiệc sinh nhật
+- word: bờ biển
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: dải đất tiếp giáp với biển
+    example: đi dạo dọc bờ biển ~ đường bờ biển dài hơn 3.000 km
+- word: bốc cháy
+  senses:
+  - pos: V
+    sub_pos: Vs
+    definition: bắt đầu cháy mạnh, thành ngọn lửa
+    example: xe bốc cháy sau cú va chạm
+- word: cánh đồng
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: khoảng đất rộng và bằng phẳng dùng để trồng trọt
+    example: cánh đồng lúa chín vàng
+- word: cấp cao
+  senses:
+  - pos: A
+    sub_pos: Ap
+    definition: thuộc cấp bậc cao trong một hệ thống tổ chức
+    example: quan chức cấp cao ~ hội nghị cấp cao
+- word: ngọn lửa
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: phần lửa bốc cao lên khi cháy
+    example: ngọn lửa bùng lên dữ dội
+  - pos: N
+    sub_pos: Na
+    definition: tình cảm, tinh thần mạnh mẽ, sôi sục [ví như ngọn lửa]
+    example: ngọn lửa yêu nước
+- word: ánh mắt
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: vẻ biểu lộ tình cảm, thái độ của đôi mắt khi nhìn
+    example: ánh mắt trìu mến ~ ánh mắt nghi ngờ
+- word: cho vay
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: giao tiền hoặc tài sản cho người khác dùng với điều kiện phải hoàn trả, thường có lãi
+    example: ngân hàng cho vay với lãi suất thấp
+- word: chúng em
+  senses:
+  - pos: P
+    sub_pos: Pp
+    definition: từ dùng để tự xưng thay cho một nhóm người, khi nói với người bậc anh chị hoặc thầy cô
+    example: chúng em chào cô ạ!
+- word: chống lại
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: dùng lời nói, hành động để phản đối, đối phó với ai, điều gì
+    example: chống lại kẻ xâm lược ~ cơ thể chống lại bệnh tật
+    antonyms:
+    - ủng hộ
+- word: gây án
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: thực hiện hành vi phạm tội
+    example: hung thủ bỏ trốn sau khi gây án
+- word: đóng vai
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: thể hiện một nhân vật trên sân khấu hoặc trong phim
+    example: đóng vai cô Tấm
+  - pos: V
+    sub_pos: Vt
+    definition: giữ một vai trò, một tác dụng nào đó
+    example: đóng vai trung gian hoà giải
+- word: bỏ học
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: thôi không đi học nữa hoặc không đến lớp một số buổi
+    example: nhà nghèo phải bỏ học ~ bỏ học đi chơi
+- word: lấy chồng
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: '[người phụ nữ] kết hôn với một người đàn ông'
+    example: chị lấy chồng từ năm hai mươi tuổi
+    antonyms:
+    - lấy vợ
+- word: lời khuyên
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: điều nói ra để khuyên bảo người khác
+    example: nghe theo lời khuyên của bác sĩ
+- word: bà nội
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: mẹ của cha, trong quan hệ với cháu
+    example: bà nội kể chuyện cổ tích cho cháu nghe
+- word: câu nói
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: lời nói ra thành câu
+    example: câu nói cửa miệng ~ một câu nói ý nghĩa
+- word: nắm giữ
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: có trong tay và chi phối, làm chủ
+    example: nắm giữ 51% cổ phần ~ nắm giữ chức vụ quan trọng
+- word: đám cháy
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: lửa đang cháy lan trên một phạm vi nào đó, gây thiệt hại
+    example: dập tắt đám cháy
+- word: buổi chiều
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: khoảng thời gian từ sau trưa đến trước khi trời tối
+    example: buổi chiều trời dịu mát
+- word: báo giới
+  senses:
+  - pos: N
+    sub_pos: Ng
+    definition: giới những người làm báo
+    example: trả lời phỏng vấn của báo giới
+- word: lời khai
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: điều nói ra để trả lời cơ quan điều tra, xét xử về việc có liên quan đến mình
+    example: lấy lời khai của nhân chứng
+- word: mảnh đất
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: phần đất có diện tích nhất định
+    example: mua một mảnh đất làm nhà
+  - pos: N
+    sub_pos: Na
+    definition: vùng đất, nơi có những nét riêng và có sự gắn bó về tình cảm
+    example: mảnh đất giàu truyền thống
+- word: trả lại
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đưa lại cho người khác cái của họ mà mình đang giữ
+    example: trả lại ví cho người đánh mất
+    synonyms:
+    - hoàn trả
+- word: buổi tối
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: khoảng thời gian từ lúc trời bắt đầu tối đến khoảng giờ đi ngủ
+    example: buổi tối cả nhà quây quần xem phim
+- word: bức tranh
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: tác phẩm hội hoạ, xét về mặt là từng tấm riêng lẻ
+    example: bức tranh sơn dầu ~ treo bức tranh lên tường
+  - pos: N
+    sub_pos: Na
+    definition: tình hình chung được trình bày hoặc hình dung một cách bao quát
+    example: bức tranh kinh tế năm qua
+- word: đám đông
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: số đông người tụ tập lại một chỗ
+    example: đám đông hiếu kì ~ lẩn vào đám đông
+- word: đồ ăn
+  senses:
+  - pos: N
+    sub_pos: Ng
+    definition: những thứ dùng để ăn [nói khái quát]
+    example: mua đồ ăn sáng ~ mang theo đồ ăn đi đường
+    synonyms:
+    - thức ăn
+- word: phòng ngủ
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: phòng dùng làm nơi ngủ
+    example: căn hộ có hai phòng ngủ
+- word: bữa cơm
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: bữa ăn chính trong ngày, có cơm là món chủ yếu
+    example: bữa cơm gia đình đầm ấm
+- word: ngày lễ
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: ngày kỉ niệm hoặc cúng lễ theo quy định, theo phong tục, thường được nghỉ
+    example: nghỉ làm vào ngày lễ ~ ngày lễ lớn của dân tộc
+    antonyms:
+    - ngày thường
+- word: phòng trọ
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: phòng thuê để ở trong một thời gian
+    example: thuê phòng trọ gần trường
+- word: rời khỏi
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đi khỏi nơi đang ở, đang có mặt
+    example: rời khỏi hiện trường ~ rời khỏi nhà từ sáng sớm
+- word: ăn tết
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: nghỉ ngơi, vui chơi, ăn uống trong dịp tết
+    example: về quê ăn tết với gia đình
+- word: bức thư
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: thư, xét về mặt là từng cái riêng lẻ
+    example: nhận được bức thư của bạn
+- word: chiều cao
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: kích thước của vật hoặc của thân thể người, tính theo chiều thẳng đứng từ chân đến đỉnh
+    example: đo chiều cao của trẻ ~ chiều cao của toà tháp
+- word: giấy chứng nhận
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: giấy tờ do cơ quan, tổ chức có thẩm quyền cấp để xác nhận một điều gì là đúng, là có thật
+    example: giấy chứng nhận kết hôn
+- word: hôm sau
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: ngày liền sau ngày được nói đến
+    example: hôm sau anh ấy mới đến ~ sáng hôm sau
+    antonyms:
+    - hôm trước
+- word: ngày hội
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: ngày tổ chức vui chung cho đông người theo phong tục hoặc nhân một dịp đặc biệt
+    example: ngày hội làng ~ vui như ngày hội
+- word: nữ ca sĩ
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người phụ nữ làm nghề ca hát
+    example: nữ ca sĩ trẻ
+- word: thoát khỏi
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: ra khỏi được nơi nguy hiểm hoặc tình trạng không hay
+    example: thoát khỏi đám cháy ~ thoát khỏi cảnh nghèo
+- word: gấp đôi
+  senses:
+  - pos: A
+    sub_pos: Ap
+    definition: nhiều hơn, lớn hơn bằng hai lần
+    example: thu nhập tăng gấp đôi
+- word: sao cho
+  senses:
+  - pos: X
+    sub_pos: X
+    definition: tổ hợp biểu thị yêu cầu, mục đích cần đạt tới của việc vừa nói đến
+    example: sắp xếp sao cho hợp lí
+- word: bước chân
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: động tác đặt chân tới trước khi đi; tiếng động do động tác ấy gây ra
+    example: rảo bước chân ~ nghe có tiếng bước chân
+- word: bạn học
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: bạn quen biết nhờ học chung lớp, chung trường
+    example: gặp lại bạn học cũ
+- word: ngón tay
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: từng phần dài, có đốt, ở đầu bàn tay, dùng để cầm nắm
+    example: đeo nhẫn ở ngón tay ~ ngón tay út
+- word: bài thơ
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: tác phẩm thơ hoàn chỉnh, thường là ngắn
+    example: bài thơ lục bát ~ ngâm một bài thơ
+- word: tờ báo
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: báo in, xét về mặt là từng tờ, từng số hoặc từng cơ quan báo riêng lẻ
+    example: gấp tờ báo lại ~ một tờ báo có uy tín
+- word: phó giám đốc
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người giữ chức vụ dưới giám đốc, giúp giám đốc điều hành công việc
+    example: phó giám đốc phụ trách kĩ thuật
+- word: đánh mất
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: để mất đi do sơ ý hoặc do không biết giữ gìn
+    example: đánh mất chìa khoá ~ đánh mất cơ hội
+- word: gánh nặng
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: công việc, trách nhiệm nặng nề mà ai đó phải chịu đựng
+    example: gánh nặng gia đình ~ giảm gánh nặng chi phí
+- word: người già
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người đã nhiều tuổi, sức khoẻ thường đã suy yếu
+    example: nhường chỗ cho người già
+- word: tấm gương
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: gương dùng để soi, xét về mặt là từng cái riêng lẻ
+    example: soi mình trong tấm gương
+  - pos: N
+    sub_pos: Na
+    definition: người hoặc việc được coi là mẫu mực để noi theo
+    example: tấm gương hiếu học
+- word: trả nợ
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: đưa lại tiền hoặc vật đã vay
+    example: vay chỗ này trả nợ chỗ kia ~ đến hạn trả nợ
+    antonyms:
+    - vay nợ
+- word: giữ nguyên
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: giữ cho vẫn như cũ, không thay đổi
+    example: toà giữ nguyên bản án sơ thẩm ~ giữ nguyên hiện trường
+    antonyms:
+    - thay đổi
+- word: hằng ngày
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: ngày nào cũng vậy, lặp lại đều đặn mỗi ngày
+    example: sinh hoạt hằng ngày ~ hằng ngày dậy từ năm giờ
+    synonyms:
+    - hàng ngày
+    - thường ngày
+- word: nhớ lại
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: làm hiện ra trong trí óc điều đã qua
+    example: nhớ lại thời thơ ấu
+    synonyms:
+    - hồi tưởng
+- word: bài báo
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: bài viết đăng trên báo, tạp chí
+    example: bài báo khoa học ~ đọc bài báo về giáo dục
+- word: nam sinh
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: học sinh, sinh viên nam
+    example: nam sinh lớp 12
+    antonyms:
+    - nữ sinh
+- word: điểm số
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: số điểm đạt được trong học tập, thi cử hoặc thi đấu
+    example: không nên chạy theo điểm số ~ san bằng điểm số
+- word: phó thủ tướng
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: người giữ chức vụ dưới thủ tướng, giúp thủ tướng điều hành chính phủ
+    example: phó thủ tướng phụ trách kinh tế
+- word: trẻ tuổi
+  senses:
+  - pos: A
+    sub_pos: Ap
+    definition: còn ít tuổi, đang ở tuổi thanh niên
+    example: một nhà văn trẻ tuổi
+    antonyms:
+    - cao tuổi
+- word: đặt tên
+  senses:
+  - pos: V
+    sub_pos: Vt
+    definition: chọn và định ra tên gọi cho người, sự vật
+    example: đặt tên cho con ~ con đường được đặt tên theo một danh nhân
+- word: bỏ chạy
+  senses:
+  - pos: V
+    sub_pos: Vi
+    definition: rời đi thật nhanh để tránh nguy hiểm hoặc trốn tránh trách nhiệm
+    example: gây tai nạn rồi bỏ chạy
+- word: giọng hát
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: chất giọng, cách thể hiện của người khi hát
+    example: giọng hát truyền cảm
+- word: lứa tuổi
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: những người cùng ở một độ tuổi; khoảng tuổi nhất định trong đời người
+    example: lứa tuổi học trò ~ trò chơi hợp với mọi lứa tuổi
+- word: nguồn vốn
+  senses:
+  - pos: N
+    sub_pos: Na
+    definition: nơi cung cấp vốn; vốn có thể huy động để sản xuất, kinh doanh
+    example: huy động nguồn vốn trong dân ~ nguồn vốn vay ưu đãi
+- word: phòng khách
+  senses:
+  - pos: N
+    sub_pos: Nt
+    definition: phòng dùng để tiếp khách
+    example: kê bộ bàn ghế trong phòng khách

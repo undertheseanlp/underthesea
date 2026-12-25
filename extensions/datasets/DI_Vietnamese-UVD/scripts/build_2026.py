@@ -38,6 +38,10 @@ def main():
     with open(CORPUS / "additions_2026.yaml", encoding="utf-8") as f:
         for item in yaml.safe_load(f):
             add(item["word"], ["underthesea"], item["senses"])
+    # Definitions written by a language model, not reviewed yet
+    with open(CORPUS / "additions_2026_model.yaml", encoding="utf-8") as f:
+        for item in yaml.safe_load(f):
+            add(item["word"], ["underthesea-model"], [{**sense, "origin": "model"} for sense in item["senses"]])
 
     with open(OUTPUT, "w", encoding="utf-8", newline="\n") as f:
         for word in sorted(entries):
@@ -45,7 +49,11 @@ def main():
             f.write(json.dumps(entry, ensure_ascii=False) + "\n")
     print("Words:", len(entries))
     print("Words with a definition:", sum(bool(e["senses"]) for e in entries.values()))
-    print("Senses:", sum(len(e["senses"]) for e in entries.values()))
+    senses = [sense for e in entries.values() for sense in e["senses"]]
+    print("Senses:", len(senses))
+    print("Senses written by a model:", sum(sense.get("origin") == "model" for sense in senses))
+    print("Senses with synonyms:", sum("synonyms" in sense for sense in senses))
+    print("Senses with antonyms:", sum("antonyms" in sense for sense in senses))
 
 
 if __name__ == "__main__":
