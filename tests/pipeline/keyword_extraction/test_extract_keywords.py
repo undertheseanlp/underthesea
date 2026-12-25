@@ -1,3 +1,5 @@
+import os
+import tempfile
 from unittest import TestCase
 
 from underthesea import extract_keywords
@@ -48,6 +50,32 @@ class TestExtractKeywords(TestCase):
         self.assertEqual([], extract_keywords(FOOTBALL, top_k=0))
         with self.assertRaises(ValueError):
             extract_keywords(FOOTBALL, top_k=-1)
+
+    def extract_with_idf(self, content, text):
+        with tempfile.TemporaryDirectory() as folder:
+            path = os.path.join(folder, "idf.txt")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(content)
+            return extract_keywords(text, idf_path=path, return_scores=True)
+
+    def test_common_words_rank_lower(self):
+        # Both words appear once and have two syllables
+        actual = extract_keywords("Công ty mua cổ phiếu.")
+        self.assertEqual(["cổ phiếu", "công ty"], actual)
+
+    def test_custom_idf(self):
+        text = "Công ty mua cổ phiếu."
+        # Tab or space separated, as in jieba
+        actual = self.extract_with_idf("công ty\t9\n\ncổ phiếu 1\n", text)
+        self.assertEqual(["công ty", "cổ phiếu"], [keyword for keyword, _ in actual])
+        # Unknown words get the median IDF
+        actual = dict(self.extract_with_idf("a 1\nb 4\nc 9\ncông ty 4\n", text))
+        self.assertEqual(actual["công ty"], actual["cổ phiếu"])
+
+    def test_invalid_idf(self):
+        for content in ["", "công\n", "công ty\n", "công ty nan\n", "công ty -1\n"]:
+            with self.assertRaises(ValueError):
+                self.extract_with_idf(content, "Công ty")
 
     def test_no_keywords(self):
         for text in ["", "   ", "123 456.", "!!!"]:

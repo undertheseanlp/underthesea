@@ -1,6 +1,11 @@
 from collections import Counter, defaultdict
-from math import log2
+from functools import lru_cache
+from math import log2, sqrt
+from os.path import abspath, dirname, join
+from statistics import median
 
+# Built from Vietnamese Wikipedia by extensions/labs/keyword_extraction/build_idf.py
+DEFAULT_IDF_PATH = join(dirname(__file__), "idf.txt")
 MAX_PHRASE_WORDS = 4
 NOUN_TAGS = {"N", "Np", "Ny"}
 
@@ -16,6 +21,27 @@ GENERIC_NOUNS = frozenset(
     cách, điều, phần, số, thứ, việc, ngoại trừ
     """.split(",")
 )
+
+
+@lru_cache(maxsize=8)
+def _load_idf(path):
+    """Return the IDF of each word, and the median IDF for words not in the file"""
+    idf = {}
+    with open(path, encoding="utf-8") as f:
+        for number, line in enumerate(f, 1):
+            if not line.strip():
+                continue
+            try:
+                word, value = line.rsplit(None, 1)
+                value = float(value)
+            except ValueError:
+                value = -1
+            if not 0 <= value < float("inf"):
+                raise ValueError(f"{path}:{number}: expected a word and its IDF, got {line.strip()!r}")
+            idf[word.lower()] = value
+    if not idf:
+        raise ValueError(f"{path}: no IDF values found")
+    return idf, median(idf.values())
 
 
 def _noun_runs(text):
@@ -47,7 +73,7 @@ def _noun_runs(text):
 
 def _count_candidates(runs):
     """
-    Collect the count, surface form and first position of each candidate.
+    Collect the count, surface form, words and first position of each candidate.
 
     Single nouns are always candidates. A phrase is a candidate only if it is
     repeated, and its words are then not counted again as shorter candidates.
@@ -55,6 +81,7 @@ def _count_candidates(runs):
     used = [[False] * len(run) for run in runs]
     counts = Counter()
     forms = defaultdict(Counter)
+    words_of = {}
     first_seen = {}
 
     for size in range(MAX_PHRASE_WORDS, 0, -1):
@@ -81,17 +108,19 @@ def _count_candidates(runs):
                 counts[key] += 1
                 # The casing at the start of a sentence is a guess: use it as a last resort
                 forms[key][form] += 0 if runs[r][start][2] else 1
-            first_seen[key] = free[0][:2]
+            r, start, _ = free[0]
+            first_seen[key] = (r, start)
+            words_of[key] = [word.lower() for word, _, _ in runs[r][start:start + size]]
     surfaces = {key: counter.most_common(1)[0][0] for key, counter in forms.items()}
-    return counts, surfaces, first_seen
+    return counts, surfaces, words_of, first_seen
 
 
-def extract_keywords(text, top_k=10, return_scores=False):
+def extract_keywords(text, top_k=10, return_scores=False, idf_path=None):
     """
     Vietnamese keyword extraction
 
     Keywords are the nouns and repeated noun phrases of the text, ranked by
-    frequency and length. No training corpus or extra model is needed.
+    frequency in the text, rarity in Vietnamese (IDF) and length.
 
     Parameters
     ==========
@@ -102,6 +131,9 @@ def extract_keywords(text, top_k=10, return_scores=False):
         Maximum number of keywords to return, None to return all of them
     return_scores: bool
         True to return (keyword, score) tuples. Defaults to False.
+    idf_path: str, optional
+        UTF-8 file with a word and its IDF on each line, to replace the default
+        IDF table built from Vietnamese Wikipedia
 
     Returns
     =======
@@ -112,17 +144,20 @@ def extract_keywords(text, top_k=10, return_scores=False):
     >>> from underthesea import extract_keywords
     >>> text = "Mỗi đội có 11 cầu thủ. Các cầu thủ đưa bóng vào khung thành của đội đối địch."
     >>> extract_keywords(text, top_k=2)
-    ['cầu thủ', 'đội']
+    ['cầu thủ', 'khung thành']
     """
     if top_k is not None and top_k < 0:
         raise ValueError("top_k must be None or a non-negative integer")
 
-    counts, surfaces, first_seen = _count_candidates(_noun_runs(text))
-    # Words with more syllables are more specific, so they weigh more
-    scores = {
-        key: count * log2(1 + len(key.split()))
-        for key, count in counts.items()
-    }
+    idf, default_idf = _load_idf(abspath(idf_path or DEFAULT_IDF_PATH))
+    counts, surfaces, words_of, first_seen = _count_candidates(_noun_runs(text))
+    scores = {}
+    for key, count in counts.items():
+        # A phrase is as rare as its rarest word. The square root keeps rare words
+        # that are mentioned once from outranking the topic of the text.
+        rarity = sqrt(max(idf.get(word, default_idf) for word in words_of[key]))
+        # Words with more syllables are more specific, so they weigh more
+        scores[key] = count * rarity * log2(1 + len(key.split()))
     ranked = sorted(scores, key=lambda key: (-scores[key], first_seen[key]))[:top_k]
     keywords = [(surfaces[key], scores[key]) for key in ranked]
     if return_scores:

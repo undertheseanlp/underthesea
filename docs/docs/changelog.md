@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- `extract_keywords(text)` — keyword extraction for Vietnamese ([#599](https://github.com/undertheseanlp/underthesea/issues/599))
+- `extract_keywords(text)` — keyword extraction for Vietnamese, with an IDF table from Vietnamese Wikipedia that `idf_path` can replace ([#599](https://github.com/undertheseanlp/underthesea/issues/599))
 
 ## [9.6.0] - 2026-12-24
 
