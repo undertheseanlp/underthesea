@@ -15,6 +15,7 @@ class PunktSentenceTokenizer:
     """
 
     SENT_END_CHARS = frozenset('.?!')
+    CLOSING_CHARS = frozenset('"\'”’»)]}')
 
     def __init__(self, abbrev_types=None):
         self.abbrev_types = abbrev_types or set()
@@ -69,6 +70,9 @@ class PunktSentenceTokenizer:
                     while end < n and text[end] in self.SENT_END_CHARS:
                         end += 1
 
+                    # A closing quote or bracket belongs to this sentence
+                    end = self._skip_closing_chars(text, end)
+
                     # Include trailing whitespace in boundary detection but not in sentence
                     sentence = text[start:end].strip()
                     if sentence:
@@ -118,20 +122,34 @@ class PunktSentenceTokenizer:
         while next_pos < len(text) and text[next_pos] in self.SENT_END_CHARS:
             next_pos += 1
 
-        # Skip whitespace
-        while next_pos < len(text) and text[next_pos] in ' \t':
-            next_pos += 1
+        # A lowercase letter or a digit right after the punctuation is inside a
+        # token, e.g. a URL, an email address or a file name
+        if next_pos < len(text) and (text[next_pos].islower() or text[next_pos].isdigit()):
+            return False
 
-        # If we've reached end of text, it's a boundary
-        if next_pos >= len(text):
-            return True
-
-        # If next char is newline, it's likely a boundary
-        if text[next_pos] in '\n\r':
-            return True
+        # Quoted or bracketed speech can go on: "Đi đâu?" anh hỏi.
+        closers_end = self._skip_closing_chars(text, next_pos)
+        if closers_end > next_pos:
+            while closers_end < len(text) and text[closers_end] in ' \t':
+                closers_end += 1
+            if closers_end < len(text) and text[closers_end].islower():
+                return False
 
         # Default: treat as boundary
         return True
+
+    def _skip_closing_chars(self, text, pos):
+        """Position after the closing quotes and brackets that start at pos.
+
+        A quote directly followed by a letter or digit opens the next sentence,
+        so pos is returned unchanged in that case.
+        """
+        end = pos
+        while end < len(text) and text[end] in self.CLOSING_CHARS:
+            end += 1
+        if end < len(text) and text[end].isalnum():
+            return pos
+        return end
 
     def _get_preceding_word(self, text, pos):
         """Get the word preceding the given position.
