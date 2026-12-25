@@ -13,6 +13,7 @@ This section provides complete API documentation for all Underthesea functions.
 | [`pos_tag`](pos-tag) | Part-of-speech tagging | Core |
 | [`chunk`](chunk) | Phrase chunking | Core |
 | [`ner`](ner) | Named entity recognition | Core |
+| [`extract_keywords`](extract-keywords) | Keyword extraction | Core |
 | [`classify`](classify) | Text classification | Core |
 | [`sentiment`](sentiment) | Sentiment analysis | Core |
 | [`convert_address`](convert-address) | Address conversion (63→34 provinces) | Core |
@@ -46,6 +47,7 @@ from underthesea import (
     pos_tag,
     chunk,
     ner,
+    extract_keywords,
     classify,
     sentiment,
     dependency_parse,  # requires [deep]

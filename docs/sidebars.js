@@ -65,6 +65,7 @@ const sidebars = {
         'api/chunk',
         'api/dependency-parse',
         'api/ner',
+        'api/extract-keywords',
         'api/classify',
         'api/sentiment',
         'api/translate',
