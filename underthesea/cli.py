@@ -1,5 +1,4 @@
 import os
-import platform
 import signal
 import subprocess
 import sys
@@ -7,10 +6,7 @@ from pathlib import Path
 
 import click
 
-from underthesea.corpus.validate_corpus import DEFAULT_MAX_ERROR, validate_corpus
-from underthesea.data_fetcher import DataFetcher
-from underthesea.datasets.vlsp2013_wtk.revise_corpus import revise_corpus
-from underthesea.model_fetcher import ModelFetcher
+# Import modules of underthesea inside the commands, so that a command only pays for what it uses
 
 
 @click.group()
@@ -22,12 +18,14 @@ def main(args=None):
 @main.command()
 @click.option('-a', '--all', is_flag=True, required=False)
 def list_model(all):
+    from underthesea.model_fetcher import ModelFetcher
     ModelFetcher.list(all)
 
 
 @main.command()
 @click.argument('model', required=True)
 def download_model(model):
+    from underthesea.model_fetcher import ModelFetcher
     ModelFetcher.download(model)
 
 
@@ -55,12 +53,14 @@ def asr(audio, model):
 @main.command()
 @click.argument('model', required=True)
 def remove_model(model):
+    from underthesea.model_fetcher import ModelFetcher
     ModelFetcher.remove(model)
 
 
 @main.command()
 @click.option('-a', '--all', is_flag=True, required=False)
 def list_data(all):
+    from underthesea.data_fetcher import DataFetcher
     DataFetcher.list(all)
 
 
@@ -69,31 +69,37 @@ def list_data(all):
 @click.argument('url', required=False)
 @click.option('-o', '--output-folder', required=False, help='Output folder for downloaded data')
 def download_data(dataset, url, output_folder):
+    from underthesea.data_fetcher import DataFetcher
     DataFetcher.download_data(dataset, url, output_folder)
 
 
 @main.command()
 @click.argument('data', required=True)
 def remove_data(data):
+    from underthesea.data_fetcher import DataFetcher
     DataFetcher.remove(data)
 
 
 @main.command()
 @click.option('-t', '--type', required=True)
 @click.option('-c', '--corpus', required=True)
-@click.option('--max-error', default=DEFAULT_MAX_ERROR, type=int)
+@click.option('--max-error', default=None, type=int)
 def validate(type, corpus, max_error):
-    validate_corpus(type, corpus, max_error)
+    from underthesea.corpus.validate_corpus import DEFAULT_MAX_ERROR, validate_corpus
+    validate_corpus(type, corpus, DEFAULT_MAX_ERROR if max_error is None else max_error)
 
 
 @main.command()
 @click.option('-c', '--corpus', required=True)
 def revise(corpus):
+    from underthesea.datasets.vlsp2013_wtk.revise_corpus import revise_corpus
     revise_corpus(corpus)
 
 
 @main.command()
 def info():
+    import platform
+
     from underthesea.version import __version__ as underthesea_version
     python_version = platform.python_version()
     system_info = f"{platform.system()}{platform.release()}"

@@ -1,3 +1,4 @@
+import json
 import re
 import unicodedata
 from pathlib import Path
@@ -36,3 +37,21 @@ class TestDictionary2026(TestCase):
         self.assertRegex(self.dictionary.version, re.compile(r"^2026\.\d+\.\d+$"))
         changelog = (FOLDER / "CHANGELOG.md").read_text(encoding="utf-8")
         self.assertEqual(self.dictionary.version, re.search(r"## \[(.+?)\]", changelog).group(1))
+
+    def test_lookup_and_search_do_not_load_words(self):
+        # A new instance, because the singleton may have loaded its words already
+        dictionary = Dictionary2026._decorated()
+        lines = (FOLDER / "data.jsonl").read_text(encoding="utf-8").splitlines()
+        entries = [json.loads(line) for line in lines]
+        # `lookup` is a binary search
+        words = [entry["word"] for entry in entries]
+        self.assertEqual(sorted(words), words)
+        for entry in entries[:3] + entries[::500] + entries[-3:]:
+            self.assertEqual(entry, dictionary.lookup(entry["word"]))
+            self.assertIsNone(dictionary.lookup(entry["word"] + " zzz"))
+        for text in ["", "\0", "\U0010ffff"]:
+            self.assertIsNone(dictionary.lookup(text))
+        found = dictionary.search("không", limit=50)
+        self.assertNotIn("words", vars(dictionary))
+        self.assertEqual(len(entries), len(dictionary.words))
+        self.assertEqual(found, dictionary.search("không", limit=50))
