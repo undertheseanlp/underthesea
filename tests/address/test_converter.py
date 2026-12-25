@@ -113,3 +113,30 @@ class TestProvinceMapping:
         result = convert_address("Tỉnh Hà Giang")
         assert result.status == ConversionStatus.PARTIAL
         assert result.new.province
+
+
+class TestCommonWritings:
+    """Test the everyday ways an address is written."""
+
+    def test_city_short_names(self):
+        for city in ["TP.HCM", "TP HCM", "TPHCM", "HCM", "Sài Gòn"]:
+            result = convert_address(f"Phường Bến Nghé, Quận 1, {city}")
+            assert result.status == ConversionStatus.SUCCESS, city
+            assert result.new.ward == "Phường Sài Gòn"
+
+        result = convert_address("P. Phúc Xá, Q. Ba Đình, HN")
+        assert result.status == ConversionStatus.SUCCESS
+        assert result.new.ward == "Phường Hồng Hà"
+
+    def test_abbreviation_only_at_word_start(self):
+        result = convert_address("Ấp. 2, Xã Bình Chánh, Huyện Bình Chánh, TP.HCM")
+        assert result.new.street == "Ấp. 2"
+
+    def test_street_keeps_its_casing(self):
+        result = convert_address("123 Lê Lợi, P. Bến Nghé, Q.1, TP.HCM")
+        assert result.converted == "123 Lê Lợi, Phường Sài Gòn, Thành phố Hồ Chí Minh"
+
+    def test_trailing_country(self):
+        result = convert_address("Phường Phúc Xá, Quận Ba Đình, Hà Nội, Việt Nam")
+        assert result.status == ConversionStatus.SUCCESS
+        assert result.new.ward == "Phường Hồng Hà"

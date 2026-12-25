@@ -12,6 +12,11 @@ from .parser import parse_address
 # Load mapping data
 _DATA_PATH = Path(__file__).parent / "data" / "mapping.json"
 _mapping_data = None
+# Common short names of the two largest cities, as normalized keys
+_PROVINCE_ALIASES = {
+    "thanhphohochiminh": ("hcm", "tphcm", "thanhphohcm", "hcmc", "saigon"),
+    "thanhphohanoi": ("hn", "tphn", "thanhphohn"),
+}
 _index = None
 
 
@@ -49,6 +54,9 @@ def _build_index(data: dict) -> dict:
         index["province_keywords"][normalize_key(info["name"])] = key
         index["province_keywords"][normalize_key(info["short"])] = key
         index["province_keywords"][key] = key
+
+    for key, aliases in _PROVINCE_ALIASES.items():
+        index["province_keywords"].update(dict.fromkeys(aliases, key))
 
     # Build ward indices
     for record in data["ward_mapping"]:
