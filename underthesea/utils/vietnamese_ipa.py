@@ -1,10 +1,9 @@
 """
 Underthesea Vietnamese IPA
 """
+import re
 from collections import OrderedDict
 from types import SimpleNamespace
-
-import regex
 
 from underthesea.utils.vietnamese_ipa_rules import (
     codas,
@@ -77,7 +76,7 @@ class Syllable:
     """
     def __init__(self, text):
         self.text = text
-        non_tone_letters, tone = VIETNAMESE.analyze_tone(text)
+        non_tone_letters, tone = VIETNAMESE.analyze_tone(text.lower())
         self.tone = tone
         a = "[aăâ]"
         o = "[oôơ]"
@@ -95,14 +94,14 @@ class Syllable:
         patterns = [
             r"^" + c1 + "(?P<w>[u])(?P<V>[yâ])" + c2 + "$",
             r"^" + c1 + "(?P<w>[o])(?P<V>[eaă])" + c2 + "$",
+            r"^" + c1 + "(?P<w>[ou])(?P<V>ay|ây)$",
             r"^" + c1 + v + c2 + "$",
             r"^" + c1 + wu + vec + c2 + "$",
             r"^" + c1 + wu + vye + c2 + "$",
             r"^" + c1 + wu + vya + c2 + "$",
         ]
-        pattern = r"(" + "|".join(patterns) + ")"
-
-        matched = regex.match(pattern, non_tone_letters)
+        matches = (re.match(pattern, non_tone_letters) for pattern in patterns)
+        matched = next(filter(None, matches), None)
         self.matched = matched
         if not matched:
             raise Exception(f"Text {text} not matched")
@@ -139,7 +138,7 @@ class Syllable:
             "u": "ʷ"
         }
 
-        c1, w, v, c2 = groups["C1"], groups["w"], groups["V"], groups["C2"]
+        c1, w, v, c2 = (groups.get(name) for name in ("C1", "w", "V", "C2"))
 
         ipa_w = ""
         if w:
@@ -181,13 +180,6 @@ class Syllable:
         else:
             ipa_c2 = ""
 
-        map_tone_ipa = {
-            VIETNAMESE.TONE.HIGH_LEVEL: "˧˧",
-            VIETNAMESE.TONE.MID_FALLING: "˨˩",
-            VIETNAMESE.TONE.LOW_FALLING_RISING: "˨˩",
-            VIETNAMESE.TONE.HIGH_FALLING_RISING_GLOTTALIZED: "˧˥",
-        }
-
         # vphon
         map_tone_number = {
             VIETNAMESE.TONE.HIGH_LEVEL: "³³",
@@ -197,11 +189,7 @@ class Syllable:
             VIETNAMESE.TONE.HIGH_FALLING_RISING_GLOTTALIZED: "³ˀ⁵",
             VIETNAMESE.TONE.LOW_GLOTTALIZED: "²¹ˀ",
         }
-        if tone == "number":
-            map_t = map_tone_number
-        else:
-            map_t = map_tone_ipa
-        ipa_t = map_t[self.tone]
+        ipa_t = map_tone_number[self.tone]
 
         ons = ipa_c1
         cod = ipa_c2
@@ -211,7 +199,7 @@ class Syllable:
         # Deal with gi, giền and giêng
         if ons == "z" and nuc == "e":
             nuc = "iə"
-        if ons == "ɣ" and nuc == "i":
+        if c1 == "g" and nuc == "i":
             ons = "z"
 
         ##
@@ -274,6 +262,9 @@ class Syllable:
                     ton = "⁴⁵"
                 elif self.tone == VIETNAMESE.TONE.LOW_GLOTTALIZED:
                     ton = "²¹"
+
+        if tone != "number":
+            ton = ton.translate(str.maketrans("¹²³⁴⁵", "˩˨˧˦˥"))
         ipa = ons + ipa_w + nuc + cod + ton
         return ipa
 
